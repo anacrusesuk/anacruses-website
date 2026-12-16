@@ -13,11 +13,12 @@ exports.handler = async function (event) {
     return { statusCode: 405, body: 'Method not allowed' };
   }
 
-  let email, name;
+  let email, name, newsletter = false;
   try {
     const body = JSON.parse(event.body);
     email = body.email ? body.email.trim().toLowerCase().slice(0, 254) : null;
     name  = body.name  ? body.name.trim().slice(0, 100)                : '';
+    newsletter = body.newsletter === true;
   } catch {
     return { statusCode: 400, body: JSON.stringify({ error: 'Invalid request' }) };
   }
@@ -46,7 +47,7 @@ exports.handler = async function (event) {
       body: JSON.stringify({
         email,
         attributes: { FIRSTNAME: name },
-        listIds: [7],
+        listIds: newsletter ? [7, 3] : [7],
         updateEnabled: true,
       }),
     });
@@ -140,7 +141,7 @@ Anacruses Associates Ltd<br>
 <p style="margin-top:24px;"><a href="mailto:${safeEmail}?subject=Your ISO 9001 Certification Checklist"
 style="display:inline-block;background:#1B2A4A;color:#ffffff;padding:10px 20px;border-radius:4px;text-decoration:none;font-weight:bold;">
 Reply to ${safeName || safeEmail} →</a></p>
-<p style="color:#888;font-size:12px;margin-top:24px;">This lead has been added to Brevo ISO 9001 Leads (List 7).</p>
+<p style="color:#888;font-size:12px;margin-top:24px;">This lead has been added to Brevo ISO 9001 Leads (List 7).${newsletter ? ' Also added to the Anacruses Newsletter (List 3).' : ''}</p>
 </body></html>`,
       }),
     });

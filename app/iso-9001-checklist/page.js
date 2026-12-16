@@ -63,12 +63,16 @@ export default function ISO9001Checklist() {
                     <label htmlFor="email" className="block text-sm font-medium text-navy mb-1">Work email address <span className="text-red-500">*</span></label>
                     <input type="email" id="email" name="email" placeholder="you@yourcompany.co.uk" required className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold" />
                   </div>
+                  <label className="flex items-start gap-2 text-xs text-gray-600 cursor-pointer">
+                    <input type="checkbox" id="newsletter" name="newsletter" className="mt-0.5" />
+                    <span>Also send me the fortnightly ISO Insights newsletter (optional).</span>
+                  </label>
                   <button type="submit" id="submit-btn" className="btn-primary w-full text-center">Send me the checklist →</button>
                   <p id="form-error" className="text-red-500 text-xs hidden">Please enter a valid email address.</p>
                   <p id="form-success" className="text-green-600 text-sm font-medium hidden">✓ Check your inbox — the checklist is on its way.</p>
                 </div>
               </form>
-              <p className="text-xs text-gray-400 mt-4 leading-relaxed">By submitting you agree to receive emails from Anacruses Associates Ltd. Your data is held securely and never shared with third parties. You can unsubscribe at any time.</p>
+              <p className="text-xs text-gray-400 mt-4 leading-relaxed">We will email you the checklist and may follow up once about it. The newsletter is only sent if you tick the box. Your data is held securely and never shared with third parties. You can unsubscribe at any time.</p>
             </div>
 
             <div className="card border-t-4 border-t-navy mt-5">
@@ -99,7 +103,7 @@ export default function ISO9001Checklist() {
           try {
             var res = await fetch('/.netlify/functions/iso9001-download', {
               method: 'POST', headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ email: email, name: name }),
+              body: JSON.stringify({ email: email, name: name, newsletter: document.getElementById('newsletter').checked }),
             });
             var data = await res.json();
             if (data.success) { window.location.href = '/iso-9001-thank-you'; }

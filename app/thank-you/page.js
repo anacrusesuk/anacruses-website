@@ -36,6 +36,9 @@ export default function ThankYou() {
             ))}
           </ol>
         </div>
+        <a href="https://outlook.office.com/bookwithme/user/cb942ef60538471f81a98ba80fda6fb9@anacruses.co.uk?anonymous&ep=pcard" target="_blank" rel="noopener noreferrer" className="inline-block bg-navy hover:opacity-90 text-white font-semibold py-3 px-8 rounded transition-colors text-sm tracking-wide mr-3 mb-3">
+          Book a time now
+        </a>
         <a href="/" className="inline-block bg-gold hover:bg-gold-dark text-white font-semibold py-3 px-8 rounded transition-colors text-sm tracking-wide">
           Back to home
         </a>

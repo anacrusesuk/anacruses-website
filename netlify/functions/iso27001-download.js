@@ -13,11 +13,12 @@ exports.handler = async function (event) {
     return { statusCode: 405, body: 'Method not allowed' };
   }
 
-  let email, name;
+  let email, name, newsletter = false;
   try {
     const body = JSON.parse(event.body);
     email = body.email ? body.email.trim().toLowerCase().slice(0, 254) : null;
     name  = body.name  ? body.name.trim().slice(0, 100)                : '';
+    newsletter = body.newsletter === true;
   } catch {
     return { statusCode: 400, body: JSON.stringify({ error: 'Invalid request' }) };
   }
@@ -46,7 +47,7 @@ exports.handler = async function (event) {
       body: JSON.stringify({
         email,
         attributes: { FIRSTNAME: name },
-        listIds: [6],
+        listIds: newsletter ? [6, 3] : [6],
         updateEnabled: true,
       }),
     });
@@ -188,7 +189,7 @@ exports.handler = async function (event) {
       Reply to ${safeName || safeEmail} →
     </a>
   </p>
-  <p style="color:#888;font-size:12px;margin-top:24px;">This lead has been added to Brevo ISO 27001 Leads (List 6).</p>
+  <p style="color:#888;font-size:12px;margin-top:24px;">This lead has been added to Brevo ISO 27001 Leads (List 6).${newsletter ? ' Also added to the Anacruses Newsletter (List 3).' : ''}</p>
 </body></html>`,
       }),
     });

@@ -66,6 +66,7 @@ exports.handler = async function (event) {
   }
 
   const name = body.name ? String(body.name).trim().slice(0, 100) : '';
+  const newsletter = body.newsletter === true;
   const company = body.company ? String(body.company).trim().slice(0, 150) : '';
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);
@@ -149,7 +150,7 @@ exports.handler = async function (event) {
           CURRENT_STATUS: status,
           SUGGESTED_TIER: suggestedTier || '',
         },
-        listIds: [ASSESSMENT_LIST_ID],
+        listIds: newsletter ? [ASSESSMENT_LIST_ID, 3] : [ASSESSMENT_LIST_ID],
         updateEnabled: true,
       }),
     });

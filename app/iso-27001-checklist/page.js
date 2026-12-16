@@ -110,6 +110,10 @@ export default function ISO27001Checklist() {
                     />
                   </div>
 
+                  <label className="flex items-start gap-2 text-xs text-gray-600 cursor-pointer">
+                    <input type="checkbox" id="newsletter" name="newsletter" className="mt-0.5" />
+                    <span>Also send me the fortnightly ISO Insights newsletter (optional).</span>
+                  </label>
                   <button
                     type="submit"
                     id="submit-btn"
@@ -128,7 +132,7 @@ export default function ISO27001Checklist() {
               </form>
 
               <p className="text-xs text-gray-400 mt-4 leading-relaxed">
-                By submitting you agree to receive emails from Anacruses Associates Ltd.
+                We will email you the checklist and may follow up once about it. The newsletter is only sent if you tick the box.
                 Your data is held securely and never shared with third parties.
                 You can unsubscribe at any time.
               </p>
@@ -182,7 +186,7 @@ export default function ISO27001Checklist() {
                 var res = await fetch('/.netlify/functions/iso27001-download', {
                   method: 'POST',
                   headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ email: email, name: name }),
+                  body: JSON.stringify({ email: email, name: name, newsletter: document.getElementById('newsletter').checked }),
                 });
                 var data = await res.json();
                 if (data.success) {

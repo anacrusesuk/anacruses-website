@@ -121,6 +121,7 @@ export default function IsoReadinessAssessment() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [company, setCompany] = useState('');
+  const [newsletter, setNewsletter] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [result, setResult] = useState(null);
@@ -164,6 +165,7 @@ export default function IsoReadinessAssessment() {
         body: JSON.stringify({
           name,
           email,
+          newsletter,
           company,
           sector,
           standards,
@@ -406,6 +408,11 @@ export default function IsoReadinessAssessment() {
                   />
                 </div>
 
+                <label className="flex items-start gap-2 text-xs text-gray-600 cursor-pointer">
+                  <input type="checkbox" checked={newsletter} onChange={(e) => setNewsletter(e.target.checked)} className="mt-0.5" />
+                  <span>Also send me the fortnightly ISO Insights newsletter (optional).</span>
+                </label>
+
                 {error && <p className="text-red-500 text-xs">{error}</p>}
 
                 <button type="submit" disabled={submitting} className="btn-primary w-full text-center disabled:opacity-60">
@@ -414,7 +421,7 @@ export default function IsoReadinessAssessment() {
               </div>
 
               <p className="text-xs text-gray-400 mt-4 leading-relaxed">
-                By submitting you agree to receive emails from Anacruses Associates Ltd.
+                We will email you your estimate and may follow up once about it. The newsletter is only sent if you tick the box.
                 Your data is held securely and never shared with third parties.
                 You can unsubscribe at any time.
               </p>
