@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'ISO Resources & Newsletter — Anacruses Associates',
-  description: 'Sign up for practical ISO insights, regulatory updates and certification guidance from Anacruses Associates Ltd.',
+  description: 'Free ISO 9001, ISO 27001 and ISO 45001 certification checklists, a free readiness estimate, and the ISO Insights newsletter from Anacruses Associates Ltd.',
 };
 
 export default function Resources() {
@@ -57,6 +57,28 @@ export default function Resources() {
                 style={{display:'block', maxWidth:'100%', border:'none'}}
               />
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Free downloads */}
+      <section className="pb-10">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-2xl font-bold text-navy mb-2">Free downloads and tools</h2>
+          <p className="text-gray-600 text-sm mb-6">Written from the auditor's side of the table. Each checklist is sent straight to your inbox.</p>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { title: 'ISO 9001 Certification Checklist', body: 'Quality management: the areas your certification body will examine and what it expects to see.', href: '/iso-9001-checklist', cta: 'Download free checklist →' },
+              { title: 'ISO 27001 Certification Checklist', body: 'Information security: scope, risk, the Statement of Applicability and the Annex A controls, item by item.', href: '/iso-27001-checklist', cta: 'Download free checklist →' },
+              { title: 'ISO 45001 Certification Checklist', body: 'Health and safety: the audit areas and required items, from worker consultation to incident investigation.', href: '/iso-45001-checklist', cta: 'Download free checklist →' },
+              { title: 'ISO Readiness Assessment', body: 'Answer four quick questions and get an instant day-count and cost estimate for your certification.', href: '/iso-readiness-assessment', cta: 'Get your estimate →' },
+            ].map(item => (
+              <Link key={item.href} href={item.href} className="card border-t-4 border-t-gold block group hover:shadow-md transition-shadow">
+                <h3 className="font-bold text-navy mb-2 text-sm group-hover:text-gold transition-colors">{item.title}</h3>
+                <p className="text-gray-600 text-xs leading-relaxed mb-3">{item.body}</p>
+                <span className="text-gold text-xs font-semibold">{item.cta}</span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
