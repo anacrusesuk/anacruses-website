@@ -2,6 +2,8 @@
 title: "Nonconformities and Corrective Actions: What ISO Standards Actually Require"
 slug: "iso-nonconformities-corrective-actions-explained"
 date: "2026-11-30"
+tag: "ISO Certification"
+excerpt: "A correction fixes the problem in front of you; a corrective action stops it coming back. The difference auditors raise findings on more than any other."
 standard: "Cross-standard / general"
 ---
 

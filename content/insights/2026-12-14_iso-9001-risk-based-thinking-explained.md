@@ -2,6 +2,8 @@
 title: "ISO 9001 Risk-Based Thinking: What It Actually Means in Practice"
 slug: iso-9001-risk-based-thinking-explained
 date: "2026-12-14"
+tag: "ISO 9001"
+excerpt: "Risk-based thinking is not a separate register nobody opens. What clause 6.1 of ISO 9001 actually asks for, and how to make it shape the whole system."
 standard: ISO 9001
 ---
 

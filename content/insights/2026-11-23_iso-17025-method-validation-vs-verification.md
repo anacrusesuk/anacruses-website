@@ -2,6 +2,8 @@
 title: "ISO 17025 Method Validation vs Verification: What UK Labs Get Wrong"
 slug: "iso-17025-method-validation-vs-verification"
 date: "2026-11-23"
+tag: "ISO 17025"
+excerpt: "Verification and validation are not the same thing. What each one means under ISO/IEC 17025, and the evidence an assessor expects to see for each."
 standard: "ISO 17025"
 ---
 

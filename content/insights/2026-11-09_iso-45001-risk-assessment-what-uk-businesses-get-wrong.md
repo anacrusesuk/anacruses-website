@@ -2,6 +2,8 @@
 title: "ISO 45001 Risk Assessment: What UK Businesses Get Wrong"
 slug: "iso-45001-risk-assessment-what-uk-businesses-get-wrong"
 date: "2026-11-09"
+tag: "ISO 45001"
+excerpt: "Why so many ISO 45001 risk assessments fall over at audit, and how to make yours a live part of the business rather than a once-a-year paperwork exercise."
 standard: "ISO 45001"
 ---
 

@@ -3,6 +3,8 @@ title: "ISO 9001:2026: What's Confirmed Now the FDIS Has Closed"
 description: "The ISO 9001:2026 FDIS ballot closed on 9 July 2026, locking in the technical content ahead of publication in September. Here's exactly what's changing and what it means for your transition."
 tags: ["ISO 9001"]
 date: "2026-08-10"
+tag: "ISO 9001"
+excerpt: "The ISO 9001:2026 FDIS ballot closed on 9 July 2026, locking in the technical content ahead of publication in September. Here's exactly what's changing and what it means for your transition."
 ---
 
 ## The wording is now fixed

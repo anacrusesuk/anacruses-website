@@ -2,6 +2,8 @@
 title: "ISO 9001 Management Review: What Auditors Actually Want to See"
 slug: "iso-9001-management-review-what-auditors-want"
 date: "2026-10-26"
+tag: "ISO 9001"
+excerpt: "Most businesses hold the meeting. Far fewer show auditors that top management is genuinely steering the quality system. Here is what clause 9.3 really asks for."
 standard: "ISO 9001"
 ---
 

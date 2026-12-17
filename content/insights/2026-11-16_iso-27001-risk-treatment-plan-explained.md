@@ -2,6 +2,8 @@
 title: "The ISO 27001 Risk Treatment Plan: What It Actually Needs to Include"
 slug: "iso-27001-risk-treatment-plan-explained"
 date: "2026-11-16"
+tag: "ISO 27001"
+excerpt: "A risk treatment plan is not a list of controls. It records how each risk was treated, who owns the decision and when it will be done."
 standard: "ISO 27001"
 ---
 

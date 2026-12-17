@@ -2,6 +2,8 @@
 title: "ISO 14001 Environmental Aspects and Impacts: Building a Register That Actually Works"
 slug: "iso-14001-environmental-aspects-impacts-register"
 date: "2026-11-02"
+tag: "ISO 14001"
+excerpt: "An aspects and impacts register should tell you which environmental issues actually matter. How to separate aspects from impacts and judge significance properly."
 standard: "ISO 14001"
 ---
 

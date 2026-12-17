@@ -2,6 +2,8 @@
 title: "The ISO 42001 Statement of Applicability: What It Actually Needs to Show"
 slug: "iso-42001-statement-of-applicability-explained"
 date: "2026-12-07"
+tag: "ISO 42001"
+excerpt: "The ISO 42001 Statement of Applicability records every decision about which AI controls apply, which do not and why. How to get the reasoning right."
 standard: "ISO 42001"
 ---
 
