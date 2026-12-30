@@ -221,7 +221,7 @@ export default function TechnologyPage() {
 
           <div className="mt-10 pt-6 border-t border-gray-200">
             <p className="text-xs text-gray-600">
-              Rob Pragnell is a CQI/IRCA Certified Lead Auditor for ISO 9001, 14001, 27001, 45001, and 42001. He has advised tech firms, SaaS startups, and MSPs on security and AI governance.
+              Rob Pragnell is a Certified Lead Auditor for ISO 9001, 14001 and 45001 (CQI/IRCA) and ISO 27001 and 42001 (TRECCERT). He has advised tech firms, SaaS startups, and MSPs on security and AI governance.
             </p>
           </div>
         </section>

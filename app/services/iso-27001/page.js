@@ -3,7 +3,7 @@ import RelatedInsights from "../../../components/RelatedInsights";
 
 export const metadata = {
   title: 'ISO 27001 Consultant UK — Information Security Certification',
-  description: 'ISO 27001 information security management certification for UK businesses. Expert consultancy from a CQI/IRCA certified Lead Auditor with 20+ years experience.',
+  description: 'ISO 27001 information security management certification for UK businesses. Expert consultancy from a TRECCERT certified Lead Auditor with 20+ years experience.',
 };
 
 export default function ISO27001() {
@@ -190,7 +190,7 @@ export default function ISO27001() {
               <h3 className="font-bold text-navy mb-2 text-sm">Rob's ISO 27001 credentials</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
-                  'CQI/IRCA Certified Lead Auditor — ISO 27001',
+                  'TRECCERT Certified Lead Auditor — ISO 27001',
                   'Experienced in ISO 27001:2022 (updated standard)',
                   'Guided organisations through 2013 to 2022 transition',
                   'Experience in IT, financial services, healthcare and professional services',

@@ -55,7 +55,7 @@ export default function ISO27001ThankYou() {
                   {
                     href: '/services/iso-27001',
                     title: 'ISO 27001 Consultancy from Anacruses Associates',
-                    desc: 'Fixed-fee ISO 27001 implementation from a CQI/IRCA certified Lead Auditor.',
+                    desc: 'Fixed-fee ISO 27001 implementation from a TRECCERT certified Lead Auditor.',
                   },
                 ].map(item => (
                   <Link
@@ -98,7 +98,7 @@ export default function ISO27001ThankYou() {
                 />
                 <div>
                   <p className="font-bold text-navy text-sm">Rob Pragnell</p>
-                  <p className="text-gray-500 text-xs">CQI/IRCA Lead Auditor</p>
+                  <p className="text-gray-500 text-xs">CQI/IRCA &amp; TRECCERT Lead Auditor</p>
                 </div>
               </div>
               <p className="text-gray-600 text-xs leading-relaxed">

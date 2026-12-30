@@ -70,4 +70,4 @@ No. The certification body audits your management system, not how it was built. 
 
 **About the author**
 
-Rob Pragnell is the founder of Anacruses Associates Ltd and a CQI/IRCA certified Lead Auditor across ISO 9001, 14001, 27001, 45001, and 42001. He has over 20 years of experience implementing and auditing ISO management systems across UK businesses in manufacturing, technology, professional services, construction, and healthcare.
+Rob Pragnell is the founder of Anacruses Associates Ltd and a CQI/IRCA and TRECCERT certified Lead Auditor across ISO 9001, 14001, 27001, 45001, and 42001. He has over 20 years of experience implementing and auditing ISO management systems across UK businesses in manufacturing, technology, professional services, construction, and healthcare.

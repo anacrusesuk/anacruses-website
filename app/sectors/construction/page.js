@@ -228,7 +228,7 @@ export default function ConstructionPage() {
 
           <div className="mt-10 pt-6 border-t border-gray-200">
             <p className="text-xs text-gray-600">
-              Rob Pragnell is a CQI/IRCA Certified Lead Auditor for ISO 9001, 14001, 27001, 45001, and 42001. Dave Baker brings 15 years of construction, civils, and H&S experience.
+              Rob Pragnell is a Certified Lead Auditor for ISO 9001, 14001 and 45001 (CQI/IRCA) and ISO 27001 and 42001 (TRECCERT). Dave Baker brings 15 years of construction, civils, and H&S experience.
             </p>
           </div>
         </section>

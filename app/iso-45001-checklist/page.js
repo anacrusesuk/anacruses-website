@@ -17,7 +17,7 @@ export default function ISO45001Checklist() {
           <h1 className="text-4xl font-bold mb-4 max-w-2xl">ISO 45001 Certification Checklist for UK Businesses</h1>
           <p className="text-xl text-ice-100 max-w-2xl">
             Everything your business needs to verify before the Stage 2 certification audit —
-            written by a CQI/IRCA certified Lead Auditor with 20+ years of occupational health and safety management experience.
+            written by a CQI/IRCA certified Lead Auditor with 20+ years of ISO experience.
           </p>
         </div>
       </section>
@@ -32,7 +32,7 @@ export default function ISO45001Checklist() {
                 { title: 'Worker participation and consultation', body: 'One of the most distinctive requirements of ISO 45001. Evidence that workers are genuinely involved in hazard identification, risk assessment, and incident investigation — not just informed after the fact.' },
                 { title: 'Hazard identification and legal compliance', body: 'Every item your auditor will check around risk assessments, the legal register, and — critically — evidence that you have evaluated compliance against each applicable requirement, not just listed the legislation.' },
                 { title: 'Internal audit requirements', body: 'What a rigorous OH&S internal audit looks like, including the risk-based audit programme that ISO 45001 requires.' },
-                { title: 'The five most common Stage 2 failure reasons', body: 'From 20+ years of conducting and supporting ISO 45001 audits — the specific gaps that cause businesses to fail or receive major nonconformities.' },
+                { title: 'The five most common Stage 2 failure reasons', body: 'From 20+ years of working with ISO standards — the specific gaps that cause businesses to fail or receive major nonconformities.' },
               ].map(item => (
                 <div key={item.title} className="card border-l-4 border-l-accent">
                   <h3 className="font-bold text-navy mb-1">{item.title}</h3>

@@ -84,9 +84,12 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-navy-light pt-8 flex justify-between items-center text-sm text-gray-400">
-          <p>&copy; 2026 Anacruses Associates Ltd. All rights reserved.</p>
-          <div className="space-x-6">
+        <div className="border-t border-navy-light pt-8 flex flex-col sm:flex-row justify-between items-start gap-4 text-sm text-gray-400">
+          <div className="space-y-1">
+            <p>&copy; 2027 Anacruses Associates Ltd. All rights reserved.</p>
+            <p>Registered in England and Wales, company number 14420827. Registered office: 5 Ducketts Wharf, South Street, Bishop&apos;s Stortford, Hertfordshire, CM23&nbsp;3AR.</p>
+          </div>
+          <div className="shrink-0">
             <Link href="/privacy" className="hover:text-white transition">Privacy Policy</Link>
           </div>
         </div>

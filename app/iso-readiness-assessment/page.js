@@ -30,15 +30,12 @@ const STATUS_OPTIONS = [
   { value: 'not_sure', label: "Not sure — that's part of what I want to find out" },
 ];
 
-// Flat day rates by standard — 9001/14001/45001 (QHSE) vs 27001/42001 (information
-// security / AI), which run higher given the specialist skill involved. ISO 17025
-// (laboratory) sits above both, reflecting the technical specialism involved.
-const QHSE_STANDARDS = ['9001', '14001', '45001'];
-const INFOSEC_STANDARDS = ['27001', '42001'];
+// One day rate for every standard except ISO 17025 (laboratory), which is higher
+// because of the technical work involved. Agreed 30 December 2026. The assessment page
+// and netlify/functions/iso-readiness-assessment.js must always match.
 const LAB_STANDARDS = ['17025'];
-const RATE_QHSE = 750;
-const RATE_INFOSEC = 850;
-const RATE_LAB = 950; // Confirmed 24 Sept 2026
+const RATE_STANDARD = 750;
+const RATE_LAB = 950;
 
 // A lab audit takes longer with more sites — Rob's guidance is 0.5–1 extra day per
 // additional site, hence a genuine range rather than a single figure for this tier.
@@ -54,16 +51,14 @@ const TIERS = [
   { key: 4, label: 'Integrated, multi-standard', days: 25 },
 ];
 
-// Determines the applicable day rate from the standards actually selected. If any
-// information-security/AI standard is involved, that rate applies — mixing in
-// higher-value work moves the whole engagement to that rate, not just part of it.
+// Works out the day rate from the standards selected. If ISO 17025 is one of them,
+// the laboratory rate applies to the whole engagement.
 function rateForStandards(standards) {
   const real = standards.filter((s) => s !== 'not_sure');
   if (real.length === 0) return null; // not sure — no rate can be shown yet
   const usesLab = real.some((s) => LAB_STANDARDS.includes(s));
   if (usesLab) return RATE_LAB;
-  const usesInfosec = real.some((s) => INFOSEC_STANDARDS.includes(s));
-  return usesInfosec ? RATE_INFOSEC : RATE_QHSE;
+  return RATE_STANDARD;
 }
 
 function money(days, rate) {

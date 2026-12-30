@@ -3,7 +3,7 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Free ISO 27001 Certification Checklist for UK SMEs | Anacruses',
   description:
-    'Download the free ISO 27001 Certification Checklist — everything a UK business needs to verify before its Stage 2 audit. Written by a CQI/IRCA certified Lead Auditor.',
+    'Download the free ISO 27001 Certification Checklist — everything a UK business needs to verify before its Stage 2 audit. Written by a TRECCERT certified Lead Auditor.',
 };
 
 export default function ISO27001Checklist() {
@@ -24,7 +24,7 @@ export default function ISO27001Checklist() {
           </h1>
           <p className="text-xl text-ice-100 max-w-2xl">
             Everything your business needs to verify before the Stage 2 certification audit —
-            written by a CQI/IRCA certified Lead Auditor with 20+ years of ISO 27001 experience.
+            written by a TRECCERT certified Lead Auditor with 20+ years of ISO experience.
           </p>
         </div>
       </section>
@@ -54,7 +54,7 @@ export default function ISO27001Checklist() {
                 },
                 {
                   title: 'The five most common Stage 2 failure reasons',
-                  body: 'From 20+ years of conducting and supporting ISO 27001 audits — the specific gaps that cause businesses to fail or receive major nonconformities.',
+                  body: 'From 20+ years of working with ISO standards — the specific gaps that cause businesses to fail or receive major nonconformities.',
                 },
               ].map(item => (
                 <div key={item.title} className="card border-l-4 border-l-accent">
@@ -147,7 +147,7 @@ export default function ISO27001Checklist() {
                 />
                 <div>
                   <p className="font-bold text-navy text-sm">Rob Pragnell</p>
-                  <p className="text-gray-500 text-xs">CQI/IRCA Lead Auditor · 20+ years</p>
+                  <p className="text-gray-500 text-xs">CQI/IRCA &amp; TRECCERT Lead Auditor · 20+ years</p>
                 </div>
               </div>
               <p className="text-gray-600 text-xs leading-relaxed">

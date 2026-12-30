@@ -17,7 +17,7 @@ const services = [
 const credentials = [
   '20+ years\' experience',
   'CQI & TRECCERT certified Lead Auditor',
-  'Lead Auditor — ISO 9001 · 14001 · 27001 · 45001',
+  'Lead Auditor — ISO 9001 · 14001 · 27001 · 45001 · 42001',
   'UKAS accreditation support',
 ];
 

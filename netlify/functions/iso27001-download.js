@@ -84,8 +84,8 @@ exports.handler = async function (event) {
       <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;">
         <tr>
           <td style="background:#0C3C60;padding:28px 32px;">
-            <p style="margin:0;color:#9EE0E0;font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:2px;">Anacruses Associates Ltd</p>
-            <h1 style="margin:8px 0 0;color:#ffffff;font-size:22px;line-height:1.3;">Your ISO 27001 Certification Checklist</h1>
+            <img src="https://www.anacruses.co.uk/images/anacruses-logo-email.png" width="200" alt="Anacruses Associates" style="display:block;width:200px;max-width:100%;height:auto;border:0;color:#ffffff;font-size:18px;font-weight:bold;">
+            <h1 style="margin:20px 0 0;color:#ffffff;font-size:22px;line-height:1.3;">Your ISO 27001 Certification Checklist</h1>
           </td>
         </tr>
         <tr>
@@ -96,7 +96,7 @@ exports.handler = async function (event) {
               <tr>
                 <td style="background:#17696F;border-radius:4px;">
                   <a href="https://www.anacruses.co.uk/ISO-27001-Certification-Checklist-UK.pdf"
-                     style="display:inline-block;padding:14px 28px;color:#0C3C60;font-weight:bold;font-size:15px;text-decoration:none;">
+                     style="display:inline-block;padding:14px 28px;color:#ffffff;font-weight:bold;font-size:15px;text-decoration:none;">
                     Download Your Checklist →
                   </a>
                 </td>
@@ -117,19 +117,21 @@ exports.handler = async function (event) {
             <p style="margin:0;color:#2D3748;font-size:15px;line-height:1.6;">
               Best regards,<br><br>
               <strong>Rob Pragnell</strong><br>
-              CQI/IRCA Certified Lead Auditor — ISO 9001, 14001, 27001, 45001 &amp; 42001<br>
+              CQI/IRCA Certified Lead Auditor — ISO 9001, 14001 &amp; 45001<br>
+              TRECCERT Certified Lead Auditor — ISO 27001 &amp; 42001<br>
               Anacruses Associates Ltd<br>
               <a href="https://www.anacruses.co.uk" style="color:#17696F;">anacruses.co.uk</a> &nbsp;|&nbsp;
-              <a href="tel:07792259840" style="color:#17696F;">07792 259840</a>
+              <a href="tel:07792259840" style="color:#17696F;">07792 259840</a><br><br>
+<strong style="color:#0C3C60;">Management systems, done properly.</strong>
             </p>
           </td>
         </tr>
         <tr>
           <td style="background:#0C3C60;padding:16px 32px;">
-            <p style="margin:0;color:#8899aa;font-size:11px;line-height:1.5;">
+            <p style="margin:0;color:#C9D6DC;font-size:12px;line-height:1.5;">
               You received this email because you requested the ISO 27001 Certification Checklist from anacruses.co.uk.
               Your data is held securely and will never be shared with third parties.
-              <a href="https://www.anacruses.co.uk/contact" style="color:#17696F;">Unsubscribe</a>
+              <a href="https://www.anacruses.co.uk/contact" style="color:#9EE0E0;">Unsubscribe</a>
             </p>
           </td>
         </tr>
