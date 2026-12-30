@@ -66,9 +66,9 @@ export default function ISO14001() {
           <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <span className="bg-gold text-white text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 14001:2015</span>
+          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 14001:2015</span>
           <h1 className="text-4xl font-bold mb-4">Environmental Management Systems</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             Demonstrate your environmental commitment, reduce your operational impact, and win contracts where sustainability is assessed.
           </p>
         </div>
@@ -78,14 +78,14 @@ export default function ISO14001() {
         <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
           <div className="md:col-span-2 space-y-5 text-gray-700 leading-relaxed">
 
-            <div className="card border-l-4 border-l-gold">
+            <div className="card border-l-4 border-l-accent">
               <p className="text-sm text-gray-700">
                 <strong className="text-navy">ISO 14001:2026 is now published.</strong> Certificates to the 2015 edition remain valid during the transition period.{' '}
-                <Link href="/services/iso-14001-2026" className="text-gold hover:underline">See the ISO 14001:2026 page →</Link>
+                <Link href="/services/iso-14001-2026" className="text-accent hover:underline">See the ISO 14001:2026 page →</Link>
               </p>
             </div>
 
-            <p className="text-gray-600 leading-relaxed border-l-4 border-gold pl-4 py-1">
+            <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">
               ISO 14001:2015 is the international standard for Environmental Management Systems. It provides a framework for identifying and controlling the environmental impacts of your operations and for demonstrating environmental responsibility to clients, supply chains, and public sector buyers. UK certification typically takes 10 to 16 weeks for an SME.
             </p>
 
@@ -109,7 +109,7 @@ export default function ISO14001() {
                 'Are building an ESG (Environmental, Social and Governance) strategy',
               ].map(item => (
                 <li key={item} className="flex gap-2 text-sm">
-                  <span className="text-gold flex-shrink-0 mt-1">◆</span>{item}
+                  <span className="text-accent flex-shrink-0 mt-1">◆</span>{item}
                 </li>
               ))}
             </ul>
@@ -177,7 +177,7 @@ export default function ISO14001() {
           </div>
 
           <aside className="space-y-5">
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Rob's ISO 14001 credentials</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
@@ -187,7 +187,7 @@ export default function ISO14001() {
                   'ISO ESG Committee contributor — current standards development',
                   'Approved by multiple UKAS-accredited certification bodies',
                 ].map(c => (
-                  <li key={c} className="flex gap-2"><span className="text-gold">◆</span>{c}</li>
+                  <li key={c} className="flex gap-2"><span className="text-accent">◆</span>{c}</li>
                 ))}
               </ul>
             </div>
@@ -197,10 +197,10 @@ export default function ISO14001() {
                 ISO 14001 certification can give you a material advantage when tendering for public sector contracts. Many local authorities and government departments assess environmental management as part of their procurement scoring — ISO 14001 provides objective evidence of your commitment.
               </p>
             </div>
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Free tool</h3>
               <p className="text-xs text-gray-600 leading-relaxed mb-3">Not sure where you'd land on cost or timeline? Answer four quick questions and get an instant day-count and cost estimate for ISO 14001.</p>
-              <Link href="/iso-readiness-assessment" className="text-gold text-xs font-semibold hover:underline">Get your estimate →</Link>
+              <Link href="/iso-readiness-assessment" className="text-accent text-xs font-semibold hover:underline">Get your estimate →</Link>
             </div>
             <div className="card">
               <h3 className="font-bold text-navy mb-2 text-sm">Related services</h3>
@@ -211,7 +211,7 @@ export default function ISO14001() {
                   ['ISO 27001 — Information Security', '/services/iso-27001'],
                   ['Get Certified — Our Process', '/get-certified'],
                 ].map(([label, href]) => (
-                  <li key={href}><Link href={href} className="text-gold hover:text-gold-dark">{label} →</Link></li>
+                  <li key={href}><Link href={href} className="text-accent hover:text-accent-dark">{label} →</Link></li>
                 ))}
               </ul>
             </div>
@@ -220,11 +220,11 @@ export default function ISO14001() {
         </div>
       </section>
 
-      <section className="bg-gold py-10 text-white text-center">
+      <section className="bg-accent py-10 text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
           <h2 className="text-xl font-bold mb-3">Ready to get ISO 14001 certified?</h2>
           <p className="opacity-90 mb-5 text-sm">Book a free consultation and we will explain exactly what is involved for your business — including how to integrate it with any existing ISO certifications.</p>
-          <Link href="/contact" className="inline-block bg-white text-gold-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
+          <Link href="/contact" className="inline-block bg-white text-accent-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
             Book a Free Consultation
           </Link>
         </div>

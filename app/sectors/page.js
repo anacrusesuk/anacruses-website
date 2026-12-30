@@ -53,13 +53,13 @@ export default function SectorsPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      <section className="bg-gradient-to-r from-blue-950 to-blue-900 text-white py-12 md:py-16">
+      <section className="bg-navy text-white py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-6">
-          <p className="text-xs md:text-sm font-semibold text-yellow-400 mb-3 tracking-wide">SECTORS</p>
+          <p className="text-xs md:text-sm font-semibold text-accent mb-3 tracking-wide">SECTORS</p>
           <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">
             ISO Certification for Your Industry
           </h1>
-          <p className="text-lg text-blue-100 max-w-2xl">
+          <p className="text-lg text-ice-100 max-w-2xl">
             Sector-specific expertise. Standards that unlock contracts. Practical guidance from consultants who know your industry.
           </p>
         </div>
@@ -71,10 +71,10 @@ export default function SectorsPage() {
             <Link
               key={sector.slug}
               href={`/sectors/${sector.slug}`}
-              className="bg-white border border-gray-200 rounded-lg p-6 hover:border-blue-950 hover:shadow-md transition cursor-pointer group"
+              className="bg-white border border-gray-200 rounded-lg p-6 hover:border-navy hover:shadow-md transition cursor-pointer group"
             >
               <div className="text-4xl mb-3">{sector.icon}</div>
-              <h3 className="text-xl font-bold text-blue-950 mb-2 group-hover:text-blue-700 transition">
+              <h3 className="text-xl font-bold text-navy mb-2 group-hover:text-accent transition">
                 {sector.title}
               </h3>
               <p className="text-sm text-gray-700 mb-4">
@@ -86,7 +86,7 @@ export default function SectorsPage() {
                   {sector.standards.map((standard) => (
                     <span
                       key={standard}
-                      className="bg-blue-50 text-blue-950 text-xs px-2 py-1 rounded font-semibold"
+                      className="bg-ice-50 text-navy text-xs px-2 py-1 rounded font-semibold"
                     >
                       {standard}
                     </span>
@@ -98,15 +98,15 @@ export default function SectorsPage() {
         </div>
       </section>
 
-      <section className="bg-blue-950 text-white py-12 mt-12">
+      <section className="bg-navy text-white py-12 mt-12">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-2xl font-bold mb-4">Not sure which sector is yours?</h2>
-          <p className="text-blue-100 mb-6 max-w-2xl">
+          <p className="text-ice-100 mb-6 max-w-2xl">
             A free 30-minute call is the fastest way to understand which ISO standards make sense for your business and what it would cost.
           </p>
           <Link
             href="/contact"
-            className="bg-yellow-500 text-blue-950 px-6 py-2 rounded text-sm font-semibold hover:bg-yellow-400 transition inline-block"
+            className="bg-accent text-on-accent px-6 py-2 rounded text-sm font-semibold hover:bg-accent-dark transition inline-block"
           >
             Book a Free Consultation
           </Link>

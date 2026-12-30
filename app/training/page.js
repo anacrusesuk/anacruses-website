@@ -44,16 +44,16 @@ export default function Training() {
           <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Training</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Training</p>
           <h1 className="text-4xl font-bold mb-4">ISO Training Courses</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             Build the in-house expertise that supports your certification — and keeps it working year after year.
           </p>
         </div>
       </section>
 
       {/* Discount banner */}
-      <section className="bg-gold py-4">
+      <section className="bg-accent py-4">
         <div className="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-center gap-2 text-center">
           <p className="text-white font-semibold text-sm sm:text-base">
             Save 20% on any ISOQAR Academy course — use code <span className="font-bold tracking-wide">ANACRUSES20</span> at checkout.
@@ -90,7 +90,7 @@ export default function Training() {
               Browse all ISO training courses →
             </a>
             <p className="text-xs text-gray-400 mt-3">Opens ISOQAR Academy in a new tab.</p>
-            <p className="text-xs text-gold-dark font-semibold mt-2">Use code ANACRUSES20 at checkout for 20% off.</p>
+            <p className="text-xs text-accent-dark font-semibold mt-2">Use code ANACRUSES20 at checkout for 20% off.</p>
           </div>
         </div>
       </section>
@@ -108,10 +108,10 @@ export default function Training() {
                 <div className="text-3xl flex-shrink-0">{c.icon}</div>
                 <div>
                   <h3 className="font-bold text-navy mb-0.5">{c.title}</h3>
-                  <p className="text-xs text-gold font-semibold mb-2">{c.who}</p>
+                  <p className="text-xs text-accent font-semibold mb-2">{c.who}</p>
                   <p className="text-gray-600 text-sm leading-relaxed">{c.desc}</p>
                   <a href={AWIN_LINK} target="_blank" rel="noopener noreferrer"
-                     className="text-gold text-sm font-semibold mt-3 inline-block hover:text-gold-dark">
+                     className="text-accent text-sm font-semibold mt-3 inline-block hover:text-accent-dark">
                     View {c.title} courses →
                   </a>
                 </div>
@@ -139,7 +139,7 @@ export default function Training() {
           <p className="text-gray-400 text-xs mt-2 mb-2">
             You will be taken to ISOQAR Academy's website in a new tab.
           </p>
-          <p className="text-gold-dark font-semibold text-sm mb-8">
+          <p className="text-accent-dark font-semibold text-sm mb-8">
             Use code ANACRUSES20 at checkout for 20% off any course.
           </p>
           <div className="flex justify-center">
@@ -153,7 +153,7 @@ export default function Training() {
       <section className="bg-navy text-white py-10">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="text-xl font-bold mb-3">Need in-house training for your team?</h2>
-          <p className="text-blue-100 mb-5 text-sm">
+          <p className="text-ice-100 mb-5 text-sm">
             We can arrange tailored ISO training delivered at your premises, designed around your specific standard, your team's current knowledge level, and your business context.
           </p>
           <Link href="/contact" className="btn-outline">Get in touch about in-house training →</Link>

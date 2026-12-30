@@ -8,7 +8,7 @@ export default function ThankYou() {
   return (
     <section className="py-20">
       <div className="max-w-2xl mx-auto px-4 text-center">
-        <div className="w-16 h-16 rounded-full bg-gold flex items-center justify-center mx-auto mb-6">
+        <div className="w-16 h-16 rounded-full bg-accent flex items-center justify-center mx-auto mb-6">
           <svg xmlns="http://www.w3.org/2000/svg" className="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
           </svg>
@@ -16,9 +16,9 @@ export default function ThankYou() {
         <h1 className="text-4xl font-bold text-navy mb-4">Thank you for getting in touch</h1>
         <p className="text-lg text-gray-600 mb-8">
           We have received your enquiry and will respond within one business day. If your matter is urgent, call us directly on{' '}
-          <a href="tel:07792259840" className="text-gold font-semibold hover:text-gold-dark">07792 259840</a>.
+          <a href="tel:07792259840" className="text-accent font-semibold hover:text-accent-dark">07792 259840</a>.
         </p>
-        <div className="card border-t-4 border-t-gold text-left mb-8">
+        <div className="card border-t-4 border-t-accent text-left mb-8">
           <h2 className="font-bold text-navy mb-3">What happens next?</h2>
           <ol className="space-y-3 text-sm text-gray-600">
             {[
@@ -39,7 +39,7 @@ export default function ThankYou() {
         <a href="https://outlook.office.com/bookwithme/user/cb942ef60538471f81a98ba80fda6fb9@anacruses.co.uk?anonymous&ep=pcard" target="_blank" rel="noopener noreferrer" className="inline-block bg-navy hover:opacity-90 text-white font-semibold py-3 px-8 rounded transition-colors text-sm tracking-wide mr-3 mb-3">
           Book a time now
         </a>
-        <a href="/" className="inline-block bg-gold hover:bg-gold-dark text-white font-semibold py-3 px-8 rounded transition-colors text-sm tracking-wide">
+        <a href="/" className="inline-block bg-accent hover:bg-accent-dark text-on-accent font-semibold py-3 px-8 rounded transition-colors text-sm tracking-wide">
           Back to home
         </a>
       </div>

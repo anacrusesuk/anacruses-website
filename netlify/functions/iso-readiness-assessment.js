@@ -96,7 +96,7 @@ exports.handler = async function (event) {
           subject: `ISO Readiness Assessment — extra details from ${safeName || safeEmail}`,
           htmlContent: `
 <html><body style="font-family:Arial,sans-serif;padding:24px;color:#2D3748;">
-  <h2 style="color:#1F4E79;margin-top:0;">Extra details from the readiness assessment</h2>
+  <h2 style="color:#0C3C60;margin-top:0;">Extra details from the readiness assessment</h2>
   <p><strong>Name:</strong> ${safeName || '(not provided)'}<br>
      <strong>Company:</strong> ${safeCompany || '(not provided)'}<br>
      <strong>Email:</strong> <a href="mailto:${safeEmail}">${safeEmail}</a></p>
@@ -106,7 +106,7 @@ exports.handler = async function (event) {
       .map(
         ([k, v]) => `
     <tr>
-      <td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;vertical-align:top;width:160px;">${escapeHtml(k)}</td>
+      <td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;vertical-align:top;width:160px;">${escapeHtml(k)}</td>
       <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${v}</td>
     </tr>`
       )
@@ -191,17 +191,17 @@ exports.handler = async function (event) {
       return `
     <tr>
       <td style="padding:10px 12px;border-bottom:1px solid #e2e8f0;${isSuggested ? 'background:#F5F7FA;' : ''}">
-        <strong style="color:#1F4E79;">${t.label}</strong>${isSuggested ? ' <span style="color:#B8860B;font-size:11px;font-weight:bold;text-transform:uppercase;">Likely fit</span>' : ''}<br>
+        <strong style="color:#0C3C60;">${t.label}</strong>${isSuggested ? ' <span style="color:#17696F;font-size:11px;font-weight:bold;text-transform:uppercase;">Likely fit</span>' : ''}<br>
         <span style="color:#718096;font-size:12px;">${rateLine}</span>
       </td>
       <td style="padding:10px 12px;border-bottom:1px solid #e2e8f0;text-align:right;white-space:nowrap;${isSuggested ? 'background:#F5F7FA;' : ''}">
-        <strong style="color:#1F4E79;">${costCell}</strong>
+        <strong style="color:#0C3C60;">${costCell}</strong>
       </td>
     </tr>`;
     })
     .join('');
   const witnessedAssessmentsHtml = isLab
-    ? `<p style="margin:0 0 16px;padding:12px 16px;background:#F5F7FA;border-radius:4px;color:#2D3748;font-size:14px;line-height:1.6;"><strong style="color:#1F4E79;">Witnessed assessments</strong><br>Priced individually, based on the number of labs, test methods and individuals involved — this varies too much to estimate here. We'll work this out together on the call.</p>`
+    ? `<p style="margin:0 0 16px;padding:12px 16px;background:#F5F7FA;border-radius:4px;color:#2D3748;font-size:14px;line-height:1.6;"><strong style="color:#0C3C60;">Witnessed assessments</strong><br>Priced individually, based on the number of labs, test methods and individuals involved — this varies too much to estimate here. We'll work this out together on the call.</p>`
     : '';
 
   // 2. Send the estimate email to the lead
@@ -223,8 +223,8 @@ exports.handler = async function (event) {
     <tr><td align="center">
       <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;">
         <tr>
-          <td style="background:#1F4E79;padding:28px 32px;">
-            <p style="margin:0;color:#B8860B;font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:2px;">Anacruses Associates Ltd</p>
+          <td style="background:#0C3C60;padding:28px 32px;">
+            <p style="margin:0;color:#9EE0E0;font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:2px;">Anacruses Associates Ltd</p>
             <h1 style="margin:8px 0 0;color:#ffffff;font-size:22px;line-height:1.3;">Your ISO Readiness Estimate</h1>
           </td>
         </tr>
@@ -239,9 +239,9 @@ exports.handler = async function (event) {
             <p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">This is a starting point, not a quote — the right tier for you depends on details a quick call sorts out far better than a form ever could.</p>
             <table cellpadding="0" cellspacing="0" style="margin:8px 0 24px;">
               <tr>
-                <td style="background:#B8860B;border-radius:4px;">
+                <td style="background:#17696F;border-radius:4px;">
                   <a href="https://www.anacruses.co.uk/contact"
-                     style="display:inline-block;padding:14px 28px;color:#1F4E79;font-weight:bold;font-size:15px;text-decoration:none;">
+                     style="display:inline-block;padding:14px 28px;color:#0C3C60;font-weight:bold;font-size:15px;text-decoration:none;">
                     Book a free call →
                   </a>
                 </td>
@@ -252,17 +252,17 @@ exports.handler = async function (event) {
               <strong>Rob Pragnell</strong><br>
               CQI/IRCA Certified Lead Auditor — ISO 9001, 14001, 27001, 45001 &amp; 42001<br>
               Anacruses Associates Ltd<br>
-              <a href="https://www.anacruses.co.uk" style="color:#B8860B;">anacruses.co.uk</a> &nbsp;|&nbsp;
-              <a href="tel:07792259840" style="color:#B8860B;">07792 259840</a>
+              <a href="https://www.anacruses.co.uk" style="color:#17696F;">anacruses.co.uk</a> &nbsp;|&nbsp;
+              <a href="tel:07792259840" style="color:#17696F;">07792 259840</a>
             </p>
           </td>
         </tr>
         <tr>
-          <td style="background:#1F4E79;padding:16px 32px;">
+          <td style="background:#0C3C60;padding:16px 32px;">
             <p style="margin:0;color:#8899aa;font-size:11px;line-height:1.5;">
               You received this email because you completed the ISO Readiness Assessment on anacruses.co.uk.
               Your data is held securely and will never be shared with third parties.
-              <a href="https://www.anacruses.co.uk/contact" style="color:#B8860B;">Unsubscribe</a>
+              <a href="https://www.anacruses.co.uk/contact" style="color:#17696F;">Unsubscribe</a>
             </p>
           </td>
         </tr>
@@ -294,19 +294,19 @@ exports.handler = async function (event) {
         subject: `New readiness assessment: ${safeName || safeEmail}${safeCompany ? ` (${safeCompany})` : ''}`,
         htmlContent: `
 <html><body style="font-family:Arial,sans-serif;padding:24px;color:#2D3748;">
-  <h2 style="color:#1F4E79;margin-top:0;">New ISO Readiness Assessment completed</h2>
+  <h2 style="color:#0C3C60;margin-top:0;">New ISO Readiness Assessment completed</h2>
   <table style="border-collapse:collapse;width:100%;max-width:520px;">
-    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;width:140px;">Name</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeName || '(not provided)'}</td></tr>
-    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;">Company</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeCompany || '(not provided)'}</td></tr>
-    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;">Email</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;"><a href="mailto:${safeEmail}">${safeEmail}</a></td></tr>
-    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;">Sector</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeSector}</td></tr>
-    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;">Standard(s)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeStandards}</td></tr>
-    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;">Status</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeStatus}</td></tr>
-    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#1F4E79;">Suggested tier</td><td style="padding:8px 12px;">${suggestedTier ? TIER_INFO[suggestedTier].label : 'Not clear from answers'}</td></tr>
+    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;width:140px;">Name</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeName || '(not provided)'}</td></tr>
+    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;">Company</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeCompany || '(not provided)'}</td></tr>
+    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;">Email</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;"><a href="mailto:${safeEmail}">${safeEmail}</a></td></tr>
+    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;">Sector</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeSector}</td></tr>
+    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;">Standard(s)</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeStandards}</td></tr>
+    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;">Status</td><td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeStatus}</td></tr>
+    <tr><td style="padding:8px 12px;background:#F5F7FA;font-weight:bold;color:#0C3C60;">Suggested tier</td><td style="padding:8px 12px;">${suggestedTier ? TIER_INFO[suggestedTier].label : 'Not clear from answers'}</td></tr>
   </table>
   <p style="margin-top:24px;">
     <a href="mailto:${safeEmail}?subject=Your ISO Readiness Assessment"
-       style="display:inline-block;background:#1F4E79;color:#ffffff;padding:10px 20px;border-radius:4px;text-decoration:none;font-weight:bold;">
+       style="display:inline-block;background:#0C3C60;color:#ffffff;padding:10px 20px;border-radius:4px;text-decoration:none;font-weight:bold;">
       Reply to ${safeName || safeEmail} →
     </a>
   </p>

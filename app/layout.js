@@ -23,8 +23,8 @@ const schemaOrg = {
       '@id': 'https://anacruses.co.uk/#business',
       'name': 'Anacruses Associates Ltd',
       'url': 'https://anacruses.co.uk',
-      'logo': 'https://anacruses.co.uk/images/logo.png',
-      'image': 'https://anacruses.co.uk/images/logo.png',
+      'logo': 'https://anacruses.co.uk/images/anacruses-logo-colour.png',
+      'image': 'https://anacruses.co.uk/images/anacruses-logo-colour.png',
       'description': 'Expert ISO consultancy for UK businesses. CQI & TRECCERT certified Lead Auditor.',
       'address': {
         '@type': 'PostalAddress',

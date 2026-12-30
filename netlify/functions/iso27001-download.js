@@ -83,8 +83,8 @@ exports.handler = async function (event) {
     <tr><td align="center">
       <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;width:100%;">
         <tr>
-          <td style="background:#1B2A4A;padding:28px 32px;">
-            <p style="margin:0;color:#C9A84C;font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:2px;">Anacruses Associates Ltd</p>
+          <td style="background:#0C3C60;padding:28px 32px;">
+            <p style="margin:0;color:#9EE0E0;font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:2px;">Anacruses Associates Ltd</p>
             <h1 style="margin:8px 0 0;color:#ffffff;font-size:22px;line-height:1.3;">Your ISO 27001 Certification Checklist</h1>
           </td>
         </tr>
@@ -94,9 +94,9 @@ exports.handler = async function (event) {
             <p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">Thank you for downloading the ISO 27001 Certification Checklist. Your PDF is ready below.</p>
             <table cellpadding="0" cellspacing="0" style="margin:24px 0;">
               <tr>
-                <td style="background:#C9A84C;border-radius:4px;">
+                <td style="background:#17696F;border-radius:4px;">
                   <a href="https://www.anacruses.co.uk/ISO-27001-Certification-Checklist-UK.pdf"
-                     style="display:inline-block;padding:14px 28px;color:#1B2A4A;font-weight:bold;font-size:15px;text-decoration:none;">
+                     style="display:inline-block;padding:14px 28px;color:#0C3C60;font-weight:bold;font-size:15px;text-decoration:none;">
                     Download Your Checklist →
                   </a>
                 </td>
@@ -106,9 +106,9 @@ exports.handler = async function (event) {
             <p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">If anything on the checklist raises questions about your own position, I am happy to have a free, no-obligation conversation. You can book a call at the link below or simply reply to this email.</p>
             <table cellpadding="0" cellspacing="0" style="margin:8px 0 24px;">
               <tr>
-                <td style="border:2px solid #1B2A4A;border-radius:4px;">
+                <td style="border:2px solid #0C3C60;border-radius:4px;">
                   <a href="https://www.anacruses.co.uk/contact"
-                     style="display:inline-block;padding:12px 24px;color:#1B2A4A;font-weight:bold;font-size:14px;text-decoration:none;">
+                     style="display:inline-block;padding:12px 24px;color:#0C3C60;font-weight:bold;font-size:14px;text-decoration:none;">
                     Book a free consultation
                   </a>
                 </td>
@@ -119,17 +119,17 @@ exports.handler = async function (event) {
               <strong>Rob Pragnell</strong><br>
               CQI/IRCA Certified Lead Auditor — ISO 9001, 14001, 27001, 45001 &amp; 42001<br>
               Anacruses Associates Ltd<br>
-              <a href="https://www.anacruses.co.uk" style="color:#C9A84C;">anacruses.co.uk</a> &nbsp;|&nbsp;
-              <a href="tel:07792259840" style="color:#C9A84C;">07792 259840</a>
+              <a href="https://www.anacruses.co.uk" style="color:#17696F;">anacruses.co.uk</a> &nbsp;|&nbsp;
+              <a href="tel:07792259840" style="color:#17696F;">07792 259840</a>
             </p>
           </td>
         </tr>
         <tr>
-          <td style="background:#1B2A4A;padding:16px 32px;">
+          <td style="background:#0C3C60;padding:16px 32px;">
             <p style="margin:0;color:#8899aa;font-size:11px;line-height:1.5;">
               You received this email because you requested the ISO 27001 Certification Checklist from anacruses.co.uk.
               Your data is held securely and will never be shared with third parties.
-              <a href="https://www.anacruses.co.uk/contact" style="color:#C9A84C;">Unsubscribe</a>
+              <a href="https://www.anacruses.co.uk/contact" style="color:#17696F;">Unsubscribe</a>
             </p>
           </td>
         </tr>
@@ -164,28 +164,28 @@ exports.handler = async function (event) {
         subject: `New ISO 27001 lead: ${safeName || safeEmail}`,
         htmlContent: `
 <html><body style="font-family:Arial,sans-serif;padding:24px;color:#2D3748;">
-  <h2 style="color:#1B2A4A;margin-top:0;">New ISO 27001 checklist download</h2>
+  <h2 style="color:#0C3C60;margin-top:0;">New ISO 27001 checklist download</h2>
   <table style="border-collapse:collapse;width:100%;max-width:480px;">
     <tr>
-      <td style="padding:8px 12px;background:#EAF2F8;font-weight:bold;color:#1B2A4A;width:120px;">Name</td>
+      <td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;width:120px;">Name</td>
       <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeName || '(not provided)'}</td>
     </tr>
     <tr>
-      <td style="padding:8px 12px;background:#EAF2F8;font-weight:bold;color:#1B2A4A;">Email</td>
-      <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;"><a href="mailto:${safeEmail}" style="color:#C9A84C;">${safeEmail}</a></td>
+      <td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;">Email</td>
+      <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;"><a href="mailto:${safeEmail}" style="color:#17696F;">${safeEmail}</a></td>
     </tr>
     <tr>
-      <td style="padding:8px 12px;background:#EAF2F8;font-weight:bold;color:#1B2A4A;">Source</td>
+      <td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;">Source</td>
       <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">ISO 27001 Checklist download — anacruses.co.uk</td>
     </tr>
     <tr>
-      <td style="padding:8px 12px;background:#EAF2F8;font-weight:bold;color:#1B2A4A;">Time</td>
+      <td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;">Time</td>
       <td style="padding:8px 12px;">${new Date().toLocaleString('en-GB', { timeZone: 'Europe/London' })}</td>
     </tr>
   </table>
   <p style="margin-top:24px;">
     <a href="mailto:${safeEmail}?subject=Your ISO 27001 Certification Checklist"
-       style="display:inline-block;background:#1B2A4A;color:#ffffff;padding:10px 20px;border-radius:4px;text-decoration:none;font-weight:bold;">
+       style="display:inline-block;background:#0C3C60;color:#ffffff;padding:10px 20px;border-radius:4px;text-decoration:none;font-weight:bold;">
       Reply to ${safeName || safeEmail} →
     </a>
   </p>

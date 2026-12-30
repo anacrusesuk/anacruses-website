@@ -14,7 +14,7 @@ export default function RelatedInsights({ tag, limit = 3 }) {
           <li key={article.slug}>
             <Link
               href={`/insights/${article.slug}`}
-              className="text-gold hover:text-gold-dark text-xs leading-snug block"
+              className="text-accent hover:text-accent-dark text-xs leading-snug block"
             >
               {article.title} →
             </Link>

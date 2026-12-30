@@ -14,14 +14,15 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-slate-900 text-white py-12">
+    <footer className="bg-navy-dark text-white py-12">
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div>
-            <h3 className="font-bold text-lg mb-4">Anacruses Associates</h3>
+            <img src="/images/anacruses-logo-reversed.svg" alt="Anacruses Associates Ltd" width="196" height="56" className="h-14 w-auto mb-4" />
             <p className="text-sm text-gray-300 mb-4">
-              ISO Management Systems Consultancy. Practical guidance. Certified expertise.
+              <span className="block font-semibold text-white">Management systems, done properly.</span>
+              ISO consultancy, implementation and auditing.
             </p>
             <div className="text-sm text-gray-400">
               <p><strong>Company:</strong> 14420827</p>
@@ -83,7 +84,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-slate-700 pt-8 flex justify-between items-center text-sm text-gray-400">
+        <div className="border-t border-navy-light pt-8 flex justify-between items-center text-sm text-gray-400">
           <p>&copy; 2026 Anacruses Associates Ltd. All rights reserved.</p>
           <div className="space-x-6">
             <Link href="/privacy" className="hover:text-white transition">Privacy Policy</Link>

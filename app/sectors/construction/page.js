@@ -62,20 +62,20 @@ export default function ConstructionPage() {
       
       <div className="min-h-screen bg-white">
         {/* Hero */}
-        <section className="bg-gradient-to-r from-blue-950 to-blue-900 text-white py-12 md:py-16">
+        <section className="bg-navy text-white py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-6">
-            <p className="text-xs md:text-sm font-semibold text-yellow-400 mb-3 tracking-wide">ISO CERTIFICATION FOR CONSTRUCTION</p>
+            <p className="text-xs md:text-sm font-semibold text-accent mb-3 tracking-wide">ISO CERTIFICATION FOR CONSTRUCTION</p>
             <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">
               ISO Certification Built for Construction
             </h1>
-            <p className="text-lg text-blue-100 mb-6 max-w-2xl">
+            <p className="text-lg text-ice-100 mb-6 max-w-2xl">
               ISO 9001, ISO 45001, and ISO 14001 that works for site work, subcontractors, and complex supply chains.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
-              <Link href="/contact" className="bg-yellow-500 text-blue-950 px-6 py-2 rounded text-sm font-semibold hover:bg-yellow-400 transition inline-block w-fit">
+              <Link href="/contact" className="bg-accent text-on-accent px-6 py-2 rounded text-sm font-semibold hover:bg-accent-dark transition inline-block w-fit">
                 Book a Free Call
               </Link>
-              <Link href="/sectors" className="border border-yellow-400 text-yellow-400 px-6 py-2 rounded text-sm font-semibold hover:bg-blue-800 transition inline-block w-fit">
+              <Link href="/sectors" className="border border-accent text-accent px-6 py-2 rounded text-sm font-semibold hover:bg-navy-light transition inline-block w-fit">
                 Back to Sectors
               </Link>
             </div>
@@ -84,7 +84,7 @@ export default function ConstructionPage() {
 
         {/* Main content */}
         <section className="max-w-4xl mx-auto px-6 py-12">
-          <h2 className="text-2xl font-bold text-blue-950 mb-4">Why Construction Firms Choose ISO</h2>
+          <h2 className="text-2xl font-bold text-navy mb-4">Why Construction Firms Choose ISO</h2>
           
           <div className="space-y-4 mb-8 text-base text-gray-700">
             <p>
@@ -96,85 +96,85 @@ export default function ConstructionPage() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 mb-10">
-            <div className="bg-blue-50 p-6 rounded">
-              <h3 className="text-lg font-bold text-blue-950 mb-3">Win More Contracts</h3>
+            <div className="bg-ice-50 p-6 rounded">
+              <h3 className="text-lg font-bold text-navy mb-3">Win More Contracts</h3>
               <p className="text-sm text-gray-700">
                 Principal contractors and public sector clients increasingly require ISO 9001 and/or ISO 45001. Certification removes barriers and opens tenders you couldn't bid on before.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded">
-              <h3 className="text-lg font-bold text-blue-950 mb-3">Reduce Site Risk</h3>
+            <div className="bg-ice-50 p-6 rounded">
+              <h3 className="text-lg font-bold text-navy mb-3">Reduce Site Risk</h3>
               <p className="text-sm text-gray-700">
                 ISO 45001 focuses on hazard identification and risk management — exactly where construction incidents happen. Fewer incidents mean lower insurance costs and fewer delays.
               </p>
             </div>
-            <div className="bg-blue-50 p-6 rounded">
-              <h3 className="text-lg font-bold text-blue-950 mb-3">Improve Delivery</h3>
+            <div className="bg-ice-50 p-6 rounded">
+              <h3 className="text-lg font-bold text-navy mb-3">Improve Delivery</h3>
               <p className="text-sm text-gray-700">
                 ISO 9001 ensures clarity on quality checks, change management, and subcontractor oversight. Better processes mean fewer rework cycles and faster handovers.
               </p>
             </div>
           </div>
 
-          <h2 className="text-2xl font-bold text-blue-950 mb-4 mt-10">Construction-Specific Support</h2>
+          <h2 className="text-2xl font-bold text-navy mb-4 mt-10">Construction-Specific Support</h2>
           
           <div className="space-y-4 mb-10">
             <div>
-              <h3 className="text-lg font-bold text-blue-950 mb-2">Subcontractor Management</h3>
+              <h3 className="text-lg font-bold text-navy mb-2">Subcontractor Management</h3>
               <p className="text-sm text-gray-700">
                 ISO 9001 and ISO 45001 require you to manage subcontractor quality and competence. We build vetting, inductions, and ongoing oversight into your system from day one.
               </p>
             </div>
             <div>
-              <h3 className="text-lg font-bold text-blue-950 mb-2">Site Variability</h3>
+              <h3 className="text-lg font-bold text-navy mb-2">Site Variability</h3>
               <p className="text-sm text-gray-700">
                 Construction isn't a factory. We build flexibility into quality and safety procedures so they work for domestic projects through to large commercial work — without needing 50 different documents.
               </p>
             </div>
             <div>
-              <h3 className="text-lg font-bold text-blue-950 mb-2">OHSAS 18001 Transition</h3>
+              <h3 className="text-lg font-bold text-navy mb-2">OHSAS 18001 Transition</h3>
               <p className="text-sm text-gray-700">
                 If you hold OHSAS 18001, transition to ISO 45001 is straightforward. Most of your system already complies. We focus on the specific gaps ISO 45001 introduces.
               </p>
             </div>
             <div>
-              <h3 className="text-lg font-bold text-blue-950 mb-2">Record-Keeping at Scale</h3>
+              <h3 className="text-lg font-bold text-navy mb-2">Record-Keeping at Scale</h3>
               <p className="text-sm text-gray-700">
                 We help structure induction records, competence assessments, and incident reports so you're not drowning in spreadsheets and auditors can find what they need in minutes.
               </p>
             </div>
           </div>
 
-          <h2 className="text-2xl font-bold text-blue-950 mb-4">Our Process</h2>
+          <h2 className="text-2xl font-bold text-navy mb-4">Our Process</h2>
           
-          <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 mb-10 space-y-4 text-sm">
+          <div className="bg-ice-50 border-l-4 border-accent p-6 mb-10 space-y-4 text-sm">
             <div>
-              <h3 className="font-bold text-blue-950 mb-1">Weeks 1–2: Gap Analysis</h3>
+              <h3 className="font-bold text-navy mb-1">Weeks 1–2: Gap Analysis</h3>
               <p className="text-gray-700">
                 We review your current systems, site procedures, safety records, and quality controls. We talk to your teams and look at how you manage subcontractors and inductions. You get a clear picture of where you stand and what needs building.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-blue-950 mb-1">Weeks 3–10: Implementation</h3>
+              <h3 className="font-bold text-navy mb-1">Weeks 3–10: Implementation</h3>
               <p className="text-gray-700">
                 We write your quality, safety, or environmental management system. We handle policies, procedures, risk registers, and competence assessments. You review and approve.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-blue-950 mb-1">Weeks 11–14: Internal Audit & Review</h3>
+              <h3 className="font-bold text-navy mb-1">Weeks 11–14: Internal Audit & Review</h3>
               <p className="text-gray-700">
                 We conduct an independent internal audit to find gaps before your certification body does. We hold a management review where leadership reviews system performance and confirms commitment.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-blue-950 mb-1">Weeks 15–20: Certification Audit</h3>
+              <h3 className="font-bold text-navy mb-1">Weeks 15–20: Certification Audit</h3>
               <p className="text-gray-700">
                 Your chosen UKAS-accredited certification body conducts a two-stage audit. We prepare you for both. After certification, annual surveillance audits maintain your three-year certificate.
               </p>
             </div>
           </div>
 
-          <h2 className="text-2xl font-bold text-blue-950 mb-4">Cost & Investment</h2>
+          <h2 className="text-2xl font-bold text-navy mb-4">Cost & Investment</h2>
           
           <p className="text-sm text-gray-700 mb-4">
             First-year certification typically costs <strong>£5,000 to £14,000</strong>:
@@ -192,23 +192,23 @@ export default function ConstructionPage() {
             We always quote a fixed fee upfront. No surprises.
           </p>
 
-          <h2 className="text-2xl font-bold text-blue-950 mb-4">Common Questions</h2>
+          <h2 className="text-2xl font-bold text-navy mb-4">Common Questions</h2>
           
           <div className="space-y-4 mb-10 text-sm">
             <div>
-              <h3 className="font-bold text-blue-950 mb-1">Which standard should we pursue first?</h3>
+              <h3 className="font-bold text-navy mb-1">Which standard should we pursue first?</h3>
               <p className="text-gray-700">
                 That depends on your bottleneck. If safety is your competitive disadvantage, start with ISO 45001. If it's quality or consistency, start with ISO 9001. Most construction firms do ISO 45001 first because clients now demand it.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-blue-950 mb-1">Does ISO certification cost us money to maintain?</h3>
+              <h3 className="font-bold text-navy mb-1">Does ISO certification cost us money to maintain?</h3>
               <p className="text-gray-700">
                 Yes. After year one, you pay annual surveillance audits (typically £800–1,500 per standard per year). The real cost is internal: time on audits, management reviews, and record-keeping. We minimize that by building efficient systems.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-blue-950 mb-1">What if we fail the audit?</h3>
+              <h3 className="font-bold text-navy mb-1">What if we fail the audit?</h3>
               <p className="text-gray-700">
                 It's rare. We find gaps in the internal audit stage before your certification body does. If nonconformities are found at certification audit, you have 30 days to fix them. We support that corrective action at no extra cost.
               </p>
@@ -216,12 +216,12 @@ export default function ConstructionPage() {
           </div>
 
           {/* CTA */}
-          <div className="bg-blue-950 text-white p-8 rounded-lg text-center">
+          <div className="bg-navy text-white p-8 rounded-lg text-center">
             <h2 className="text-2xl font-bold mb-3">Ready to Discuss ISO Certification?</h2>
-            <p className="text-blue-100 mb-6 text-sm">
+            <p className="text-ice-100 mb-6 text-sm">
               A free 30-minute call is the fastest way to find out which standards make sense for your business and what it would cost.
             </p>
-            <Link href="/contact" className="bg-yellow-500 text-blue-950 px-6 py-2 rounded text-sm font-semibold hover:bg-yellow-400 transition inline-block">
+            <Link href="/contact" className="bg-accent text-on-accent px-6 py-2 rounded text-sm font-semibold hover:bg-accent-dark transition inline-block">
               Book a Free Consultation
             </Link>
           </div>

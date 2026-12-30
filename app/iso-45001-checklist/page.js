@@ -13,9 +13,9 @@ export default function ISO45001Checklist() {
           <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="relative z-10 max-w-6xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Free Resource</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Free Resource</p>
           <h1 className="text-4xl font-bold mb-4 max-w-2xl">ISO 45001 Certification Checklist for UK Businesses</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             Everything your business needs to verify before the Stage 2 certification audit —
             written by a CQI/IRCA certified Lead Auditor with 20+ years of occupational health and safety management experience.
           </p>
@@ -34,7 +34,7 @@ export default function ISO45001Checklist() {
                 { title: 'Internal audit requirements', body: 'What a rigorous OH&S internal audit looks like, including the risk-based audit programme that ISO 45001 requires.' },
                 { title: 'The five most common Stage 2 failure reasons', body: 'From 20+ years of conducting and supporting ISO 45001 audits — the specific gaps that cause businesses to fail or receive major nonconformities.' },
               ].map(item => (
-                <div key={item.title} className="card border-l-4 border-l-gold">
+                <div key={item.title} className="card border-l-4 border-l-accent">
                   <h3 className="font-bold text-navy mb-1">{item.title}</h3>
                   <p className="text-gray-600 text-sm leading-relaxed">{item.body}</p>
                 </div>
@@ -44,24 +44,24 @@ export default function ISO45001Checklist() {
               <p className="text-sm text-gray-600 leading-relaxed">
                 <strong className="text-navy">Transitioning from OHSAS 18001?</strong>{' '}
                 The checklist covers the ISO 45001-specific requirements that OHSAS 18001 did not explicitly address — including worker participation and legal compliance evaluation.{' '}
-                <Link href="/insights/iso-45001-vs-ohsas-18001-uk" className="text-gold hover:underline">Read our OHSAS 18001 vs ISO 45001 guide →</Link>
+                <Link href="/insights/iso-45001-vs-ohsas-18001-uk" className="text-accent hover:underline">Read our OHSAS 18001 vs ISO 45001 guide →</Link>
               </p>
             </div>
           </div>
 
           <div>
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h2 className="text-xl font-bold text-navy mb-1">Get the free checklist</h2>
               <p className="text-gray-500 text-sm mb-6">Enter your details below. The PDF will be emailed to you immediately.</p>
               <form id="checklist-form" noValidate>
                 <div className="space-y-4">
                   <div>
                     <label htmlFor="name" className="block text-sm font-medium text-navy mb-1">First name <span className="text-gray-400 font-normal">(optional)</span></label>
-                    <input type="text" id="name" name="name" placeholder="e.g. Sarah" className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold" />
+                    <input type="text" id="name" name="name" placeholder="e.g. Sarah" className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent" />
                   </div>
                   <div>
                     <label htmlFor="email" className="block text-sm font-medium text-navy mb-1">Work email address <span className="text-red-500">*</span></label>
-                    <input type="email" id="email" name="email" placeholder="you@yourcompany.co.uk" required className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold" />
+                    <input type="email" id="email" name="email" placeholder="you@yourcompany.co.uk" required className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent" />
                   </div>
                   <label className="flex items-start gap-2 text-xs text-gray-600 cursor-pointer">
                     <input type="checkbox" id="newsletter" name="newsletter" className="mt-0.5" />
@@ -77,14 +77,14 @@ export default function ISO45001Checklist() {
 
             <div className="card border-t-4 border-t-navy mt-5">
               <div className="flex items-center gap-3 mb-3">
-                <img src="/images/rob.jpg" alt="Rob Pragnell" className="w-12 h-12 rounded-full object-cover object-center border-2 border-gold" />
+                <img src="/images/rob.jpg" alt="Rob Pragnell" className="w-12 h-12 rounded-full object-cover object-center border-2 border-accent" />
                 <div>
                   <p className="font-bold text-navy text-sm">Rob Pragnell</p>
                   <p className="text-gray-500 text-xs">CQI/IRCA Lead Auditor · 20+ years</p>
                 </div>
               </div>
               <p className="text-gray-600 text-xs leading-relaxed">CQI &amp; TRECCERT certified Lead Auditor across ISO 9001, 14001, 27001, 45001 &amp; 42001. Every Anacruses client works directly with Rob — not a junior consultant.</p>
-              <Link href="/about" className="text-gold text-xs hover:underline mt-2 inline-block">Full biography →</Link>
+              <Link href="/about" className="text-accent text-xs hover:underline mt-2 inline-block">Full biography →</Link>
             </div>
           </div>
         </div>

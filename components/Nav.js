@@ -30,23 +30,23 @@ export default function Nav() {
   }, []);
 
   return (
-    <header className="bg-navy sticky top-0 z-50 shadow-md">
-      <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-28">
+    <header className="bg-white sticky top-0 z-50 border-b border-ice-200">
+      <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-20">
 
         {/* Logo */}
         <Link href="/" className="flex items-center">
-          <img src="/images/logo.png" alt="Anacruses Associates Ltd" className="h-24 w-auto" />
+          <img src="/images/anacruses-logo-colour.svg" alt="Anacruses Associates Ltd" width="196" height="56" className="h-14 w-auto" />
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-white">
-          <Link href="/" className="hover:text-gold transition-colors">Home</Link>
+        <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-navy">
+          <Link href="/" className="hover:text-accent transition-colors">Home</Link>
 
           {/* Services dropdown — click to open, click outside to close */}
           <div className="relative" ref={dropdownRef}>
             <button
               onClick={() => setServicesOpen(!servicesOpen)}
-              className="flex items-center gap-1 hover:text-gold transition-colors focus:outline-none"
+              className="flex items-center gap-1 hover:text-accent transition-colors focus:outline-none"
             >
               Services
               <svg
@@ -73,19 +73,19 @@ export default function Nav() {
             )}
           </div>
 
-          <Link href="/about"    className="hover:text-gold transition-colors">About</Link>
-          <Link href="/sectors"  className="hover:text-gold transition-colors">Sectors</Link>
-          <Link href="/insights" className="hover:text-gold transition-colors">Insights</Link>
-          <Link href="/resources" className="hover:text-gold transition-colors">Resources</Link>
-          <Link href="/training" className="hover:text-gold transition-colors">Training</Link>
-          <Link href="/contact"  className="bg-gold hover:bg-gold-dark text-white px-4 py-2 rounded transition-colors">
+          <Link href="/about"    className="hover:text-accent transition-colors">About</Link>
+          <Link href="/sectors"  className="hover:text-accent transition-colors">Sectors</Link>
+          <Link href="/insights" className="hover:text-accent transition-colors">Insights</Link>
+          <Link href="/resources" className="hover:text-accent transition-colors">Resources</Link>
+          <Link href="/training" className="hover:text-accent transition-colors">Training</Link>
+          <Link href="/contact"  className="bg-accent hover:bg-accent-dark text-on-accent px-4 py-2 rounded transition-colors">
             Contact
           </Link>
         </nav>
 
         {/* Mobile burger */}
         <button
-          className="md:hidden text-white p-2"
+          className="md:hidden text-navy p-2"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
         >
@@ -99,20 +99,20 @@ export default function Nav() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-navy-dark border-t border-navy-light px-4 py-4 space-y-3 text-sm font-medium text-white">
-          <Link href="/"         className="block hover:text-gold" onClick={() => setMobileOpen(false)}>Home</Link>
-          <div className="font-semibold text-gold text-xs uppercase tracking-wider pt-2">Services</div>
+        <div className="md:hidden bg-white border-t border-ice-200 px-4 py-4 space-y-3 text-sm font-medium text-navy">
+          <Link href="/"         className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Home</Link>
+          <div className="font-semibold text-accent text-xs pt-2">Services</div>
           {services.map(s => (
-            <Link key={s.href} href={s.href} className="block pl-3 hover:text-gold" onClick={() => setMobileOpen(false)}>
+            <Link key={s.href} href={s.href} className="block pl-3 hover:text-accent" onClick={() => setMobileOpen(false)}>
               {s.label}
             </Link>
           ))}
-          <Link href="/about"    className="block hover:text-gold" onClick={() => setMobileOpen(false)}>About</Link>
-          <Link href="/sectors"  className="block hover:text-gold" onClick={() => setMobileOpen(false)}>Sectors</Link>
-          <Link href="/insights" className="block hover:text-gold" onClick={() => setMobileOpen(false)}>Insights</Link>
-          <Link href="/resources" className="block hover:text-gold" onClick={() => setMobileOpen(false)}>Resources</Link>
-          <Link href="/training" className="block hover:text-gold" onClick={() => setMobileOpen(false)}>Training</Link>
-          <Link href="/contact"  className="block bg-gold px-4 py-2 rounded text-center" onClick={() => setMobileOpen(false)}>Contact</Link>
+          <Link href="/about"    className="block hover:text-accent" onClick={() => setMobileOpen(false)}>About</Link>
+          <Link href="/sectors"  className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Sectors</Link>
+          <Link href="/insights" className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Insights</Link>
+          <Link href="/resources" className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Resources</Link>
+          <Link href="/training" className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Training</Link>
+          <Link href="/contact"  className="block bg-accent text-on-accent px-4 py-2 rounded text-center" onClick={() => setMobileOpen(false)}>Contact</Link>
         </div>
       )}
     </header>

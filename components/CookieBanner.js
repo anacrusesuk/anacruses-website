@@ -39,8 +39,8 @@ export default function CookieBanner() {
       left: 0,
       right: 0,
       zIndex: 1000,
-      background: '#1a2e44',
-      borderTop: '3px solid #B8860B',
+      background: '#0C3C60',
+      borderTop: '3px solid #9EE0E0',
       padding: '16px 24px',
     }}>
       <div style={{
@@ -55,7 +55,7 @@ export default function CookieBanner() {
         <p style={{ color: '#cbd5e1', fontSize: '13px', margin: 0, maxWidth: '680px', lineHeight: '1.5' }}>
           We use cookies to understand how visitors use our site (Google Analytics) and to remember your newsletter preferences.
           See our{' '}
-          <Link href="/privacy" style={{ color: '#B8860B', textDecoration: 'underline' }}>
+          <Link href="/privacy" style={{ color: '#9EE0E0', textDecoration: 'underline' }}>
             Privacy Policy
           </Link>{' '}
           for details.
@@ -66,7 +66,7 @@ export default function CookieBanner() {
             style={{
               background: 'transparent',
               border: '1px solid #64748b',
-              color: '#94a3b8',
+              color: '#cbd5e1',
               padding: '8px 16px',
               borderRadius: '4px',
               fontSize: '13px',
@@ -79,9 +79,9 @@ export default function CookieBanner() {
           <button
             onClick={accept}
             style={{
-              background: '#B8860B',
+              background: '#9EE0E0',
               border: 'none',
-              color: '#ffffff',
+              color: '#0C3C60',
               padding: '8px 16px',
               borderRadius: '4px',
               fontSize: '13px',

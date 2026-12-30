@@ -40,7 +40,7 @@ const process = [
   {
     num: '4',
     title: 'Internal Audit',
-    desc: 'Before your certification body visits, we conduct a full internal audit — finding and fixing any gaps so there are no surprises at Stage 2. This is where poorly prepared businesses fail; our clients don\'t.',
+    desc: 'Before your certification body visits, we conduct a full internal audit — finding and fixing any gaps so there are no surprises at Stage 2. Good preparation here makes all the difference.',
   },
   {
     num: '5',
@@ -90,28 +90,29 @@ export default function Home() {
 
       {/* HERO */}
       <section className="bg-navy text-white relative overflow-hidden">
-        <div className="absolute inset-0 z-0">
-          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1600&q=80" alt="" className="w-full h-full object-cover opacity-10" />
-        </div>
+        <svg aria-hidden="true" viewBox="0 0 100 100" className="absolute -right-24 -top-6 h-[150%] w-auto hidden md:block">
+          <path fill="#134A6E" d="M2 92 35 15 45 38.3 22 92Z" />
+          <path fill="#124568" d="M38 8H62L98 92H74Z" />
+        </svg>
         <div className="relative z-10 max-w-6xl mx-auto px-4 py-10 md:py-14">
           <div className="max-w-3xl">
-            <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-4">
-              ISO Consultancy · Hertfordshire & UK-wide
+            <p className="text-accent font-semibold text-base mb-4">
+              ISO consultancy, implementation and auditing
             </p>
             <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-4">
-              ISO Certification<br />Done Right. First Time.
+              Management systems,<br /><span className="text-accent">done properly.</span>
             </h1>
-            <p className="text-xl text-blue-100 leading-relaxed mb-4 max-w-2xl">
-              Expert ISO consultancy for UK businesses — getting you certified, keeping you compliant, and making sure the work pays off long after audit day.
+            <p className="text-xl text-ice-100 leading-relaxed mb-4 max-w-2xl">
+              Expert ISO consultancy for businesses in Hertfordshire and across the UK — getting you certified, keeping you compliant, and making sure the work pays off long after audit day.
             </p>
             <div className="flex flex-wrap gap-4 mb-6">
               <Link href="/contact" className="btn-primary">Book a Free Consultation</Link>
               <Link href="/about" className="btn-outline">How We Work</Link>
             </div>
             {/* Contact details in hero */}
-            <div className="flex flex-wrap gap-x-6 gap-y-1 text-blue-100 text-sm">
-              <a href="tel:07792259840" className="hover:text-gold transition-colors">📞 07792 259840</a>
-              <a href="mailto:assurance@anacruses.co.uk" className="hover:text-gold transition-colors">✉ assurance@anacruses.co.uk</a>
+            <div className="flex flex-wrap gap-x-6 gap-y-1 text-ice-100 text-sm">
+              <a href="tel:07792259840" className="hover:text-accent transition-colors">📞 07792 259840</a>
+              <a href="mailto:assurance@anacruses.co.uk" className="hover:text-accent transition-colors">✉ assurance@anacruses.co.uk</a>
             </div>
           </div>
         </div>
@@ -119,8 +120,8 @@ export default function Home() {
       <section className="bg-navy-dark border-t border-navy-light">
         <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-center md:justify-start gap-x-6 gap-y-2">
           {credentials.map(c => (
-            <span key={c} className="text-gold text-xs font-medium flex items-center gap-1">
-              <span className="text-gold-light">◆</span> {c}
+            <span key={c} className="text-accent text-xs font-medium flex items-center gap-1">
+              <span className="text-accent">◆</span> {c}
             </span>
           ))}
         </div>
@@ -139,7 +140,7 @@ export default function Home() {
               { title: 'Independent & Honest', body: 'We work with you to choose the right certification body for your sector, budget and timescales — and we will always tell you if the timing is not right.' },
               { title: 'Results That Stick', body: 'Certification is only the beginning. We build management systems that continue to work after the auditors leave — systems your team actually uses and that genuinely improve how your business operates.' },
             ].map(item => (
-              <div key={item.title} className="card border-t-4 border-t-gold">
+              <div key={item.title} className="card border-t-4 border-t-accent">
                 <h3 className="text-navy font-bold text-lg mb-3">{item.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{item.body}</p>
               </div>
@@ -158,14 +159,14 @@ export default function Home() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map(s => (
               <Link key={s.href} href={s.href}
-                className="card group hover:border-gold border border-transparent flex flex-col">
+                className="card group hover:border-accent border border-transparent flex flex-col">
                 <div className="flex items-start justify-between mb-3">
                   <span className="bg-navy text-white text-xs font-bold px-2 py-1 rounded">{s.std}</span>
                   <span className="text-2xl">{s.icon}</span>
                 </div>
-                <h3 className="font-bold text-navy mb-2 group-hover:text-gold transition-colors">{s.title}</h3>
+                <h3 className="font-bold text-navy mb-2 group-hover:text-accent transition-colors">{s.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed flex-grow">{s.desc}</p>
-                <div className="mt-4 text-gold text-sm font-semibold">Learn more →</div>
+                <div className="mt-4 text-accent text-sm font-semibold">Learn more →</div>
               </Link>
             ))}
           </div>
@@ -180,16 +181,16 @@ export default function Home() {
             <img
               src="/images/rob.jpg"
               alt="Rob Pragnell — ISO Consultant"
-              className="w-48 h-48 rounded-full object-cover object-center border-4 border-gold shadow-xl"
+              className="w-48 h-48 rounded-full object-cover object-center border-4 border-accent shadow-xl"
             />
           </div>
           <div className="flex-grow">
-            <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Meet the consultant</p>
+            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Meet the consultant</p>
             <h2 className="text-3xl font-bold mb-4">Rob Pragnell</h2>
-            <p className="text-blue-100 leading-relaxed mb-4 max-w-2xl">
+            <p className="text-ice-100 leading-relaxed mb-4 max-w-2xl">
               Rob is a CQI/IRCA and TRECCERT certified Lead Auditor across ISO 9001, 14001, 27001, 45001 and 42001. With over 20 years of experience implementing and auditing ISO standards across the UK, he is also a TRECCERT ISO Standards Trainer and an ISO 42001 Practitioner.
             </p>
-            <p className="text-blue-100 leading-relaxed mb-4 max-w-2xl">
+            <p className="text-ice-100 leading-relaxed mb-4 max-w-2xl">
               Rob works directly with every Anacruses client — you will always deal with the expert, not a junior consultant or a subcontractor.
             </p>
             <Link href="/about" className="btn-outline">Full biography →</Link>
@@ -217,8 +218,8 @@ export default function Home() {
       {/* READINESS ASSESSMENT CTA */}
       <section className="py-10">
         <div className="max-w-4xl mx-auto px-4">
-          <div className="card border-t-4 border-t-gold text-center py-10">
-            <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Free tool</p>
+          <div className="card border-t-4 border-t-accent text-center py-10">
+            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Free tool</p>
             <h2 className="text-3xl font-bold text-navy mb-3">Not sure where you'd land on cost or timeline?</h2>
             <p className="text-gray-600 mb-6 max-w-xl mx-auto">
               Answer four quick questions and get an instant day-count and cost estimate for your certification — the same reference we use to scope every real engagement.
@@ -237,7 +238,7 @@ export default function Home() {
           <p className="text-center text-gray-500 mb-6">The questions we get asked most before a first conversation.</p>
           <div className="space-y-4">
             {faqs.map(({ q, a }) => (
-              <div key={q} className="card border-l-4 border-l-gold">
+              <div key={q} className="card border-l-4 border-l-accent">
                 <h3 className="font-bold text-navy mb-2">{q}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed">{a}</p>
               </div>
@@ -247,12 +248,12 @@ export default function Home() {
       </section>
 
       {/* CTA BANNER */}
-      <section className="bg-gold py-8 text-white text-center">
+      <section className="bg-accent py-8 text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
           <h2 className="text-2xl font-bold mb-3">Ready to get certified?</h2>
           <p className="mb-4 opacity-90">Book a free, no-obligation consultation. We will tell you exactly what is involved, how long it will take, and what it will cost.</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/contact" className="inline-block bg-white text-gold-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
+            <Link href="/contact" className="inline-block bg-white text-accent-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
               Book a Free Consultation
             </Link>
             <a href="tel:07792259840" className="text-white font-semibold hover:underline">

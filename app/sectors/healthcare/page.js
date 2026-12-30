@@ -59,20 +59,20 @@ export default function HealthcarePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <section className="bg-gradient-to-r from-blue-950 to-blue-900 text-white py-12 md:py-16">
+      <section className="bg-navy text-white py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-6">
-          <p className="text-xs md:text-sm font-semibold text-yellow-400 mb-3 tracking-wide">ISO CERTIFICATION FOR HEALTHCARE</p>
+          <p className="text-xs md:text-sm font-semibold text-accent mb-3 tracking-wide">ISO CERTIFICATION FOR HEALTHCARE</p>
           <h1 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">
             ISO 27001 & ISO 42001 for Healthcare & Digital Health
           </h1>
-          <p className="text-lg text-blue-100 mb-6 max-w-2xl">
+          <p className="text-lg text-ice-100 mb-6 max-w-2xl">
             Security governance for patient data. Responsible AI for clinical decision-making. Trust and compliance.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
-            <Link href="/contact" className="bg-yellow-500 text-blue-950 px-6 py-2 rounded text-sm font-semibold hover:bg-yellow-400 transition inline-block w-fit">
+            <Link href="/contact" className="bg-accent text-on-accent px-6 py-2 rounded text-sm font-semibold hover:bg-accent-dark transition inline-block w-fit">
               Book a Free Call
             </Link>
-            <Link href="/sectors" className="border border-yellow-400 text-yellow-400 px-6 py-2 rounded text-sm font-semibold hover:bg-blue-800 transition inline-block w-fit">
+            <Link href="/sectors" className="border border-accent text-accent px-6 py-2 rounded text-sm font-semibold hover:bg-navy-light transition inline-block w-fit">
               Back to Sectors
             </Link>
           </div>
@@ -80,7 +80,7 @@ export default function HealthcarePage() {
       </section>
 
       <section className="max-w-4xl mx-auto px-6 py-12">
-        <h2 className="text-2xl font-bold text-blue-950 mb-4">Why Healthcare Organizations Choose ISO 27001 & ISO 42001</h2>
+        <h2 className="text-2xl font-bold text-navy mb-4">Why Healthcare Organizations Choose ISO 27001 & ISO 42001</h2>
         
         <div className="space-y-4 mb-8 text-base text-gray-700">
           <p>
@@ -89,27 +89,27 @@ export default function HealthcarePage() {
         </div>
 
         <div className="grid md:grid-cols-3 gap-6 mb-10">
-          <div className="bg-blue-50 p-6 rounded">
-            <h3 className="text-lg font-bold text-blue-950 mb-3">Protect Patient Trust</h3>
+          <div className="bg-ice-50 p-6 rounded">
+            <h3 className="text-lg font-bold text-navy mb-3">Protect Patient Trust</h3>
             <p className="text-sm text-gray-700">
               Patients trust you with their health data. ISO 27001 certification demonstrates you've implemented systematic security controls to protect that trust.
             </p>
           </div>
-          <div className="bg-blue-50 p-6 rounded">
-            <h3 className="text-lg font-bold text-blue-950 mb-3">Meet Regulatory Expectations</h3>
+          <div className="bg-ice-50 p-6 rounded">
+            <h3 className="text-lg font-bold text-navy mb-3">Meet Regulatory Expectations</h3>
             <p className="text-sm text-gray-700">
               CQC, MHRA, and ICO expect healthcare organizations to have appropriate security controls. ISO 27001 is internationally recognized evidence that you do.
             </p>
           </div>
-          <div className="bg-blue-50 p-6 rounded">
-            <h3 className="text-lg font-bold text-blue-950 mb-3">Unlock NHS & System Contracts</h3>
+          <div className="bg-ice-50 p-6 rounded">
+            <h3 className="text-lg font-bold text-navy mb-3">Unlock NHS & System Contracts</h3>
             <p className="text-sm text-gray-700">
               NHS increasingly requires supplier ISO 27001 certification. It's becoming a condition of system integration and NHS contracts.
             </p>
           </div>
         </div>
 
-        <h2 className="text-2xl font-bold text-blue-950 mb-4">Cost & Investment</h2>
+        <h2 className="text-2xl font-bold text-navy mb-4">Cost & Investment</h2>
         
         <p className="text-sm text-gray-700 mb-4">
           First-year certification typically costs <strong>£7,000 to £16,000</strong>:
@@ -121,35 +121,35 @@ export default function HealthcarePage() {
           <li>ISO 27001 + ISO 42001: £10,000–16,000</li>
         </ul>
 
-        <h2 className="text-2xl font-bold text-blue-950 mb-4">Common Questions</h2>
+        <h2 className="text-2xl font-bold text-navy mb-4">Common Questions</h2>
 
         <div className="space-y-4 mb-10 text-sm">
           <div>
-            <h3 className="font-bold text-blue-950 mb-1">Is ISO 27001 required to work with the NHS?</h3>
+            <h3 className="font-bold text-navy mb-1">Is ISO 27001 required to work with the NHS?</h3>
             <p className="text-gray-700">
               Not universally required, but increasingly specified. More NHS trusts and integrated care systems require supplier ISO 27001 certification as a condition of system integration or data-sharing agreements, particularly for digital health suppliers.
             </p>
           </div>
           <div>
-            <h3 className="font-bold text-blue-950 mb-1">How does ISO 27001 interact with GDPR for patient data?</h3>
+            <h3 className="font-bold text-navy mb-1">How does ISO 27001 interact with GDPR for patient data?</h3>
             <p className="text-gray-700">
               ISO 27001 and GDPR are complementary. Many of the technical and organisational measures required under GDPR Article 32 are directly addressed by ISO 27001's Annex A controls, so certification substantially closes the gap.
             </p>
           </div>
           <div>
-            <h3 className="font-bold text-blue-950 mb-1">Can a small digital health startup get ISO 27001?</h3>
+            <h3 className="font-bold text-navy mb-1">Can a small digital health startup get ISO 27001?</h3>
             <p className="text-gray-700">
               Yes. ISO 27001 scales to organisation size — a ten-person digital health startup can achieve a rigorous, auditable ISMS proportionate to its actual size, without over-engineering the system.
             </p>
           </div>
         </div>
 
-        <div className="bg-blue-950 text-white p-8 rounded-lg text-center">
+        <div className="bg-navy text-white p-8 rounded-lg text-center">
           <h2 className="text-2xl font-bold mb-3">Ready to Protect Patient Trust?</h2>
-          <p className="text-blue-100 mb-6 text-sm">
+          <p className="text-ice-100 mb-6 text-sm">
             A free 30-minute call is the fastest way to understand certification scope, regulatory alignment, and investment for your healthcare organization.
           </p>
-          <Link href="/contact" className="bg-yellow-500 text-blue-950 px-6 py-2 rounded text-sm font-semibold hover:bg-yellow-400 transition inline-block">
+          <Link href="/contact" className="bg-accent text-on-accent px-6 py-2 rounded text-sm font-semibold hover:bg-accent-dark transition inline-block">
             Book a Free Consultation
           </Link>
         </div>

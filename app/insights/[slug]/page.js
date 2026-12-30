@@ -64,12 +64,12 @@ export default function InsightArticle({ params }) {
 
       <section className="bg-navy text-white py-10">
         <div className="max-w-6xl mx-auto px-4">
-          <Link href="/insights" className="text-gold text-sm hover:text-white transition-colors mb-4 inline-block">← Back to ISO Insights</Link>
+          <Link href="/insights" className="text-accent text-sm hover:text-white transition-colors mb-4 inline-block">← Back to ISO Insights</Link>
           {article.tag && (
-            <span className="block text-gold font-semibold text-xs uppercase tracking-widest mb-3">{article.tag}</span>
+            <span className="block text-accent font-semibold text-xs uppercase tracking-widest mb-3">{article.tag}</span>
           )}
           <h1 className="text-3xl md:text-4xl font-bold mb-4 max-w-3xl">{article.title}</h1>
-          <p className="text-blue-100 text-sm">{article.date}</p>
+          <p className="text-ice-100 text-sm">{article.date}</p>
         </div>
       </section>
 
@@ -84,7 +84,7 @@ export default function InsightArticle({ params }) {
               <div className="mt-8 space-y-4">
                 <h2 className="text-xl font-bold text-navy">Frequently asked questions</h2>
                 {article.faq.map((item, i) => (
-                  <div key={i} className="border-l-4 border-gold pl-4">
+                  <div key={i} className="border-l-4 border-accent pl-4">
                     <p className="font-bold text-navy text-sm mb-1">{item.question}</p>
                     <p className="text-gray-600 text-sm leading-relaxed">{item.answer}</p>
                   </div>
@@ -92,27 +92,27 @@ export default function InsightArticle({ params }) {
               </div>
             )}
 
-            <div className="mt-8 p-5 bg-mist rounded-lg border-l-4 border-gold">
+            <div className="mt-8 p-5 bg-mist rounded-lg border-l-4 border-accent">
               <p className="font-bold text-navy mb-2">Ready to talk about your business?</p>
               <p className="text-gray-600 text-sm mb-4">Book a free, no-obligation call. We will tell you exactly what certification would involve for your size, sector, and starting point.</p>
               <div className="flex flex-wrap gap-3">
                 <Link href="/contact" className="btn-primary text-xs">Book a free consultation</Link>
-                <a href="tel:07792259840" className="text-gold text-sm font-semibold hover:underline self-center">or call 07792 259840</a>
+                <a href="tel:07792259840" className="text-accent text-sm font-semibold hover:underline self-center">or call 07792 259840</a>
               </div>
             </div>
           </article>
 
           <aside className="space-y-5">
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <div className="flex items-center gap-3 mb-3">
-                <img src="/images/rob.jpg" alt="Rob Pragnell" className="w-12 h-12 rounded-full object-cover object-center border-2 border-gold" />
+                <img src="/images/rob.jpg" alt="Rob Pragnell" className="w-12 h-12 rounded-full object-cover object-center border-2 border-accent" />
                 <div>
                   <p className="font-bold text-navy text-sm">Rob Pragnell</p>
                   <p className="text-gray-500 text-xs">CQI Lead Auditor · 20+ years</p>
                 </div>
               </div>
               <p className="text-gray-600 text-xs leading-relaxed">CQI/IRCA & TRECCERT certified Lead Auditor across ISO 9001, 14001, 27001, 45001 & 42001.</p>
-              <Link href="/about" className="text-gold text-xs hover:underline mt-2 inline-block">Full biography →</Link>
+              <Link href="/about" className="text-accent text-xs hover:underline mt-2 inline-block">Full biography →</Link>
             </div>
 
             {allArticles.length > 0 && (
@@ -121,7 +121,7 @@ export default function InsightArticle({ params }) {
                 <div className="space-y-3">
                   {allArticles.map(a => (
                     <Link key={a.slug} href={`/insights/${a.slug}`} className="block group">
-                      <p className="text-sm text-navy group-hover:text-gold transition-colors font-medium leading-snug">{a.title}</p>
+                      <p className="text-sm text-navy group-hover:text-accent transition-colors font-medium leading-snug">{a.title}</p>
                       <p className="text-xs text-gray-400 mt-0.5">{a.date}</p>
                     </Link>
                   ))}
@@ -129,7 +129,7 @@ export default function InsightArticle({ params }) {
               </div>
             )}
 
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-3 text-sm">Services</h3>
               <ul className="space-y-1 text-sm">
                 {[
@@ -140,7 +140,7 @@ export default function InsightArticle({ params }) {
                   ['ISO 42001', '/services/iso-42001'],
                 ].map(([label, href]) => (
                   <li key={href}>
-                    <Link href={href} className="text-gold hover:text-navy transition-colors">{label} →</Link>
+                    <Link href={href} className="text-accent hover:text-navy transition-colors">{label} →</Link>
                   </li>
                 ))}
               </ul>
@@ -156,9 +156,9 @@ export default function InsightArticle({ params }) {
             <div className="grid md:grid-cols-3 gap-5">
               {allArticles.map(a => (
                 <Link key={a.slug} href={`/insights/${a.slug}`}
-                  className="card group hover:border-gold border border-transparent">
+                  className="card group hover:border-accent border border-transparent">
                   {a.tag && <span className="text-xs bg-navy text-white px-2 py-0.5 rounded font-medium mb-2 inline-block">{a.tag}</span>}
-                  <h3 className="font-bold text-navy group-hover:text-gold transition-colors text-sm mb-2">{a.title}</h3>
+                  <h3 className="font-bold text-navy group-hover:text-accent transition-colors text-sm mb-2">{a.title}</h3>
                   <p className="text-gray-500 text-xs">{a.date}</p>
                 </Link>
               ))}

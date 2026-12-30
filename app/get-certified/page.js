@@ -24,7 +24,7 @@ const process = [
   {
     num: '4',
     title: 'Internal Audit',
-    desc: 'Before your certification body visits, we conduct a full internal audit — finding and fixing any gaps so there are no surprises at Stage 2. This is where poorly prepared businesses fail; our clients don\'t.',
+    desc: 'Before your certification body visits, we conduct a full internal audit — finding and fixing any gaps so there are no surprises at Stage 2. Good preparation here makes all the difference.',
   },
   {
     num: '5',
@@ -38,9 +38,9 @@ export default function GetCertified() {
     <>
       <section className="bg-navy text-white py-10">
         <div className="max-w-6xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Get Certified</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Get Certified</p>
           <h1 className="text-4xl font-bold mb-4">Our Process</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             A clear, managed process from first conversation to certificate — whether you're certifying to one standard or building an integrated management system across several.
           </p>
         </div>
@@ -90,11 +90,11 @@ export default function GetCertified() {
         </div>
       </section>
 
-      <section className="bg-gold py-10 text-white text-center">
+      <section className="bg-accent py-10 text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
           <h2 className="text-xl font-bold mb-3">Ready to get certified?</h2>
           <p className="opacity-90 mb-5 text-sm">Book a free, no-obligation consultation. We will tell you exactly what is involved, how long it will take, and what it will cost.</p>
-          <Link href="/contact" className="inline-block bg-white text-gold-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
+          <Link href="/contact" className="inline-block bg-white text-accent-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
             Book a Free Consultation
           </Link>
         </div>

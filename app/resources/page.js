@@ -10,9 +10,9 @@ export default function Resources() {
     <>
       <section className="bg-navy text-white py-10">
         <div className="max-w-6xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Resources</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Resources</p>
           <h1 className="text-4xl font-bold mb-4">Stay Ahead on ISO</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             Practical ISO insights, regulatory updates and certification guidance — direct to your inbox. Written by a working Lead Auditor, not a content team.
           </p>
         </div>
@@ -31,20 +31,20 @@ export default function Resources() {
                 { title: 'AI governance and ISO 42001', body: `The standard most businesses haven't heard of yet — but will need. Early briefings on where AI governance is heading.` },
                 { title: 'No spam, ever', body: `Useful content only, when there's something worth saying. Unsubscribe in one click at any time.` },
               ].map(item => (
-                <div key={item.title} className="card border-l-4 border-l-gold">
+                <div key={item.title} className="card border-l-4 border-l-accent">
                   <h3 className="font-bold text-navy mb-1">{item.title}</h3>
                   <p className="text-gray-600 text-sm leading-relaxed">{item.body}</p>
                 </div>
               ))}
             </div>
             <div className="mt-6 p-4 bg-mist rounded-lg text-xs text-gray-500 leading-relaxed">
-              By signing up you agree to receive occasional emails from Anacruses Associates Ltd. Your data will be stored securely by Brevo and will never be shared with third parties. You can unsubscribe at any time. View our <Link href="/contact" className="text-gold hover:underline">privacy information</Link>.
+              By signing up you agree to receive occasional emails from Anacruses Associates Ltd. Your data will be stored securely by Brevo and will never be shared with third parties. You can unsubscribe at any time. View our <Link href="/contact" className="text-accent hover:underline">privacy information</Link>.
             </div>
           </div>
 
           {/* Form */}
           <div>
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h2 className="text-xl font-bold text-navy mb-2">Sign up for ISO Insights</h2>
               <p className="text-gray-500 text-sm mb-4">Join other UK business leaders staying ahead on ISO certification and compliance.</p>
               <iframe
@@ -73,10 +73,10 @@ export default function Resources() {
               { title: 'ISO 45001 Certification Checklist', body: 'Health and safety: the audit areas and required items, from worker consultation to incident investigation.', href: '/iso-45001-checklist', cta: 'Download free checklist →' },
               { title: 'ISO Readiness Assessment', body: 'Answer four quick questions and get an instant day-count and cost estimate for your certification.', href: '/iso-readiness-assessment', cta: 'Get your estimate →' },
             ].map(item => (
-              <Link key={item.href} href={item.href} className="card border-t-4 border-t-gold block group hover:shadow-md transition-shadow">
-                <h3 className="font-bold text-navy mb-2 text-sm group-hover:text-gold transition-colors">{item.title}</h3>
+              <Link key={item.href} href={item.href} className="card border-t-4 border-t-accent block group hover:shadow-md transition-shadow">
+                <h3 className="font-bold text-navy mb-2 text-sm group-hover:text-accent transition-colors">{item.title}</h3>
                 <p className="text-gray-600 text-xs leading-relaxed mb-3">{item.body}</p>
-                <span className="text-gold text-xs font-semibold">{item.cta}</span>
+                <span className="text-accent text-xs font-semibold">{item.cta}</span>
               </Link>
             ))}
           </div>

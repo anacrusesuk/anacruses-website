@@ -10,9 +10,9 @@ export default function Privacy() {
     <>
       <section className="bg-navy text-white py-10">
         <div className="max-w-6xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Legal</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Legal</p>
           <h1 className="text-4xl font-bold mb-4">Privacy Policy</h1>
-          <p className="text-blue-100 text-sm">Last updated: 26 June 2026</p>
+          <p className="text-ice-100 text-sm">Last updated: 26 June 2026</p>
         </div>
       </section>
 
@@ -22,7 +22,7 @@ export default function Privacy() {
           <div>
             <h2 className="text-xl font-bold text-navy mb-3">Who we are</h2>
             <p>Anacruses Associates Ltd (Company No. 14420827, VAT No. 468 6796 17) is an ISO management systems consultancy based in Hertfordshire, UK. We are the data controller for personal data collected through this website.</p>
-            <p className="mt-2">Contact: <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-gold hover:underline">rob.pragnell@anacruses.co.uk</a> &nbsp;|&nbsp; <a href="tel:07792259840" className="text-gold hover:underline">07792 259840</a></p>
+            <p className="mt-2">Contact: <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent hover:underline">rob.pragnell@anacruses.co.uk</a> &nbsp;|&nbsp; <a href="tel:07792259840" className="text-accent hover:underline">07792 259840</a></p>
             <p className="mt-2">We are registered with the Information Commissioner&apos;s Office (ICO).</p>
           </div>
 
@@ -71,7 +71,7 @@ export default function Privacy() {
               <li>Withdraw consent at any time (where processing is based on consent)</li>
               <li>Lodge a complaint with the ICO at ico.org.uk</li>
             </ul>
-            <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-gold hover:underline">rob.pragnell@anacruses.co.uk</a>. We will respond within one calendar month.</p>
+            <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent hover:underline">rob.pragnell@anacruses.co.uk</a>. We will respond within one calendar month.</p>
           </div>
 
           <div>
@@ -90,7 +90,7 @@ export default function Privacy() {
             <p>We may update this policy from time to time. The date at the top of this page shows when it was last updated. Significant changes will be notified to newsletter subscribers.</p>
           </div>
 
-          <div className="mt-8 p-5 bg-mist rounded-lg border-l-4 border-gold">
+          <div className="mt-8 p-5 bg-mist rounded-lg border-l-4 border-accent">
             <p className="font-bold text-navy mb-2">Questions about your data?</p>
             <p className="text-gray-600 text-sm mb-3">Contact Rob Pragnell directly — we take data privacy seriously, not least because we advise clients on ISO 27001 information security management.</p>
             <Link href="/contact" className="btn-primary inline-block text-sm">Get in touch</Link>

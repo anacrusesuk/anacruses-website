@@ -7,13 +7,19 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        navy:  { DEFAULT: '#1F4E79', light: '#2E75B6', dark: '#153657' },
-        gold:  { DEFAULT: '#B8860B', light: '#D4A017', dark: '#8B6508' },
+        // Anacruses brand colours (see Anacruses brand guide, December 2026)
+        navy:  { DEFAULT: '#0C3C60', light: '#1B5578', dark: '#082B45' },
+        teal:  { DEFAULT: '#9EE0E0', mid: '#4FB9BD', deep: '#17696F' },
+        silver: { DEFAULT: '#A7B3B3' },
+        ice:   { 50: '#EEF6F7', 100: '#DCEDEF', 200: '#BFDDE1' },
+        // Accent switches by background: deep teal on light, pale teal on navy (app/globals.css)
+        accent: { DEFAULT: 'var(--accent)', dark: 'var(--accent-dark)' },
+        'on-accent': 'var(--on-accent)',
         slate: { DEFAULT: '#2C2C2C' },
-        mist:  { DEFAULT: '#F5F7FA' },
+        mist:  { DEFAULT: '#F5F8F9' },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['"Schibsted Grotesk"', 'system-ui', 'sans-serif'],
       },
     },
   },

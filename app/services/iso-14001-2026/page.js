@@ -75,9 +75,9 @@ export default function Page() {
           <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <span className="bg-gold text-white text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 14001:2026</span>
+          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 14001:2026</span>
           <h1 className="text-4xl font-bold mb-4">Environmental Management Systems — the 2026 Edition</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">ISO 14001:2026 has been published. Certificates to the 2015 edition stay valid during the transition period. Here is what changed and how to move across.</p>
+          <p className="text-xl text-ice-100 max-w-2xl">ISO 14001:2026 has been published. Certificates to the 2015 edition stay valid during the transition period. Here is what changed and how to move across.</p>
         </div>
       </section>
 
@@ -85,12 +85,12 @@ export default function Page() {
         <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
           <div className="md:col-span-2 space-y-5 text-gray-700 leading-relaxed">
 
-            <p className="text-gray-600 leading-relaxed border-l-4 border-gold pl-4 py-1">ISO 14001:2026 became the official edition on 15 April 2026, replacing the 2015 version. The revision is targeted rather than transformative: a new change management clause, a broader view of environmental context, and stronger leadership expectations. A well-functioning system needs refinement, not a rebuild.</p>
+            <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">ISO 14001:2026 became the official edition on 15 April 2026, replacing the 2015 version. The revision is targeted rather than transformative: a new change management clause, a broader view of environmental context, and stronger leadership expectations. A well-functioning system needs refinement, not a rebuild.</p>
 
-            <div className="card border-l-4 border-l-gold">
+            <div className="card border-l-4 border-l-accent">
               <p className="text-sm text-gray-700">
                 Certified to or working towards <strong className="text-navy">ISO 14001:2015</strong>?{' '}
-                <Link href="/services/iso-14001" className="text-gold hover:underline">See our ISO 14001:2015 page →</Link>
+                <Link href="/services/iso-14001" className="text-accent hover:underline">See our ISO 14001:2015 page →</Link>
               </p>
             </div>
 
@@ -119,7 +119,7 @@ export default function Page() {
   "Ask your certification body early about their accreditation timeline"
 ].map(item => (
                 <li key={item} className="flex gap-2 text-sm">
-                  <span className="text-gold flex-shrink-0 mt-1">◆</span>{item}
+                  <span className="text-accent flex-shrink-0 mt-1">◆</span>{item}
                 </li>
               ))}
             </ul>
@@ -154,12 +154,12 @@ export default function Page() {
           </div>
 
           <aside className="space-y-5">
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Rob's ISO 14001 credentials</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
-                <li className="flex gap-2"><span className="text-gold">◆</span>CQI/IRCA Certified Lead Auditor — ISO 14001</li>
-                <li className="flex gap-2"><span className="text-gold">◆</span>Over 20 years implementing ISO standards across multiple sectors</li>
-                <li className="flex gap-2"><span className="text-gold">◆</span>Approved by multiple UKAS-accredited certification bodies</li>
+                <li className="flex gap-2"><span className="text-accent">◆</span>CQI/IRCA Certified Lead Auditor — ISO 14001</li>
+                <li className="flex gap-2"><span className="text-accent">◆</span>Over 20 years implementing ISO standards across multiple sectors</li>
+                <li className="flex gap-2"><span className="text-accent">◆</span>Approved by multiple UKAS-accredited certification bodies</li>
               </ul>
             </div>
             <div className="card">
@@ -171,7 +171,7 @@ export default function Page() {
                   ['ISO 45001 — Health & Safety', '/services/iso-45001'],
                   ['Get Certified — Our Process', '/get-certified'],
                 ].map(([label, href]) => (
-                  <li key={href}><Link href={href} className="text-gold hover:text-gold-dark">{label} →</Link></li>
+                  <li key={href}><Link href={href} className="text-accent hover:text-accent-dark">{label} →</Link></li>
                 ))}
               </ul>
             </div>
@@ -180,11 +180,11 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="bg-gold py-10 text-white text-center">
+      <section className="bg-accent py-10 text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
           <h2 className="text-xl font-bold mb-3">Ready to move to ISO 14001:2026?</h2>
           <p className="opacity-90 mb-5 text-sm">Book a free consultation and we will show you exactly where your system stands against the new edition.</p>
-          <Link href="/contact" className="inline-block bg-white text-gold-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
+          <Link href="/contact" className="inline-block bg-white text-accent-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
             Book a Free Consultation
           </Link>
         </div>

@@ -66,9 +66,9 @@ export default function UKASLaboratory() {
           <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <span className="bg-gold text-white text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 17025:2017 · UKAS</span>
+          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 17025:2017 · UKAS</span>
           <h1 className="text-4xl font-bold mb-4">UKAS Laboratory Accreditation</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             Expert support for testing and calibration laboratories seeking UKAS accreditation to ISO/IEC 17025 — a specialist area that most generalist ISO consultants do not cover.
           </p>
         </div>
@@ -106,7 +106,7 @@ export default function UKASLaboratory() {
                 'Laboratories supplying test services to clients who specify UKAS accreditation as a requirement',
               ].map(item => (
                 <li key={item} className="flex gap-2 text-sm">
-                  <span className="text-gold flex-shrink-0 mt-1">◆</span>{item}
+                  <span className="text-accent flex-shrink-0 mt-1">◆</span>{item}
                 </li>
               ))}
             </ul>
@@ -146,7 +146,7 @@ export default function UKASLaboratory() {
           </div>
 
           <aside className="space-y-5">
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Rob's laboratory accreditation experience</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
@@ -156,7 +156,7 @@ export default function UKASLaboratory() {
                   'Practical understanding of measurement uncertainty and traceability requirements',
                   'Able to support ISO 9001 alongside ISO 17025 where relevant',
                 ].map(c => (
-                  <li key={c} className="flex gap-2"><span className="text-gold">◆</span>{c}</li>
+                  <li key={c} className="flex gap-2"><span className="text-accent">◆</span>{c}</li>
                 ))}
               </ul>
             </div>
@@ -166,15 +166,15 @@ export default function UKASLaboratory() {
               <p className="text-xs text-gray-600 leading-relaxed mb-2">
                 For laboratory services, UKAS accreditation and non-UKAS certification are not equivalent. Many regulatory frameworks, procurement specifications, and contractual requirements specifically require UKAS accreditation — not a certificate from a private certification body.
               </p>
-              <Link href="/about" className="text-gold text-xs font-semibold hover:text-gold-dark">
+              <Link href="/about" className="text-accent text-xs font-semibold hover:text-accent-dark">
                 Read more: UKAS vs non-UKAS explained →
               </Link>
             </div>
 
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Free tool</h3>
               <p className="text-xs text-gray-600 leading-relaxed mb-3">Many laboratories need ISO 9001 alongside UKAS accreditation. Answer four quick questions and get an instant day-count and cost estimate.</p>
-              <Link href="/iso-readiness-assessment" className="text-gold text-xs font-semibold hover:underline">Get your estimate →</Link>
+              <Link href="/iso-readiness-assessment" className="text-accent text-xs font-semibold hover:underline">Get your estimate →</Link>
             </div>
             <div className="card">
               <h3 className="font-bold text-navy mb-2 text-sm">Related services</h3>
@@ -184,7 +184,7 @@ export default function UKASLaboratory() {
                   ['UKAS vs non-UKAS Explained', '/about'],
                   ['Get Certified — Our Process', '/get-certified'],
                 ].map(([label, href]) => (
-                  <li key={href}><Link href={href} className="text-gold hover:text-gold-dark">{label} →</Link></li>
+                  <li key={href}><Link href={href} className="text-accent hover:text-accent-dark">{label} →</Link></li>
                 ))}
               </ul>
             </div>
@@ -193,11 +193,11 @@ export default function UKASLaboratory() {
         </div>
       </section>
 
-      <section className="bg-gold py-10 text-white text-center">
+      <section className="bg-accent py-10 text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
           <h2 className="text-xl font-bold mb-3">Interested in UKAS laboratory accreditation?</h2>
           <p className="opacity-90 mb-5 text-sm">UKAS accreditation is a significant undertaking — but the right preparation makes the process straightforward. Book a free consultation to discuss your laboratory's current position and what is involved.</p>
-          <Link href="/contact" className="inline-block bg-white text-gold-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
+          <Link href="/contact" className="inline-block bg-white text-accent-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
             Book a Free Consultation
           </Link>
         </div>

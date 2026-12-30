@@ -10,9 +10,9 @@ export default function Contact() {
     <>
       <section className="bg-navy text-white py-10">
         <div className="max-w-6xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Contact</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Contact</p>
           <h1 className="text-4xl font-bold mb-4">Get in Touch</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             All initial consultations are free and without obligation. Tell us about your business and we will tell you exactly what is involved.
           </p>
         </div>
@@ -27,7 +27,7 @@ export default function Contact() {
           </div>
 
           <div className="space-y-6">
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-3">What happens next?</h3>
               <ol className="space-y-3 text-sm text-gray-600">
                 {[
@@ -52,7 +52,7 @@ export default function Contact() {
                 Follow Anacruses on LinkedIn for ISO news, practical compliance tips, and regulatory updates.
               </p>
               <a href="https://lnkd.in/eZzbQZPv" target="_blank" rel="noopener noreferrer"
-                 className="text-gold text-sm font-semibold hover:text-gold-dark">
+                 className="text-accent text-sm font-semibold hover:text-accent-dark">
                 Anacruses on LinkedIn →
               </a>
             </div>
@@ -63,7 +63,7 @@ export default function Contact() {
                 Browse ISO training courses from ISOQAR Academy — from foundation level through to Lead Auditor qualification.
               </p>
               <a href="https://tidd.ly/4973Hxg" target="_blank" rel="noopener noreferrer"
-                 className="text-gold text-sm font-semibold hover:text-gold-dark">
+                 className="text-accent text-sm font-semibold hover:text-accent-dark">
                 Browse training courses →
               </a>
             </div>

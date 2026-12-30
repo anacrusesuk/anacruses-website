@@ -34,9 +34,9 @@ export default function About() {
       {/* Hero */}
       <section className="bg-navy text-white py-10">
         <div className="max-w-6xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">About</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">About</p>
           <h1 className="text-4xl font-bold mb-4">Rob Pragnell</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">ISO Lead Auditor · Consultant · Founder of Anacruses Associates Ltd</p>
+          <p className="text-xl text-ice-100 max-w-2xl">ISO Lead Auditor · Consultant · Founder of Anacruses Associates Ltd</p>
         </div>
       </section>
 
@@ -47,7 +47,7 @@ export default function About() {
             {/* Photo on mobile — shows above text */}
             <div className="md:hidden flex justify-center mb-4">
               <img src="/images/rob.jpg" alt="Rob Pragnell — ISO Consultant"
-                   className="w-40 h-40 rounded-full object-cover object-center border-4 border-gold shadow-lg" />
+                   className="w-40 h-40 rounded-full object-cover object-center border-4 border-accent shadow-lg" />
             </div>
             <p>
               I started Anacruses because I kept seeing the same thing — businesses going through ISO certification and not seeing the benefits of their hard work. Often businesses will get the certificate on the wall, then not touch or look at their management system for 12 months.
@@ -83,14 +83,14 @@ export default function About() {
             {/* Photo — desktop */}
             <div className="hidden md:flex justify-center">
               <img src="/images/rob.jpg" alt="Rob Pragnell — ISO Consultant"
-                   className="w-48 h-48 rounded-full object-cover object-center border-4 border-gold shadow-xl" />
+                   className="w-48 h-48 rounded-full object-cover object-center border-4 border-accent shadow-xl" />
             </div>
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-3 text-sm uppercase tracking-wide">Qualifications & Affiliations</h3>
               <ul className="space-y-2">
                 {qualifications.map(q => (
                   <li key={q} className="text-xs text-gray-600 flex gap-2">
-                    <span className="text-gold mt-0.5 flex-shrink-0">◆</span>
+                    <span className="text-accent mt-0.5 flex-shrink-0">◆</span>
                     <span>{q}</span>
                   </li>
                 ))}

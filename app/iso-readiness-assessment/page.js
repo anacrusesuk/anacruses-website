@@ -212,9 +212,9 @@ export default function IsoReadinessAssessment() {
     <>
       <section className="bg-navy text-white py-10 relative overflow-hidden">
         <div className="relative z-10 max-w-4xl mx-auto px-4">
-          <p className="text-gold font-semibold text-sm uppercase tracking-widest mb-3">Free Tool</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Free Tool</p>
           <h1 className="text-4xl font-bold mb-4 max-w-2xl">ISO Readiness &amp; Cost Estimator</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             Four quick questions. A rough day-count and cost for your certification, worked out
             the same way we scope every real engagement — refined on a call, not a sales pitch.
           </p>
@@ -228,7 +228,7 @@ export default function IsoReadinessAssessment() {
               {[1, 2, 3, 4].map((n) => (
                 <div
                   key={n}
-                  className={`h-1.5 flex-1 rounded-full ${n <= step ? 'bg-gold' : 'bg-gray-200'}`}
+                  className={`h-1.5 flex-1 rounded-full ${n <= step ? 'bg-accent' : 'bg-gray-200'}`}
                 />
               ))}
             </div>
@@ -246,8 +246,8 @@ export default function IsoReadinessAssessment() {
                     onClick={() => setSector(s)}
                     className={`text-left px-4 py-3 rounded border text-sm font-medium transition-colors ${
                       sector === s
-                        ? 'border-gold bg-mist text-navy'
-                        : 'border-gray-200 text-slate hover:border-gold'
+                        ? 'border-accent bg-mist text-navy'
+                        : 'border-gray-200 text-slate hover:border-accent'
                     }`}
                   >
                     {s}
@@ -277,15 +277,15 @@ export default function IsoReadinessAssessment() {
                     key={s.code}
                     className={`flex items-center gap-3 px-4 py-3 rounded border text-sm font-medium cursor-pointer transition-colors ${
                       standards.includes(s.code)
-                        ? 'border-gold bg-mist text-navy'
-                        : 'border-gray-200 text-slate hover:border-gold'
+                        ? 'border-accent bg-mist text-navy'
+                        : 'border-gray-200 text-slate hover:border-accent'
                     }`}
                   >
                     <input
                       type="checkbox"
                       checked={standards.includes(s.code)}
                       onChange={() => toggleStandard(s.code)}
-                      className="accent-gold"
+                      className="accent-accent"
                     />
                     {s.label}
                   </label>
@@ -293,7 +293,7 @@ export default function IsoReadinessAssessment() {
               </div>
 
               {standards.includes('17025') && (
-                <div className="mt-4 px-4 py-3 rounded border border-gold bg-mist">
+                <div className="mt-4 px-4 py-3 rounded border border-accent bg-mist">
                   <label className="block text-sm font-medium text-navy mb-1">
                     How many lab sites or locations does this cover?
                   </label>
@@ -303,7 +303,7 @@ export default function IsoReadinessAssessment() {
                     min={1}
                     value={labSites}
                     onChange={(e) => setLabSites(Math.max(1, parseInt(e.target.value, 10) || 1))}
-                    className="w-24 border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold"
+                    className="w-24 border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent"
                   />
                 </div>
               )}
@@ -334,8 +334,8 @@ export default function IsoReadinessAssessment() {
                     key={s.value}
                     className={`flex items-center gap-3 px-4 py-3 rounded border text-sm font-medium cursor-pointer transition-colors ${
                       status === s.value
-                        ? 'border-gold bg-mist text-navy'
-                        : 'border-gray-200 text-slate hover:border-gold'
+                        ? 'border-accent bg-mist text-navy'
+                        : 'border-gray-200 text-slate hover:border-accent'
                     }`}
                   >
                     <input
@@ -343,7 +343,7 @@ export default function IsoReadinessAssessment() {
                       name="status"
                       checked={status === s.value}
                       onChange={() => setStatus(s.value)}
-                      className="accent-gold"
+                      className="accent-accent"
                     />
                     {s.label}
                   </label>
@@ -379,7 +379,7 @@ export default function IsoReadinessAssessment() {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="e.g. Sarah"
-                    className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold"
+                    className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent"
                   />
                 </div>
                 <div>
@@ -391,7 +391,7 @@ export default function IsoReadinessAssessment() {
                     value={company}
                     onChange={(e) => setCompany(e.target.value)}
                     placeholder="e.g. Acme Ltd"
-                    className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold"
+                    className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent"
                   />
                 </div>
                 <div>
@@ -404,7 +404,7 @@ export default function IsoReadinessAssessment() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@yourcompany.co.uk"
-                    className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold"
+                    className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent"
                   />
                 </div>
 
@@ -436,7 +436,7 @@ export default function IsoReadinessAssessment() {
 
           {step === 5 && result && (
             <div>
-              <div className="card border-t-4 border-t-gold mb-6">
+              <div className="card border-t-4 border-t-accent mb-6">
                 <h2 className="text-xl font-bold text-navy mb-1">
                   ✓ Your estimate is on its way to your inbox
                 </h2>
@@ -453,14 +453,14 @@ export default function IsoReadinessAssessment() {
                       <div
                         key={t.key}
                         className={`flex items-center justify-between px-4 py-3 rounded border ${
-                          result.suggested === t.key ? 'border-gold bg-mist' : 'border-gray-200'
+                          result.suggested === t.key ? 'border-accent bg-mist' : 'border-gray-200'
                         }`}
                       >
                         <div>
                           <p className="font-bold text-navy text-sm">
                             {t.label}
                             {result.suggested === t.key && (
-                              <span className="ml-2 text-gold text-xs font-semibold uppercase tracking-wide">
+                              <span className="ml-2 text-accent text-xs font-semibold uppercase tracking-wide">
                                 Likely fit
                               </span>
                             )}
@@ -515,7 +515,7 @@ export default function IsoReadinessAssessment() {
                           value={qaAnswers[q.id] || ''}
                           onChange={(e) => setQaAnswers((prev) => ({ ...prev, [q.id]: e.target.value }))}
                           rows={2}
-                          className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-gold"
+                          className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent"
                         />
                       </div>
                     ))}

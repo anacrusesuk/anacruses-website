@@ -74,9 +74,9 @@ export default function ISO27001() {
           <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <span className="bg-gold text-white text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 27001:2022</span>
+          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 27001:2022</span>
           <h1 className="text-4xl font-bold mb-4">Information Security Management Systems</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             Protect your data, prove it to clients, and meet the security requirements that IT, finance, and healthcare supply chains increasingly demand.
           </p>
         </div>
@@ -86,7 +86,7 @@ export default function ISO27001() {
         <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
           <div className="md:col-span-2 space-y-5 text-gray-700 leading-relaxed">
 
-            <p className="text-gray-600 leading-relaxed border-l-4 border-gold pl-4 py-1">
+            <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">
               ISO 27001:2022 is the international standard for Information Security Management Systems. It provides a framework for managing information security risks and protecting the confidentiality, integrity, and availability of data. It is the benchmark credential for IT, financial services, healthcare, and public sector supply chains, and is increasingly required by cyber insurers. UK certification takes 12 to 20 weeks for an SME.
             </p>
 
@@ -111,7 +111,7 @@ export default function ISO27001() {
                 'Need to demonstrate compliance with UK GDPR alongside their data protection obligations',
               ].map(item => (
                 <li key={item} className="flex gap-2 text-sm">
-                  <span className="text-gold flex-shrink-0 mt-1">◆</span>{item}
+                  <span className="text-accent flex-shrink-0 mt-1">◆</span>{item}
                 </li>
               ))}
             </ul>
@@ -186,7 +186,7 @@ export default function ISO27001() {
           </div>
 
           <aside className="space-y-5">
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Rob's ISO 27001 credentials</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
@@ -196,7 +196,7 @@ export default function ISO27001() {
                   'Experience in IT, financial services, healthcare and professional services',
                   'BSI BridgeAI community participant — AI and information security',
                 ].map(c => (
-                  <li key={c} className="flex gap-2"><span className="text-gold">◆</span>{c}</li>
+                  <li key={c} className="flex gap-2"><span className="text-accent">◆</span>{c}</li>
                 ))}
               </ul>
             </div>
@@ -206,15 +206,15 @@ export default function ISO27001() {
                 Cyber insurers are increasingly requiring ISO 27001 certification — or at minimum, evidence of ISO 27001-equivalent controls — as a condition of cover. Achieving certification can reduce your premium and significantly strengthens your position when making a claim.
               </p>
             </div>
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Free resource</h3>
               <p className="text-xs text-gray-600 leading-relaxed mb-3">Download the free ISO 27001 Certification Checklist — all seven areas your certification body will examine, with every required item listed.</p>
-              <Link href="/iso-27001-checklist" className="text-gold text-xs font-semibold hover:underline">Download free checklist →</Link>
+              <Link href="/iso-27001-checklist" className="text-accent text-xs font-semibold hover:underline">Download free checklist →</Link>
             </div>
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Free tool</h3>
               <p className="text-xs text-gray-600 leading-relaxed mb-3">Not sure where you'd land on cost or timeline? Answer four quick questions and get an instant day-count and cost estimate for ISO 27001.</p>
-              <Link href="/iso-readiness-assessment" className="text-gold text-xs font-semibold hover:underline">Get your estimate →</Link>
+              <Link href="/iso-readiness-assessment" className="text-accent text-xs font-semibold hover:underline">Get your estimate →</Link>
             </div>
             <div className="card">
               <h3 className="font-bold text-navy mb-2 text-sm">Related services</h3>
@@ -225,7 +225,7 @@ export default function ISO27001() {
                   ['UKAS Laboratory Accreditation', '/services/ukas-laboratory'],
                   ['Get Certified — Our Process', '/get-certified'],
                 ].map(([label, href]) => (
-                  <li key={href}><Link href={href} className="text-gold hover:text-gold-dark">{label} →</Link></li>
+                  <li key={href}><Link href={href} className="text-accent hover:text-accent-dark">{label} →</Link></li>
                 ))}
               </ul>
             </div>
@@ -234,11 +234,11 @@ export default function ISO27001() {
         </div>
       </section>
 
-      <section className="bg-gold py-10 text-white text-center">
+      <section className="bg-accent py-10 text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
           <h2 className="text-xl font-bold mb-3">Ready to get ISO 27001 certified?</h2>
           <p className="opacity-90 mb-5 text-sm">Book a free consultation and we will explain exactly what the 2022 standard requires and how long implementation will take for your business.</p>
-          <Link href="/contact" className="inline-block bg-white text-gold-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
+          <Link href="/contact" className="inline-block bg-white text-accent-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
             Book a Free Consultation
           </Link>
         </div>

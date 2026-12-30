@@ -164,7 +164,7 @@ export default function ContactForm() {
       {error && <p className="text-sm text-red-600">{error}</p>}
 
       <button type="submit" disabled={submitting}
-        className="w-full bg-gold hover:bg-gold-dark text-white font-semibold py-3 rounded transition-colors text-sm tracking-wide disabled:opacity-60">
+        className="w-full bg-accent hover:bg-accent-dark text-on-accent font-semibold py-3 rounded transition-colors text-sm tracking-wide disabled:opacity-60">
         {submitting ? 'Sending…' : 'Send Message'}
       </button>
       <p className="text-xs text-gray-400 text-center">We aim to respond within one business day.</p>

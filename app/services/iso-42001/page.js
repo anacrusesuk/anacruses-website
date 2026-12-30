@@ -66,9 +66,9 @@ export default function ISO42001() {
           <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <span className="bg-gold text-white text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 42001:2023</span>
+          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 42001:2023</span>
           <h1 className="text-4xl font-bold mb-4">Artificial Intelligence Management Systems</h1>
-          <p className="text-xl text-blue-100 max-w-2xl">
+          <p className="text-xl text-ice-100 max-w-2xl">
             The world's first international standard for AI governance. Build client trust in your AI systems — and get ahead of the regulatory curve.
           </p>
         </div>
@@ -78,7 +78,7 @@ export default function ISO42001() {
         <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-10">
           <div className="md:col-span-2 space-y-5 text-gray-700 leading-relaxed">
 
-            <p className="text-gray-600 leading-relaxed border-l-4 border-gold pl-4 py-1">
+            <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">
               ISO 42001:2023 is the world's first international standard for Artificial Intelligence Management Systems. It provides a framework for responsible AI governance — managing the risks associated with AI systems, demonstrating ethical AI use to clients and regulators, and providing evidence of compliance with the EU AI Act and emerging UK AI policy. UK certification is a new and growing area; most organisations are currently in the implementation phase.
             </p>
 
@@ -109,7 +109,7 @@ export default function ISO42001() {
                 'Businesses building an ESG framework that includes technology governance',
               ].map(item => (
                 <li key={item} className="flex gap-2 text-sm">
-                  <span className="text-gold flex-shrink-0 mt-1">◆</span>{item}
+                  <span className="text-accent flex-shrink-0 mt-1">◆</span>{item}
                 </li>
               ))}
             </ul>
@@ -172,7 +172,7 @@ export default function ISO42001() {
           </div>
 
           <aside className="space-y-5">
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Rob's ISO 42001 credentials</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
@@ -182,20 +182,20 @@ export default function ISO42001() {
                   'Participant in BSI BridgeAI standards community',
                   'Delivering ISO 42001 consultancy since 2024',
                 ].map(c => (
-                  <li key={c} className="flex gap-2"><span className="text-gold">◆</span>{c}</li>
+                  <li key={c} className="flex gap-2"><span className="text-accent">◆</span>{c}</li>
                 ))}
               </ul>
             </div>
             <div className="card bg-navy text-white">
-              <h3 className="font-bold text-gold mb-2 text-sm">Get ahead of the curve</h3>
-              <p className="text-xs text-blue-100 leading-relaxed">
+              <h3 className="font-bold text-accent mb-2 text-sm">Get ahead of the curve</h3>
+              <p className="text-xs text-ice-100 leading-relaxed">
                 ISO 42001 is new enough that very few UK businesses have achieved certification. Early certification positions your organisation as a leader in responsible AI — before it becomes a basic compliance requirement.
               </p>
             </div>
-            <div className="card border-t-4 border-t-gold">
+            <div className="card border-t-4 border-t-accent">
               <h3 className="font-bold text-navy mb-2 text-sm">Free tool</h3>
               <p className="text-xs text-gray-600 leading-relaxed mb-3">Not sure where you'd land on cost or timeline? Answer four quick questions and get an instant day-count and cost estimate for ISO 42001.</p>
-              <Link href="/iso-readiness-assessment" className="text-gold text-xs font-semibold hover:underline">Get your estimate →</Link>
+              <Link href="/iso-readiness-assessment" className="text-accent text-xs font-semibold hover:underline">Get your estimate →</Link>
             </div>
             <div className="card">
               <h3 className="font-bold text-navy mb-2 text-sm">Related services</h3>
@@ -205,7 +205,7 @@ export default function ISO42001() {
                   ['ISO 9001 — Quality', '/services/iso-9001'],
                   ['Get Certified — Our Process', '/get-certified'],
                 ].map(([label, href]) => (
-                  <li key={href}><Link href={href} className="text-gold hover:text-gold-dark">{label} →</Link></li>
+                  <li key={href}><Link href={href} className="text-accent hover:text-accent-dark">{label} →</Link></li>
                 ))}
               </ul>
             </div>
@@ -214,11 +214,11 @@ export default function ISO42001() {
         </div>
       </section>
 
-      <section className="bg-gold py-10 text-white text-center">
+      <section className="bg-accent py-10 text-white text-center">
         <div className="max-w-2xl mx-auto px-4">
           <h2 className="text-xl font-bold mb-3">Interested in ISO 42001?</h2>
           <p className="opacity-90 mb-5 text-sm">This is an emerging standard and many organisations are still at the 'what does it mean for us?' stage. Book a free conversation — no commitment required.</p>
-          <Link href="/contact" className="inline-block bg-white text-gold-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
+          <Link href="/contact" className="inline-block bg-white text-accent-dark font-bold px-8 py-3 rounded hover:bg-gray-100 transition-colors">
             Book a Free Consultation
           </Link>
         </div>
