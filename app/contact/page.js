@@ -66,6 +66,7 @@ export default function Contact() {
                  className="text-accent text-sm font-semibold hover:text-accent-dark">
                 Browse training courses →
               </a>
+              <p className="text-xs text-gray-600 mt-3">Ad: we earn a commission when you book through this link. It doesn&apos;t change the price you pay.</p>
             </div>
           </div>
         </div>

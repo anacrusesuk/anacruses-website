@@ -8,6 +8,15 @@ function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
+// Greeting uses the first name only. Keeps the full name if it starts with a title or an initial.
+function firstName(full) {
+  const parts = String(full || '').trim().split(/\s+/);
+  const first = parts[0] || '';
+  const bare = first.replace(/\./g, '');
+  if (bare.length < 2 || /^(mr|mrs|ms|miss|mx|dr|prof|professor|sir|dame|lord|lady|rev|reverend)$/i.test(bare)) return parts.join(' ');
+  return first;
+}
+
 exports.handler = async function (event) {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: 'Method not allowed' };
@@ -83,7 +92,7 @@ exports.handler = async function (event) {
 <h1 style="margin:20px 0 0;color:#ffffff;font-size:22px;line-height:1.3;">Your ISO 9001 Certification Checklist</h1>
 </td></tr>
 <tr><td style="background:#ffffff;padding:32px;">
-<p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">${safeName ? `Hi ${safeName},` : 'Hi,'}</p>
+<p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">${safeName ? `Hi ${escapeHtml(firstName(name))},` : 'Hi,'}</p>
 <p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">Thank you for downloading the ISO 9001 Certification Checklist. Your PDF is ready below.</p>
 <table cellpadding="0" cellspacing="0" style="margin:24px 0;"><tr>
 <td style="background:#17696F;border-radius:4px;">
