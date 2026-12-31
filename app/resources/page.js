@@ -49,12 +49,10 @@ export default function Resources() {
               <p className="text-gray-500 text-sm mb-4">For UK business owners and managers who want to stay ahead on ISO certification and compliance.</p>
               <iframe title="Newsletter sign-up form"
                 width="100%"
-                height="480"
                 src="https://b063a5c1.sibforms.com/serve/MUIFAPGvQY5DN6LOdavajVvyLw4R1MXk_AIA_f-IdW0tmuA8kf5yEURjcB1QlFcgauY8lW7MAgjWIPwfx8315ujTtFrwl6NjI6gGvziVhBZxANAIrkii_YhF4kpUsxN369YhJ5mgMwtnpPgclTmhIUXtzOOHB22zSj0ObwBdTNGfdpI_G52yZ96eUmyFMDQRkS_yqdJfSygUsV-ZWg=="
                 frameBorder="0"
-                scrolling="no"
                 allowFullScreen
-                style={{display:'block', maxWidth:'100%', border:'none'}}
+                className="block w-full max-w-full border-0 h-[700px] sm:h-[600px]"
               />
             </div>
           </div>
