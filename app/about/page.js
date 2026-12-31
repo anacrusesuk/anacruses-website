@@ -8,12 +8,12 @@ export const metadata = {
 const qualifications = [
   'CQI Certified Lead Auditor — ISO 9001, 14001 & 45001',
   'TRECCERT Certified Lead Auditor — ISO 27001 & 42001',
-  'ISO 42001 Practitioner',
+  'ISO 42001 Implementer and Practitioner',
   'ISO 27001 Implementer — BSI',
   'TRECCERT-accredited ISO Standards Trainer',
   'IOSH Managing Safely',
   'PRINCE2 Practitioner',
-  'Member, IAN (International Associates Network)',
+  'Member, ISOQAR Associate Network (IAN)',
   'Member, Chartered College of Teaching Professional Framework',
   'Contributor, ISO ESG Committee',
   'Participant, BSI BridgeAI Standards Community',
@@ -120,7 +120,7 @@ export default function About() {
               Anacruses Associates Ltd was founded to provide independent, expert ISO consultancy to UK businesses of all sizes. The name reflects a core belief: that the journey to certification — and the improvement it drives — matters as much as the certificate itself.
             </p>
             <p>
-              We are based in Hertfordshire and work with clients across the UK, delivering consultancy remotely or on-site depending on your preference and the scope of work. We are members of the IAN (International Associates Network) and the Chartered College of Teaching Professional Framework.
+              We are based in Hertfordshire and work with clients across the UK, delivering consultancy remotely or on-site depending on your preference and the scope of work. We are members of the ISOQAR Associate Network (IAN) and the Chartered College of Teaching Professional Framework.
             </p>
             <p>
               Anacruses works closely with leading UKAS-accredited certification bodies — including ISOQAR, with whom we have a strong working relationship — and can recommend the right body for your specific sector, size, and timescales.

@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'ISO Consultant UK — Anacruses Associates Ltd',
-  description: 'Expert ISO consultancy for UK businesses. CQI/IRCA certified Lead Auditor with 20+ years experience. ISO 9001, 14001, 27001, 45001 and 42001.',
+  description: 'Expert ISO consultancy for UK businesses. CQI/IRCA and TRECCERT certified Lead Auditor with 20+ years experience. ISO 9001, 14001, 27001, 45001 and 42001.',
 };
 
 const services = [
@@ -78,7 +78,7 @@ export default function Home() {
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
           "name": "Anacruses Associates Ltd",
-          "description": "Expert ISO consultancy for UK businesses. CQI/IRCA certified Lead Auditor.",
+          "description": "Expert ISO consultancy for UK businesses. CQI/IRCA and TRECCERT certified Lead Auditor.",
           "url": "https://anacruses.co.uk",
           "telephone": "07792259840",
           "email": "assurance@anacruses.co.uk",
