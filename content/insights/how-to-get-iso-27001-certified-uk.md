@@ -13,7 +13,7 @@ faq:
   - question: "Can a small business get ISO 27001 certified?"
     answer: "Yes. ISO 27001 is designed to be scalable to any organisation size. A ten-person IT consultancy can achieve a rigorous, auditable ISMS with a proportionate set of controls."
   - question: "What certification body should I use for ISO 27001 in the UK?"
-    answer: "Use a UKAS-accredited certification body. Well-regarded options include BSI, Bureau Veritas, LRQA, NQA, and Alcumus ISOQAR. The right choice depends on your sector, your clients' preferences, and commercial terms."
+    answer: "Use a UKAS-accredited certification body. Well-regarded options include BSI, Bureau Veritas, LRQA, NQA, and ISOQAR. The right choice depends on your sector, your clients' preferences, and commercial terms."
 ---
 
 ISO 27001 certification in the UK involves five stages: gap analysis, risk assessment and Statement of Applicability, implementation of Annex A controls, internal audit, and certification audit with a UKAS-accredited body. For a UK SME, the process takes 12 to 20 weeks and costs between £8,000 and £25,000 in total, including consultancy and certification body fees.
@@ -84,7 +84,7 @@ Yes. ISO 27001 is designed to be scalable to any organisation size. A ten-person
 
 **What certification body should I use for ISO 27001 in the UK?**
 
-Use a UKAS-accredited certification body. Well-regarded UKAS-accredited bodies for ISO 27001 in the UK include BSI, Bureau Veritas, LRQA, NQA, and Alcumus ISOQAR. The right choice depends on your sector, your clients' preferences, and commercial terms — we advise on this as part of our consultancy.
+Use a UKAS-accredited certification body. Well-regarded UKAS-accredited bodies for ISO 27001 in the UK include BSI, Bureau Veritas, LRQA, NQA, and ISOQAR. The right choice depends on your sector, your clients' preferences, and commercial terms — we advise on this as part of our consultancy.
 
 **Free resource: ISO 27001 Certification Checklist**
 

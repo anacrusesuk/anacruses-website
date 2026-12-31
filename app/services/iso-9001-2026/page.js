@@ -14,7 +14,7 @@ const FAQS = [
   },
   {
     "q": "When do I have to transition to ISO 9001:2026?",
-    "a": "The transition period is expected to run for three years from publication in September 2026, to around September 2029. Your certification body will confirm the exact date for your certificate."
+    "a": "The transition period runs for three years from publication in September 2026, to 30 September 2029. Your certification body will agree when to audit you against the new edition."
   },
   {
     "q": "Do I need to rewrite my quality management system?",
@@ -106,7 +106,7 @@ export default function Page() {
             </div>
 
             <h2 className="text-2xl font-bold text-navy mt-6">Transition timeline</h2>
-            <p>Certification bodies are expected to offer a three-year transition period from publication in September 2026, taking the deadline to around September 2029. Your exact date will be confirmed by your certification body.</p>
+            <p>There is a three-year transition period from publication in September 2026, with a deadline of 30 September 2029. Your certification body will agree when to audit you against the new edition.</p>
             <p>Certification bodies typically need nine to twelve months to gain accreditation for a new edition, so the first ISO 9001:2026 certificates are realistically expected around mid-to-late 2027. Start planning early: auditor capacity tightens as the deadline approaches.</p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">What to do now</h2>
@@ -149,7 +149,7 @@ export default function Page() {
             </div>
 
             <div className="pt-4">
-              <Link href="/contact" className="btn-primary">Book a ISO 9001:2026 gap check →</Link>
+              <Link href="/contact" className="btn-primary">Book an ISO 9001:2026 gap check →</Link>
             </div>
           </div>
 
@@ -166,7 +166,7 @@ export default function Page() {
               <h3 className="font-bold text-navy mb-2 text-sm">Related services</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
-                  ['ISO 9001:2015 — current edition', '/services/iso-9001'],
+                  ['ISO 9001:2015 — previous edition', '/services/iso-9001'],
                   ['ISO 14001 — Environmental:2026', '/services/iso-14001-2026'],
                   ['ISO 45001 — Health & Safety', '/services/iso-45001'],
                   ['Get Certified — Our Process', '/get-certified'],

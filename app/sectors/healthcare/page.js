@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'ISO 27001 & ISO 42001 for Healthcare | Anacruses Associates',
-  description: 'ISO 27001 cybersecurity and ISO 42001 AI governance for digital health, medtech, and healthcare providers. GDPR-compliant. Free consultation.',
+  description: 'ISO 27001 cybersecurity and ISO 42001 AI governance for digital health, medtech, and healthcare providers. Free consultation.',
 };
 
 export default function HealthcarePage() {

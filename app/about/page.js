@@ -65,7 +65,7 @@ export default function About() {
               I am also a TRECCERT-accredited trainer, which means I can train your team — from awareness sessions through to Lead Auditor qualification — without needing to bring in a separate provider.
             </p>
             <p>
-              Outside of client work, I have sat on the ISO ESG Committee and contribute to the BSI BridgeAI community, which means I am directly involved in shaping the standards your business will need to meet in the years ahead. When ISO 42001 becomes a procurement requirement, or when the revisions to ISO 9001 and 14001 land, Anacruses clients will not be reading about it in a newsletter — they will have been briefed months in advance.
+              Outside of client work, I have sat on the ISO ESG Committee and contribute to the BSI BridgeAI community, which means I am directly involved in shaping the standards your business will need to meet in the years ahead. When ISO 42001 becomes a procurement requirement, or when a standard you hold is revised, as ISO 9001 and ISO 14001 were in 2026, Anacruses clients will not be reading about it in a newsletter — they will have been briefed months in advance.
             </p>
             <p>
               I work directly with every Anacruses client. You will not be handed to a subcontractor or a junior consultant after the first call. If you are talking to me, I am the person doing the work.

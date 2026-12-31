@@ -74,7 +74,7 @@ No. ISO 9001 is a voluntary standard. However, it is required by many contracts 
 
 **What is the difference between ISO 9001:2015 and the proposed 2026 revision?**
 
-ISO 9001:2026 is currently in development and is expected to be published in late 2026 or 2027. Early drafts suggest the revision will place greater emphasis on organisational resilience, digital information management, and sustainability alignment. Organisations certified to ISO 9001:2015 will have a transition period — likely three years from publication — before the new standard becomes mandatory. We are monitoring the revision closely and advising clients on changes as the standard develops.
+ISO 9001:2026 was published on 16 September 2026. The changes are targeted: more emphasis on quality culture and ethics, a clearer split between risk and opportunity, and the 2024 climate change amendment built in. If you are certified to ISO 9001:2015, you have until 30 September 2029 to move across. [See what has changed](/services/iso-9001-2026/).
 
 **How often does an ISO 9001 certificate need renewing?**
 

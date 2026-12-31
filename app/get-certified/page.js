@@ -29,7 +29,7 @@ const process = [
   {
     num: '5',
     title: 'Certification',
-    desc: 'We support you through Stage 1 and Stage 2 audits with your chosen UKAS-accredited certification body, helping to respond to any findings and ensuring you come out with your certificate.',
+    desc: 'We support you through Stage 1 and Stage 2 audits with your chosen UKAS-accredited certification body, and help you respond to any findings along the way.',
   },
 ];
 

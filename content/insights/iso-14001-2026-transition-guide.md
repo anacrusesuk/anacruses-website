@@ -7,7 +7,7 @@ tag: "ISO 14001"
 author: "Rob Pragnell"
 faq:
   - question: "When do I need to transition to ISO 14001:2026?"
-    answer: "The transition period runs for approximately three years from the standard's publication in April 2026, taking the deadline to around spring 2029. Certification bodies will confirm the exact date for your certificate — check with them directly rather than relying on the general estimate."
+    answer: "The transition period runs for three years from the standard's publication in April 2026, with a deadline of 30 April 2029. Your certification body will agree when to audit you against the new edition."
   - question: "Is my current ISO 14001:2015 certificate still valid?"
     answer: "Yes. Certificates issued to ISO 14001:2015 remain valid throughout the transition period, provided you continue to maintain conformity and complete your normal surveillance and recertification audits on schedule."
   - question: "What's actually new in the 2026 edition?"

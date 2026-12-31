@@ -14,7 +14,7 @@ const FAQS = [
   },
   {
     "q": "When do I need to transition to ISO 14001:2026?",
-    "a": "Approximately three years from publication in April 2026, to around spring 2029. Check the exact date with your certification body."
+    "a": "Three years from publication in April 2026, to 30 April 2029. Your certification body will agree when to audit you against the new edition."
   },
   {
     "q": "What is new in ISO 14001:2026?",
@@ -106,7 +106,7 @@ export default function Page() {
             </div>
 
             <h2 className="text-2xl font-bold text-navy mt-6">Transition timeline</h2>
-            <p>The transition period runs for approximately three years from publication in April 2026, taking the deadline to around spring 2029. Your certification body will confirm the exact date for your certificate.</p>
+            <p>The transition period runs for three years from publication in April 2026, with a deadline of 30 April 2029. Your certification body will agree when to audit you against the new edition.</p>
             <p>Certification bodies need nine to twelve months after publication to gain accreditation, so widespread transition audits are unlikely before 2027. The usable window is closer to eighteen months than three years, and auditor availability will tighten towards the deadline.</p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">What to do now</h2>
@@ -149,7 +149,7 @@ export default function Page() {
             </div>
 
             <div className="pt-4">
-              <Link href="/contact" className="btn-primary">Book a ISO 14001:2026 gap check →</Link>
+              <Link href="/contact" className="btn-primary">Book an ISO 14001:2026 gap check →</Link>
             </div>
           </div>
 
@@ -166,7 +166,7 @@ export default function Page() {
               <h3 className="font-bold text-navy mb-2 text-sm">Related services</h3>
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
-                  ['ISO 14001:2015 — current edition', '/services/iso-14001'],
+                  ['ISO 14001:2015 — previous edition', '/services/iso-14001'],
                   ['ISO 9001 — Quality:2026', '/services/iso-9001-2026'],
                   ['ISO 45001 — Health & Safety', '/services/iso-45001'],
                   ['Get Certified — Our Process', '/get-certified'],

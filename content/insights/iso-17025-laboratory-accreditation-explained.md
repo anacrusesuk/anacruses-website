@@ -20,7 +20,7 @@ Most UK businesses assume that if they hold an ISO certificate, they are covered
 
 **Accreditation, not certification**
 
-The first distinction catches most people out. With ISO 9001, ISO 14001 or ISO 27001, a business chooses a certification body from a UKAS-accredited list — BSI, NQA, Alcumus ISOQAR, and others compete for that work. Laboratory accreditation doesn't work that way. UKAS (the United Kingdom Accreditation Service) is the sole national accreditation body for the UK, and it assesses laboratories directly against ISO/IEC 17025. There is no shortlist to choose from. You are dealing with UKAS, full stop.
+The first distinction catches most people out. With ISO 9001, ISO 14001 or ISO 27001, a business chooses a certification body from a UKAS-accredited list — BSI, NQA, ISOQAR, and others compete for that work. Laboratory accreditation doesn't work that way. UKAS (the United Kingdom Accreditation Service) is the sole national accreditation body for the UK, and it assesses laboratories directly against ISO/IEC 17025. There is no shortlist to choose from. You are dealing with UKAS, full stop.
 
 **Why it isn't like other ISO standards**
 

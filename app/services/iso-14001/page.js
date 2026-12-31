@@ -160,7 +160,7 @@ export default function ISO14001() {
                   a: 'An element of your operations that interacts with the environment — energy use, waste, water, emissions. ISO 14001 requires you to identify significant aspects and manage associated impacts.',
                 },
                 {
-                  q: 'What is changing in ISO 14001:2026?',
+                  q: 'What changed in ISO 14001:2026?',
                   a: 'ISO 14001:2026 was published in April 2026. It adds a new change management clause (6.3), broadens environmental context to include biodiversity, pollution and resource availability, and builds in the 2024 climate change amendment. 2015 certificates stay valid during the transition period.',
                 },
               ].map(({ q, a }) => (

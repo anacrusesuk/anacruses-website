@@ -7,14 +7,16 @@ tag: "ISO 9001"
 author: "Rob Pragnell"
 faq:
   - question: "When is ISO 9001:2026 being published?"
-    answer: "The Final Draft International Standard (FDIS) ballot closed on 9 July 2026. Approval at this stage is near-certain, and publication is expected in September 2026, on the original schedule."
+    answer: "ISO 9001:2026 was published on 16 September 2026."
   - question: "What's actually changing in ISO 9001:2026?"
     answer: "The core requirements in Clauses 4 to 10 change only slightly. The main additions are a new Annex A giving 15 pages of implementation guidance, stronger language on quality culture and ethical behaviour at leadership level, and a clearer split between risk and opportunity thinking. There are no significant new requirements for AI, digital transformation, or sustainability beyond what's already in the standard."
   - question: "Do I need to do anything right now if I'm already certified to ISO 9001:2015?"
-    answer: "No immediate action is required. Your existing certificate remains valid, and the transition period runs for approximately three years from publication, taking it to around 2029."
+    answer: "No immediate action is required. Your existing certificate remains valid, and the transition period runs to 30 September 2029."
   - question: "When will I actually be able to certify to ISO 9001:2026?"
     answer: "Certification bodies need nine to twelve months after publication to gain accreditation to audit the new edition. Realistically, the first ISO 9001:2026 certificates won't be issued before mid-to-late 2027."
 ---
+
+**Update, December 2026:** ISO 9001:2026 was published on 16 September 2026, and the transition period runs to 30 September 2029. This article was written just before publication. [See our ISO 9001:2026 page](/services/iso-9001-2026/) for the current position.
 
 ## A revision that's closer to a refinement than a rewrite
 
@@ -42,7 +44,7 @@ So the practical window looks like this:
 
 - **September 2026** — publication (expected)
 - **Mid-to-late 2027** — certification bodies become accredited and start offering transition audits
-- **Around 2029** — transition deadline; ISO 9001:2015 certificates need to have moved over by this point
+- **30 September 2029** — transition deadline; ISO 9001:2015 certificates need to have moved over by this point
 
 ## What this means for you
 

@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'ISO 27001 & ISO 42001 for Financial Services | Anacruses Associates',
-  description: 'ISO 27001 cybersecurity and ISO 42001 AI governance for fintech, wealth management, and financial firms. FCA-compliant. Free consultation.',
+  description: 'ISO 27001 cybersecurity and ISO 42001 AI governance for fintech, wealth management, and financial firms. Free consultation.',
 };
 
 export default function FinancialPage() {

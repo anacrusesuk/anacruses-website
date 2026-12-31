@@ -9,7 +9,7 @@ faq:
   - question: "What is the difference between UKAS and non-UKAS ISO certification?"
     answer: "UKAS-accredited certification carries independent assurance that the certification body's audits meet international standards. Non-UKAS certification bodies operate legally and can issue genuine ISO certificates, but without independent oversight of their audit process. Most public sector procurement, large private sector supply chains, and regulated industries specify UKAS-accredited certification — a non-UKAS certificate may render a tender bid non-compliant."
   - question: "Which certification bodies are UKAS-accredited for ISO standards in the UK?"
-    answer: "UKAS-accredited certification bodies for ISO management system standards in the UK include BSI, NQA, Alcumus ISOQAR, Bureau Veritas, Lloyd's Register (LRQA), SGS, and others. A full and current list of accredited bodies and the specific standards they are accredited to certify is available on the UKAS website at ukas.com."
+    answer: "UKAS-accredited certification bodies for ISO management system standards in the UK include BSI, NQA, ISOQAR, Bureau Veritas, Lloyd's Register (LRQA), SGS, and others. A full and current list of accredited bodies and the specific standards they are accredited to certify is available on the UKAS website at ukas.com."
   - question: "Does UKAS-accredited certification cost more than non-accredited?"
     answer: "Yes — UKAS-accredited certification typically costs more than non-accredited, reflecting the rigour and independence of the process. For most UK businesses in competitive supply chains, that additional cost is easily justified by the commercial value of the certificate. A cheaper non-UKAS certificate that does not satisfy your target customers' procurement requirements has no commercial value."
   - question: "How do I check if my ISO certificate is UKAS-accredited?"
@@ -32,7 +32,7 @@ Non-UKAS certificates can be appropriate for: internal improvement purposes, mar
 
 **How to check**
 
-The UKAS-accredited certification bodies include BSI, NQA, Alcumus ISOQAR, Bureau Veritas, Lloyd's Register, SGS, and others. A full list of accredited bodies and the standards they are accredited to certify is available on the UKAS website. Your certificate should carry the UKAS crown logo and your certification body's name.
+The UKAS-accredited certification bodies include BSI, NQA, ISOQAR, Bureau Veritas, Lloyd's Register, SGS, and others. A full list of accredited bodies and the standards they are accredited to certify is available on the UKAS website. Your certificate should carry the UKAS crown logo and your certification body's name.
 
 **The practical question**
 

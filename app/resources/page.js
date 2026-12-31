@@ -26,7 +26,7 @@ export default function Resources() {
             <h2 className="text-2xl font-bold text-navy mb-4">What you'll receive</h2>
             <div className="space-y-4">
               {[
-                { title: 'ISO standards updates', body: 'When standards change — including the upcoming ISO 9001 and 14001 revisions — you will hear about it from someone who sits on the committees, not a press release.' },
+                { title: 'ISO standards updates', body: 'When standards change — as ISO 9001 and ISO 14001 did in 2026 — you will hear about it from someone who sits on the committees, not a press release.' },
                 { title: 'Practical certification guidance', body: 'The questions clients ask most often, answered honestly. How long it takes, what it costs, what auditors actually look for.' },
                 { title: 'AI governance and ISO 42001', body: `The standard most businesses haven't heard of yet — but will need. Early briefings on where AI governance is heading.` },
                 { title: 'No spam, ever', body: `Useful content only, when there's something worth saying. Unsubscribe in one click at any time.` },

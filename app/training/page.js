@@ -112,7 +112,7 @@ export default function Training() {
                   <p className="text-gray-600 text-sm leading-relaxed">{c.desc}</p>
                   <a href={AWIN_LINK} target="_blank" rel="noopener noreferrer"
                      className="text-accent text-sm font-semibold mt-3 inline-block hover:text-accent-dark">
-                    View {c.title} courses →
+                    View {c.title.replace(' Courses', '')} courses →
                   </a>
                 </div>
               </div>

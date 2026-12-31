@@ -28,6 +28,7 @@ function renderContent(content) {
         return <ul key={i} className="list-disc pl-5 space-y-1 text-gray-700 text-sm leading-relaxed mb-4">{items.map((item, j) => <li key={j}>{item.slice(2)}</li>)}</ul>;
       }
       const formatted = block
+        .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2" class="underline font-semibold text-navy">$1</a>')
         .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
         .replace(/\*(.*?)\*/g, '<em>$1</em>');
       return <p key={i} className="text-gray-700 leading-relaxed mb-4 text-sm" dangerouslySetInnerHTML={{ __html: formatted }} />;

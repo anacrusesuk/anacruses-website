@@ -14,7 +14,7 @@ faq:
     answer: "UK businesses with EU exposure should first identify which AI systems they develop, deploy, or procure, and assess their risk category under the Act. Second, review whether any of those systems interact with EU customers or are embedded in EU supply chains. Third, consider whether ISO 42001 implementation would provide a practical compliance framework and a credible differentiator."
 ---
 
-The EU AI Act came into full force in August 2024 and its obligations are now binding. For UK businesses operating entirely domestically, the Act has no direct legal effect. But for any organisation that sells to EU customers, procures from EU suppliers, or processes data involving EU citizens, the implications are very real.
+The EU AI Act entered into force in August 2024 and its obligations apply in phases. Some already apply, while the main rules for high-risk AI systems now start from December 2027. For UK businesses operating entirely domestically, the Act has no direct legal effect. But for any organisation that sells to EU customers, procures from EU suppliers, or processes data involving EU citizens, the implications are very real.
 
 **What the EU AI Act requires**
 

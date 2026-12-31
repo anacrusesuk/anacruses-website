@@ -37,7 +37,7 @@ export default function ISO42001() {
                 name: 'How does ISO 42001 relate to the EU AI Act?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'The EU AI Act, which came into full force in 2024, creates compliance obligations for AI systems deployed in or affecting EU markets. ISO 42001 is not legally mandated by the Act, but its framework maps closely to many of the Act\'s requirements — making it an efficient route to demonstrating compliance, particularly for high-risk AI systems.',
+                  text: 'The EU AI Act, which entered into force in August 2024 and applies in phases, creates compliance obligations for AI systems deployed in or affecting EU markets. ISO 42001 is not legally mandated by the Act, but its framework maps closely to many of the Act\'s requirements — making it an efficient route to demonstrating compliance, particularly for high-risk AI systems.',
                 },
               },
               {
@@ -95,7 +95,7 @@ export default function ISO42001() {
               AI is moving from a technical feature to a boardroom governance issue. Clients, investors, regulators and supply chain partners are beginning to ask the same questions about AI that they have asked about data protection and information security — what AI are you using? Who oversees it? What happens when it goes wrong? ISO 42001 gives you a defensible, internationally recognised answer.
             </p>
             <p>
-              The EU AI Act, which came into full force in 2024, creates significant compliance obligations for AI systems deployed in or affecting EU markets. While ISO 42001 is not legally mandated by the Act, its framework maps closely to many of the Act's requirements — making it an efficient route to demonstrating compliance.
+              The EU AI Act, which entered into force in August 2024 and applies in phases, creates significant compliance obligations for AI systems deployed in or affecting EU markets. While ISO 42001 is not legally mandated by the Act, its framework maps closely to many of the Act's requirements — making it an efficient route to demonstrating compliance.
             </p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">Who needs ISO 42001?</h2>
@@ -177,7 +177,7 @@ export default function ISO42001() {
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
                   'TRECCERT certified ISO/IEC 42001 Lead Auditor',
-                  'ISO 42001 Practitioner',
+                  'ISO 42001 Implementer and Practitioner',
                   'Contributor to the ISO ESG Committee',
                   'Participant in BSI BridgeAI standards community',
                   'Delivering ISO 42001 consultancy since 2024',
