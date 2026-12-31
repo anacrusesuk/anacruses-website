@@ -22,7 +22,7 @@ export default function Privacy() {
           <div>
             <h2 className="text-xl font-bold text-navy mb-3">Who we are</h2>
             <p>Anacruses Associates Ltd (Company No. 14420827, VAT No. 468 6796 17) is an ISO management systems consultancy based in Hertfordshire, UK. We are the data controller for personal data collected through this website.</p>
-            <p className="mt-2">Contact: <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent hover:underline">rob.pragnell@anacruses.co.uk</a> &nbsp;|&nbsp; <a href="tel:07792259840" className="text-accent hover:underline">07792 259840</a></p>
+            <p className="mt-2">Contact: <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent underline">rob.pragnell@anacruses.co.uk</a> &nbsp;|&nbsp; <a href="tel:07792259840" className="text-accent underline">07792 259840</a></p>
             <p className="mt-2">We are registered with the Information Commissioner&apos;s Office (ICO).</p>
           </div>
 
@@ -61,7 +61,7 @@ export default function Privacy() {
               <li>Brevo SAS — newsletter and website emails (EU)</li>
               <li>Microsoft — email and document storage</li>
               <li>Atlassian (Trello) — keeping track of enquiries</li>
-              <li>Google LLC — analytics (US, covered by SCCs)</li>
+              <li>Google LLC — analytics, and spam protection on our contact form (US, covered by SCCs)</li>
               <li>Anthropic, PBC — AI-assisted content and administration, including preparing replies to enquiries (US, covered by SCCs)</li>
             </ul>
           </div>
@@ -77,7 +77,7 @@ export default function Privacy() {
               <li>Withdraw consent at any time (where processing is based on consent)</li>
               <li>Lodge a complaint with the ICO at ico.org.uk</li>
             </ul>
-            <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent hover:underline">rob.pragnell@anacruses.co.uk</a>. We will respond within one calendar month.</p>
+            <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent underline">rob.pragnell@anacruses.co.uk</a>. We will respond within one calendar month.</p>
           </div>
 
           <div>
@@ -87,6 +87,7 @@ export default function Privacy() {
               <li><strong>Google Analytics (_ga, _ga_*):</strong> Analytics cookies — set only with your consent</li>
               <li><strong>Brevo (sib_cuid):</strong> Set when you interact with our newsletter signup form</li>
               <li><strong>Cookie consent (anacruses_cookie_consent):</strong> Remembers your cookie preferences</li>
+              <li><strong>Google reCAPTCHA:</strong> Loads on our contact page to protect the form from spam, and may set its own cookies</li>
             </ul>
             <p className="mt-3">You can manage your cookie preferences at any time using the cookie settings link in the footer.</p>
           </div>

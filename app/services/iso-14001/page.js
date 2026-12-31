@@ -81,7 +81,7 @@ export default function ISO14001() {
             <div className="card border-l-4 border-l-accent">
               <p className="text-sm text-gray-700">
                 <strong className="text-navy">ISO 14001:2026 is now published.</strong> Certificates to the 2015 edition remain valid during the transition period.{' '}
-                <Link href="/services/iso-14001-2026" className="text-accent hover:underline">See the ISO 14001:2026 page →</Link>
+                <Link href="/services/iso-14001-2026" className="text-accent underline">See the ISO 14001:2026 page →</Link>
               </p>
             </div>
 

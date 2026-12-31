@@ -22,7 +22,7 @@ export default function ISO45001ThankYou() {
           <div className="md:col-span-2 space-y-6">
             <div className="card border-l-4 border-l-accent">
               <h2 className="font-bold text-navy mb-2">Can't see the email?</h2>
-              <p className="text-gray-600 text-sm leading-relaxed">Check your spam or junk folder — the email comes from rob.pragnell@anacruses.co.uk. If it has not arrived within five minutes, email us directly at{' '}<a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent hover:underline">rob.pragnell@anacruses.co.uk</a>{' '}and we will send the PDF straight to you.</p>
+              <p className="text-gray-600 text-sm leading-relaxed">Check your spam or junk folder — the email comes from rob.pragnell@anacruses.co.uk. If it has not arrived within five minutes, email us directly at{' '}<a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent underline">rob.pragnell@anacruses.co.uk</a>{' '}and we will send the PDF straight to you.</p>
             </div>
             <div className="card">
               <h2 className="font-bold text-navy mb-3">What to read next</h2>
@@ -47,7 +47,7 @@ export default function ISO45001ThankYou() {
               <h3 className="font-bold text-navy mb-3">Book a free consultation</h3>
               <p className="text-gray-600 text-sm mb-4 leading-relaxed">If anything on the checklist raises questions about your own position, book a free no-obligation call.</p>
               <Link href="/contact" className="btn-primary text-xs">Book a call</Link>
-              <p className="text-xs text-gray-400 mt-3">Or call{' '}<a href="tel:07792259840" className="text-accent hover:underline">07792 259840</a></p>
+              <p className="text-xs text-gray-500 mt-3">Or call{' '}<a href="tel:07792259840" className="text-accent underline">07792 259840</a></p>
             </div>
             <div className="card border-t-4 border-t-navy">
               <div className="flex items-center gap-3 mb-3">

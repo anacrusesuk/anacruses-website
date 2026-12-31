@@ -289,11 +289,12 @@ export default function IsoReadinessAssessment() {
 
               {standards.includes('17025') && (
                 <div className="mt-4 px-4 py-3 rounded border border-accent bg-mist">
-                  <label className="block text-sm font-medium text-navy mb-1">
+                  <label htmlFor="est-sites" className="block text-sm font-medium text-navy mb-1">
                     How many lab sites or locations does this cover?
                   </label>
                   <p className="text-gray-500 text-xs mb-2">A lab audit takes a bit longer with more sites — this refines your estimate.</p>
                   <input
+                    id="est-sites"
                     type="number"
                     min={1}
                     value={labSites}
@@ -366,10 +367,11 @@ export default function IsoReadinessAssessment() {
               <p className="text-gray-500 text-sm mb-6">Your rough day-count and cost, worked out from your answers — sent immediately.</p>
               <div className="space-y-4">
                 <div>
-                  <label className="block text-sm font-medium text-navy mb-1">
-                    First name <span className="text-gray-400 font-normal">(optional)</span>
+                  <label htmlFor="est-name" className="block text-sm font-medium text-navy mb-1">
+                    First name <span className="text-gray-500 font-normal">(optional)</span>
                   </label>
                   <input
+                    id="est-name"
                     type="text"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
@@ -378,10 +380,11 @@ export default function IsoReadinessAssessment() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-navy mb-1">
-                    Company <span className="text-gray-400 font-normal">(optional)</span>
+                  <label htmlFor="est-company" className="block text-sm font-medium text-navy mb-1">
+                    Company <span className="text-gray-500 font-normal">(optional)</span>
                   </label>
                   <input
+                    id="est-company"
                     type="text"
                     value={company}
                     onChange={(e) => setCompany(e.target.value)}
@@ -390,10 +393,11 @@ export default function IsoReadinessAssessment() {
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-navy mb-1">
+                  <label htmlFor="est-email" className="block text-sm font-medium text-navy mb-1">
                     Work email address <span className="text-red-500">*</span>
                   </label>
                   <input
+                    id="est-email"
                     type="email"
                     required
                     value={email}
@@ -415,7 +419,7 @@ export default function IsoReadinessAssessment() {
                 </button>
               </div>
 
-              <p className="text-xs text-gray-400 mt-4 leading-relaxed">
+              <p className="text-xs text-gray-500 mt-4 leading-relaxed">
                 We will email you your estimate. We may send you a couple of short follow-up emails about it. Just reply to say no thanks and we&apos;ll stop. The newsletter is only sent if you tick the box.
                 Your data is held securely, and we never sell it or pass it on for marketing.
                 You can unsubscribe at any time.
@@ -509,8 +513,9 @@ export default function IsoReadinessAssessment() {
                   <form onSubmit={handleQaSubmit} className="space-y-4">
                     {QA_QUESTIONS.map((q) => (
                       <div key={q.id}>
-                        <label className="block text-sm font-medium text-navy mb-1">{q.label}</label>
+                        <label htmlFor={`est-${q.id}`} className="block text-sm font-medium text-navy mb-1">{q.label}</label>
                         <textarea
+                          id={`est-${q.id}`}
                           value={qaAnswers[q.id] || ''}
                           onChange={(e) => setQaAnswers((prev) => ({ ...prev, [q.id]: e.target.value }))}
                           rows={2}

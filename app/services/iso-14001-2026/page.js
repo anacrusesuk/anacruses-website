@@ -90,7 +90,7 @@ export default function Page() {
             <div className="card border-l-4 border-l-accent">
               <p className="text-sm text-gray-700">
                 Certified to or working towards <strong className="text-navy">ISO 14001:2015</strong>?{' '}
-                <Link href="/services/iso-14001" className="text-accent hover:underline">See our ISO 14001:2015 page →</Link>
+                <Link href="/services/iso-14001" className="text-accent underline">See our ISO 14001:2015 page →</Link>
               </p>
             </div>
 

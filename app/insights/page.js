@@ -31,7 +31,7 @@ export default function Insights() {
           <div className="md:col-span-2">
             {articles.length === 0 ? (
               <div className="card text-center py-8">
-                <p className="text-gray-400">Articles coming soon.</p>
+                <p className="text-gray-500">Articles coming soon.</p>
               </div>
             ) : (
               <div className="space-y-5">
@@ -39,7 +39,7 @@ export default function Insights() {
                   <Link key={article.slug} href={`/insights/${article.slug}`}
                     className="card block group hover:border-accent border border-transparent">
                     <div className="flex items-center gap-2 mb-2">
-                      <span className="text-xs text-gray-400">{article.date}</span>
+                      <span className="text-xs text-gray-500">{article.date}</span>
                       {article.tag && (
                         <span className="text-xs bg-mist text-navy px-2 py-0.5 rounded font-medium">{article.tag}</span>
                       )}

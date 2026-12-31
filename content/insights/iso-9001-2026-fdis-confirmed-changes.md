@@ -1,10 +1,10 @@
 ---
 title: "ISO 9001:2026: What's Confirmed Now the FDIS Has Closed"
-description: "The ISO 9001:2026 FDIS ballot closed on 9 July 2026, locking in the technical content ahead of publication in September. Here's exactly what's changing and what it means for your transition."
+description: "The final draft of ISO 9001:2026 fixed the technical content, and the standard was published on 16 September 2026. Here's exactly what's changing and what it means for your transition."
 tags: ["ISO 9001"]
 date: "2026-08-10"
 tag: "ISO 9001"
-excerpt: "The ISO 9001:2026 FDIS ballot closed on 9 July 2026, locking in the technical content ahead of publication in September. Here's exactly what's changing and what it means for your transition."
+excerpt: "The final draft of ISO 9001:2026 fixed the technical content, and the standard was published on 16 September 2026. Here's exactly what's changing and what it means for your transition."
 ---
 
 **Update, December 2026:** ISO 9001:2026 was published on 16 September 2026, and the transition period runs to 30 September 2029. This article was written just before publication. [See our ISO 9001:2026 page](/services/iso-9001-2026/) for the current position.

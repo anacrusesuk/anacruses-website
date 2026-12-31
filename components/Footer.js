@@ -90,7 +90,8 @@ export default function Footer() {
             <p>&copy; 2027 Anacruses Associates Ltd. All rights reserved.</p>
             <p>Registered in England and Wales, company number 14420827. Registered office: 5 Ducketts Wharf, South Street, Bishop&apos;s Stortford, Hertfordshire, CM23&nbsp;3AR.</p>
           </div>
-          <div className="shrink-0">
+          <div className="shrink-0 flex gap-4">
+            <button type="button" onClick={() => window.dispatchEvent(new Event('open-cookie-settings'))} className="hover:text-white transition">Cookie settings</button>
             <Link href="/privacy" className="hover:text-white transition">Privacy Policy</Link>
           </div>
         </div>

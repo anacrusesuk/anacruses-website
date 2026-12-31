@@ -28,7 +28,7 @@ export default function ISO27001ThankYou() {
               <p className="text-gray-600 text-sm leading-relaxed">
                 Check your spam or junk folder — the email comes from rob.pragnell@anacruses.co.uk.
                 If it has not arrived within five minutes, email us directly at{' '}
-                <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent hover:underline">
+                <a href="mailto:rob.pragnell@anacruses.co.uk" className="text-accent underline">
                   rob.pragnell@anacruses.co.uk
                 </a>{' '}
                 and we will send the PDF straight to you.
@@ -81,9 +81,9 @@ export default function ISO27001ThankYou() {
                 book a free no-obligation call.
               </p>
               <Link href="/contact" className="btn-primary text-xs">Book a call</Link>
-              <p className="text-xs text-gray-400 mt-3">
+              <p className="text-xs text-gray-500 mt-3">
                 Or call{' '}
-                <a href="tel:07792259840" className="text-accent hover:underline">
+                <a href="tel:07792259840" className="text-accent underline">
                   07792 259840
                 </a>
               </p>

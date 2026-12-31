@@ -2,7 +2,7 @@
 title: "ISO 9001:2026: What's Actually Changing, and When You Need to Care"
 slug: "iso-9001-2026-what-changes"
 date: "2026-07-14"
-excerpt: "The FDIS ballot for ISO 9001:2026 closed on 9 July 2026, with publication expected in September. Here's what's genuinely changing, what isn't, and when it will actually affect your certificate."
+excerpt: "ISO 9001:2026 was published on 16 September 2026. Here's what's genuinely changing, what isn't, and when it will actually affect your certificate."
 tag: "ISO 9001"
 author: "Rob Pragnell"
 faq:

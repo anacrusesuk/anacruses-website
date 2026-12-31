@@ -89,7 +89,7 @@ export default function Training() {
             >
               Browse all ISO training courses →
             </a>
-            <p className="text-xs text-gray-400 mt-3">Opens ISOQAR Academy in a new tab.</p>
+            <p className="text-xs text-gray-500 mt-3">Opens ISOQAR Academy in a new tab.</p>
             <p className="text-xs text-accent-dark font-semibold mt-2">Use code ANACRUSES20 at checkout for 20% off.</p>
             <p className="text-xs text-gray-600 mt-2">Ad: we earn a commission when you book through our ISOQAR Academy links. It doesn&apos;t change the price you pay.</p>
           </div>
@@ -137,7 +137,7 @@ export default function Training() {
           >
             Browse ISOQAR Academy Training Courses
           </a>
-          <p className="text-gray-400 text-xs mt-2 mb-2">
+          <p className="text-gray-500 text-xs mt-2 mb-2">
             You will be taken to ISOQAR Academy's website in a new tab.
           </p>
           <p className="text-accent-dark font-semibold text-sm mb-2">
@@ -147,7 +147,7 @@ export default function Training() {
           <div className="flex justify-center">
             <img src="/images/awin_qrcode.png" alt="Scan to browse ISOQAR Academy courses" className="w-36 h-36" />
           </div>
-          <p className="text-xs text-gray-400 mt-2">Scan to browse courses on mobile</p>
+          <p className="text-xs text-gray-500 mt-2">Scan to browse courses on mobile</p>
         </div>
       </section>
 

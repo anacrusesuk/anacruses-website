@@ -2,12 +2,13 @@ import './globals.css';
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
 import CookieBanner from '../components/CookieBanner';
-import Script from 'next/script';
 
 export const metadata = {
   metadataBase: new URL('https://anacruses.co.uk'),
   title: { default: 'Anacruses — ISO Consultant UK', template: '%s | Anacruses' },
   description: 'Expert ISO consultancy for UK businesses. CQI/IRCA & TRECCERT certified Lead Auditor — ISO 9001, 14001, 27001, 45001 & 42001. 20+ years experience.',
+  // Each page names itself as the main address, so links with tracking codes aren't treated as copies.
+  alternates: { canonical: './' },
   openGraph: {
     siteName: 'Anacruses Associates Ltd',
     locale: 'en_GB',
@@ -56,25 +57,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        <Script
-          strategy="afterInteractive"
-          src="https://www.googletagmanager.com/gtag/js?id=G-TF0NCH6E16"
-        />
-        <Script
-          id="google-analytics"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-TF0NCH6E16', {
-                'anonymize_ip': true,
-                'cookie_flags': 'SameSite=None;Secure'
-              });
-            `,
-          }}
-        />
         <script
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(schemaOrg),

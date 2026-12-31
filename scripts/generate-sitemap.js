@@ -32,6 +32,10 @@ const STATIC_ROUTES = [
   { path: '/sectors/laboratory/',       priority: '0.7', changefreq: 'monthly' },
   { path: '/sectors/financial/',        priority: '0.7', changefreq: 'monthly' },
   { path: '/sectors/healthcare/',       priority: '0.7', changefreq: 'monthly' },
+  { path: '/iso-readiness-assessment/', priority: '0.8', changefreq: 'monthly' },
+  { path: '/iso-9001-checklist/',       priority: '0.7', changefreq: 'monthly' },
+  { path: '/iso-27001-checklist/',      priority: '0.7', changefreq: 'monthly' },
+  { path: '/iso-45001-checklist/',      priority: '0.7', changefreq: 'monthly' },
   { path: '/privacy/',                  priority: '0.3', changefreq: 'yearly'  },
 ];
 

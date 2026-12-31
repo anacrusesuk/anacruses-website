@@ -2,7 +2,8 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Welcome to the ISO Insights Newsletter',
-  description: 'You\'re subscribed! Look for the first email in your inbox.',
+  description: 'You\'re subscribed! Look for a welcome email in your inbox.',
+  robots: { index: false, follow: false },
 };
 
 export default function NewsletterThankYouPage() {

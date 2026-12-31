@@ -38,7 +38,7 @@ export default function Resources() {
               ))}
             </div>
             <div className="mt-6 p-4 bg-mist rounded-lg text-xs text-gray-500 leading-relaxed">
-              By signing up you agree to receive the ISO Insights newsletter, usually once a fortnight, from Anacruses Associates Ltd. Your data will be stored securely by Brevo, and we never sell it or pass it on for marketing. You can unsubscribe at any time. View our <Link href="/privacy" className="text-accent hover:underline">privacy information</Link>.
+              By signing up you agree to receive the ISO Insights newsletter, usually once a fortnight, from Anacruses Associates Ltd. Your data will be stored securely by Brevo, and we never sell it or pass it on for marketing. You can unsubscribe at any time. View our <Link href="/privacy" className="text-accent underline">privacy information</Link>.
             </div>
           </div>
 
@@ -47,7 +47,7 @@ export default function Resources() {
             <div id="newsletter" className="card border-t-4 border-t-accent scroll-mt-24">
               <h2 className="text-xl font-bold text-navy mb-2">Sign up for ISO Insights</h2>
               <p className="text-gray-500 text-sm mb-4">For UK business owners and managers who want to stay ahead on ISO certification and compliance.</p>
-              <iframe
+              <iframe title="Newsletter sign-up form"
                 width="100%"
                 height="480"
                 src="https://b063a5c1.sibforms.com/serve/MUIFAPGvQY5DN6LOdavajVvyLw4R1MXk_AIA_f-IdW0tmuA8kf5yEURjcB1QlFcgauY8lW7MAgjWIPwfx8315ujTtFrwl6NjI6gGvziVhBZxANAIrkii_YhF4kpUsxN369YhJ5mgMwtnpPgclTmhIUXtzOOHB22zSj0ObwBdTNGfdpI_G52yZ96eUmyFMDQRkS_yqdJfSygUsV-ZWg=="

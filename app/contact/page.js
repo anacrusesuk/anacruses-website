@@ -51,7 +51,7 @@ export default function Contact() {
               <p className="text-gray-600 text-sm mb-3 leading-relaxed">
                 Follow Anacruses on LinkedIn for ISO news, practical compliance tips, and regulatory updates.
               </p>
-              <a href="https://lnkd.in/eZzbQZPv" target="_blank" rel="noopener noreferrer"
+              <a href="https://www.linkedin.com/company/anacruses-associates-ltd/" target="_blank" rel="noopener noreferrer"
                  className="text-accent text-sm font-semibold hover:text-accent-dark">
                 Anacruses on LinkedIn →
               </a>

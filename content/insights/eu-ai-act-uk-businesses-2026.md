@@ -1,7 +1,7 @@
 ---
 title: "What the EU AI Act Means for UK Businesses in 2026"
 date: "2026-06-09"
-excerpt: "The EU AI Act is now fully in force. UK businesses with EU customers, partners or supply chains need to understand how it interacts with ISO 42001 — and what action to take now."
+excerpt: "The EU AI Act is being phased in, with the main high-risk rules starting in December 2027. UK businesses with EU customers, partners or supply chains need to understand how it interacts with ISO 42001 — and what action to take now."
 tag: "ISO 42001"
 faq:
   - question: "Does the EU AI Act apply to UK businesses?"

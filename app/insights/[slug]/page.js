@@ -142,7 +142,7 @@ export default function InsightArticle({ params }) {
                   {allArticles.map(a => (
                     <Link key={a.slug} href={`/insights/${a.slug}`} className="block group">
                       <p className="text-sm text-navy group-hover:text-accent transition-colors font-medium leading-snug">{a.title}</p>
-                      <p className="text-xs text-gray-400 mt-0.5">{a.date}</p>
+                      <p className="text-xs text-gray-500 mt-0.5">{a.date}</p>
                     </Link>
                   ))}
                 </div>
