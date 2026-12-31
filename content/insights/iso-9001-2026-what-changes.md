@@ -6,7 +6,7 @@ excerpt: "The FDIS ballot for ISO 9001:2026 closed on 9 July 2026, with publicat
 tag: "ISO 9001"
 author: "Rob Pragnell"
 faq:
-  - question: "When is ISO 9001:2026 being published?"
+  - question: "When was ISO 9001:2026 published?"
     answer: "ISO 9001:2026 was published on 16 September 2026."
   - question: "What's actually changing in ISO 9001:2026?"
     answer: "The core requirements in Clauses 4 to 10 change only slightly. The main additions are a new Annex A giving 15 pages of implementation guidance, stronger language on quality culture and ethical behaviour at leadership level, and a clearer split between risk and opportunity thinking. There are no significant new requirements for AI, digital transformation, or sustainability beyond what's already in the standard."

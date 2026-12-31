@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Free ISO 9001 Certification Checklist for UK SMEs | Anacruses',
+  title: 'Free ISO 9001 Certification Checklist for UK SMEs',
   description: 'Download the free ISO 9001 Certification Checklist — everything a UK business needs to verify before its Stage 2 quality management audit. Written by a CQI/IRCA certified Lead Auditor.',
 };
 

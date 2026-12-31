@@ -11,7 +11,7 @@ faq:
   - question: "Why do ISO 27001 audits fail at Stage 2 more often than other standards?"
     answer: "ISO 27001 is more evidence-intensive than ISO 9001, 14001, or 45001. It requires a formal risk assessment, a Statement of Applicability covering 93 controls, documented evidence that risk treatment actions have been completed, and evidence that operational controls — access reviews, backups, patch records, incident logs — are actually running. Many organisations underestimate the evidence burden and arrive at Stage 2 with documentation but no operational evidence."
   - question: "What is a supplier security assessment under ISO 27001?"
-    answer: "Clause 5.3 of ISO 27001:2022 Annex A (supplier relationships) requires a documented process for assessing information security risks in supplier relationships before sharing information, and maintaining oversight during the relationship. This applies to cloud providers, SaaS platforms, outsourced IT support, and any supplier that handles your information assets. A supplier list alone does not meet the requirement — a documented assessment process with evidence of application is required."
+    answer: "ISO 27001:2022 Annex A controls 5.19 to 5.23, which cover supplier relationships and cloud services, require a documented process for assessing information security risks in supplier relationships before sharing information, and maintaining oversight during the relationship. This applies to cloud providers, SaaS platforms, outsourced IT support, and any supplier that handles your information assets. A supplier list alone does not meet the requirement — a documented assessment process with evidence of application is required."
 ---
 
 ISO 27001 has a higher rate of major nonconformities at Stage 2 than most other management system standards. The reason is that many businesses underestimate how evidence-intensive the standard is — it is not enough to have a policy; you need documented proof that the controls in your Statement of Applicability are actually operating.
@@ -26,7 +26,7 @@ Many organisations produce a thorough risk register for Stage 1, then arrive at 
 
 **3. No supplier security assessment process**
 
-Clause 5.3 of Annex A (supplier relationships) is consistently one of the highest-frequency nonconformity areas. The requirement is not just to have a supplier list — it is to have a process for assessing information security risks in supplier relationships before you share information, and to maintain that oversight during the relationship. If your business uses cloud services, SaaS platforms, or outsourced IT support without any documented assessment of their security controls, expect findings.
+Supplier relationships (Annex A controls 5.19 to 5.23) is consistently one of the highest-frequency nonconformity areas. The requirement is not just to have a supplier list — it is to have a process for assessing information security risks in supplier relationships before you share information, and to maintain that oversight during the relationship. If your business uses cloud services, SaaS platforms, or outsourced IT support without any documented assessment of their security controls, expect findings.
 
 **4. Inadequate internal audit**
 

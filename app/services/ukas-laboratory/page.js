@@ -113,7 +113,7 @@ export default function UKASLaboratory() {
 
             <h2 className="text-2xl font-bold text-navy mt-6">The UKAS accreditation process</h2>
             <p>
-              UKAS accreditation is a more involved process than ISO management system certification. It requires an application to UKAS, a desk review of your documentation, a formal assessment visit by UKAS assessors (including witnessed testing or calibration), and ongoing surveillance assessments. The whole process typically takes 6–18 months depending on the laboratory's readiness and the complexity of the scope of accreditation.
+              UKAS accreditation is a more involved process than ISO management system certification. It requires an application to UKAS, a desk review of your documentation, a formal assessment visit by UKAS assessors (including witnessed testing or calibration), and ongoing surveillance assessments. The whole process typically takes 9–18 months depending on the laboratory's readiness and the complexity of the scope of accreditation.
             </p>
             <p>
               Anacruses has direct experience working with UKAS-accredited laboratories — supporting them through their initial accreditation process, preparing for UKAS assessment visits, addressing findings raised by UKAS assessors, and maintaining compliance between surveillance cycles.

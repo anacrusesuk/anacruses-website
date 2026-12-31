@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO Resources & Newsletter — Anacruses Associates',
+  title: 'ISO Resources & Newsletter',
   description: 'Free ISO 9001, ISO 27001 and ISO 45001 certification checklists, a free readiness estimate, and the ISO Insights newsletter from Anacruses Associates Ltd.',
 };
 

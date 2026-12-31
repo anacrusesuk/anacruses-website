@@ -22,7 +22,7 @@ const FAQS = [
   },
   {
     "q": "When can I actually be certified to the 2026 edition?",
-    "a": "Certification bodies need nine to twelve months after publication to gain accreditation, so transition audits are unlikely to be widely available before 2027."
+    "a": "That depends on your certification body. UKAS gave certification bodies until 30 April 2027 to complete their own transition, with the first decisions due on 30 October 2026. Ask yours for its date."
   },
   {
     "q": "Should a new client certify to 2015 or 2026?",
@@ -107,7 +107,7 @@ export default function Page() {
 
             <h2 className="text-2xl font-bold text-navy mt-6">Transition timeline</h2>
             <p>The transition period runs for three years from publication in April 2026, with a deadline of 30 April 2029. Your certification body will agree when to audit you against the new edition.</p>
-            <p>Certification bodies need nine to twelve months after publication to gain accreditation, so widespread transition audits are unlikely before 2027. The usable window is closer to eighteen months than three years, and auditor availability will tighten towards the deadline.</p>
+            <p>UKAS gave certification bodies until 30 April 2027 to complete their own transition, with the first decisions due on 30 October 2026. Ask yours when it can audit you against the new edition, and plan early: auditor availability will tighten towards the deadline.</p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">What to do now</h2>
             <ul className="list-none space-y-2">
@@ -159,7 +159,7 @@ export default function Page() {
               <ul className="text-xs text-gray-600 space-y-1.5">
                 <li className="flex gap-2"><span className="text-accent">◆</span>CQI/IRCA Certified Lead Auditor — ISO 14001</li>
                 <li className="flex gap-2"><span className="text-accent">◆</span>Over 20 years implementing ISO standards across multiple sectors</li>
-                <li className="flex gap-2"><span className="text-accent">◆</span>Approved by multiple UKAS-accredited certification bodies</li>
+                <li className="flex gap-2"><span className="text-accent">◆</span>Approved by multiple UKAS-accredited certification bodies, including ISOQAR</li>
               </ul>
             </div>
             <div className="card">
@@ -167,7 +167,7 @@ export default function Page() {
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
                   ['ISO 14001:2015 — previous edition', '/services/iso-14001'],
-                  ['ISO 9001 — Quality:2026', '/services/iso-9001-2026'],
+                  ['ISO 9001:2026 — Quality', '/services/iso-9001-2026'],
                   ['ISO 45001 — Health & Safety', '/services/iso-45001'],
                   ['Get Certified — Our Process', '/get-certified'],
                 ].map(([label, href]) => (

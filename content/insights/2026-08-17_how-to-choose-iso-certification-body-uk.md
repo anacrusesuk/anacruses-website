@@ -43,7 +43,7 @@ When you meet your prospective lead auditor, ask them how they'd approach auditi
 
 A day rate for a small business assessment might be £800–1,200 depending on your complexity and the body's overheads. A larger surveillance audit might be £1,500–2,500. These aren't massive differences. Don't save £200 on an audit fee and lose six months fixing poorly managed corrective actions.
 
-That said, if someone's charging double the market rate and can't justify it, question whether they're adding value or just maximizing profit per audit.
+That said, if someone's charging double the market rate and can't justify it, question whether they're adding value or just maximising profit per audit.
 
 **How to decide**
 

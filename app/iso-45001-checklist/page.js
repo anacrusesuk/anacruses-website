@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Free ISO 45001 Certification Checklist for UK Businesses | Anacruses',
+  title: 'Free ISO 45001 Certification Checklist for UK Businesses',
   description: 'Download the free ISO 45001 Certification Checklist — everything a UK business needs to verify before its Stage 2 health and safety audit. Written by a CQI/IRCA certified Lead Auditor.',
 };
 

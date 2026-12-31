@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO Sectors | Anacruses Associates',
+  title: 'ISO Sectors',
   description: 'ISO certification for manufacturing, technology, construction, healthcare, financial services, and laboratories.',
 };
 

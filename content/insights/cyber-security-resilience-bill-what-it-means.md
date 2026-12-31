@@ -2,19 +2,21 @@
 title: "The Cyber Security and Resilience Bill: What It Means for Your Business"
 slug: "cyber-security-resilience-bill-what-it-means"
 date: "2026-07-06"
-excerpt: "The UK's biggest cyber law update since 2018 is moving through Parliament. Here's who it affects, what changes, and how ISO 27001 puts you ahead of it."
+excerpt: "The UK's biggest cyber law update since 2018 has now passed both Houses of Parliament. Here's who it affects, what changes, and how ISO 27001 puts you ahead of it."
 tag: "ISO 27001"
 author: "Rob Pragnell"
 faq:
   - question: "What is the Cyber Security and Resilience Bill?"
     answer: "It's UK legislation that reforms and expands the Network and Information Systems (NIS) Regulations 2018. It widens the range of organisations covered, tightens incident reporting timescales, and increases enforcement powers and penalties for regulators."
   - question: "When will the Cyber Security and Resilience Bill become law?"
-    answer: "The Bill is progressing through Parliament, with Royal Assent expected later in 2026. Most operational requirements will follow through secondary legislation, so full implementation is likely to be phased in gradually, potentially through to 2028."
+    answer: "The Bill finished its passage through both Houses of Parliament on 14 December 2026 and is waiting for Royal Assent. Most operational requirements will follow through secondary legislation, so full implementation is likely to be phased in gradually, potentially through to 2028."
   - question: "Does the Cyber Security and Resilience Bill apply to managed service providers?"
     answer: "Yes. The Bill introduces a new category of regulated entity, the Relevant Managed Service Provider, bringing MSPs into scope for the first time alongside data centres, large-scale electricity load controllers, and organisations designated as critical suppliers."
   - question: "How does ISO 27001 help with compliance?"
     answer: "ISO 27001 certification requires a documented risk management system, an incident response process, and evidence of ongoing monitoring and review. These are the same building blocks the Bill expects organisations to have in place, so a certified ISMS gives you a head start rather than a standing start."
 ---
+
+**Update, December 2026:** the Bill finished its passage through both Houses of Parliament on 14 December 2026 and is now waiting for Royal Assent. Some details below may have changed along the way. Most of the new duties will still need further regulations before they apply.
 
 ## A law that's about to catch a lot more businesses
 

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO 9001 & ISO 14001 for Manufacturing | Anacruses Associates',
+  title: 'ISO 9001 & ISO 14001 for Manufacturing',
   description: 'ISO 9001, ISO 14001, and ISO 45001 for UK manufacturers. Quality, environmental, and safety management. Free consultation.',
 };
 
@@ -31,7 +31,7 @@ export default function ManufacturingPage() {
         name: 'Can we integrate ISO 9001, 14001, and 45001?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. An integrated management system is more efficient than managing three separate systems. Many manufacturers do all three together — cost is only 20-30% higher than single-standard, but coverage is complete.',
+          text: 'Yes. An integrated management system is more efficient than managing three separate systems. Many manufacturers do all three together because much of the work is shared.',
         },
       },
       {
@@ -39,7 +39,7 @@ export default function ManufacturingPage() {
         name: 'How long does manufacturing certification take?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'First-time certification typically takes 16–24 weeks depending on standard and scope. ISO 9001 alone can be faster; integrated systems take longer but are worth the investment.',
+          text: 'First-time certification typically takes 2 to 9 months depending on standard and scope. ISO 9001 alone can be faster; integrated systems take longer but are worth the investment.',
         },
       },
       {
@@ -113,16 +113,9 @@ export default function ManufacturingPage() {
 
           <h2 className="text-2xl font-bold text-navy mb-4 mt-10">Cost & Investment</h2>
           
-          <p className="text-sm text-gray-700 mb-4">
-            First-year certification typically costs <strong>£5,000 to £15,000</strong>:
+          <p className="text-sm text-gray-700 mb-10">
+            The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.
           </p>
-          
-          <ul className="list-disc pl-5 space-y-1 text-sm text-gray-700 mb-10">
-            <li>ISO 9001 alone: £5,000–8,000</li>
-            <li>ISO 14001 alone: £4,500–7,000</li>
-            <li>ISO 45001 alone: £5,000–8,000</li>
-            <li>All three integrated: £9,000–15,000</li>
-          </ul>
 
           <div className="bg-navy text-white p-8 rounded-lg text-center">
             <h2 className="text-2xl font-bold mb-3">Ready to Unlock Supply Contracts?</h2>

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Privacy Policy — Anacruses Associates Ltd',
+  title: 'Privacy Policy',
   description: 'Privacy policy for Anacruses Associates Ltd. How we collect, use and protect your personal data.',
 };
 

@@ -13,7 +13,7 @@ faq:
   - question: "If a tender asks for OHSAS 18001, can I submit an ISO 45001 certificate instead?"
     answer: "Yes. ISO 45001 is the recognised successor to OHSAS 18001. If a customer's questionnaire asks for OHSAS 18001, respond with your ISO 45001 certificate and a brief note explaining that OHSAS 18001 was withdrawn in March 2021 and ISO 45001 is its replacement. Any competent procurement team will accept this."
   - question: "How long does it take to transition from OHSAS 18001 to ISO 45001?"
-    answer: "For organisations with a functioning OHSAS 18001 management system, transition to ISO 45001 typically takes 6 to 10 weeks — significantly less than a fresh implementation. The underlying system is already in place; the work involves gap analysis against the new requirements, updating documentation, addressing the strengthened worker participation requirements, and conducting a transition audit."
+    answer: "There is no longer a formal transition route, because OHSAS 18001 was withdrawn in March 2021. You would need a new ISO 45001 certification. If you still have a working system built around OHSAS 18001, though, much of the groundwork is in place, so you are likely to be at the shorter end of the usual 2 to 9 months."
 ---
 
 OHSAS 18001 was formally withdrawn in March 2021. If you are still referencing it in tender documents, supply chain questionnaires, or insurance submissions in 2026, the chances are that whoever is reading those documents knows the standard no longer exists — and is drawing their own conclusions about how current your health and safety management actually is.

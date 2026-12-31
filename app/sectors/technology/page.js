@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO 27001 & ISO 42001 for Technology & SaaS | Anacruses Associates',
+  title: 'ISO 27001 & ISO 42001 for Technology & SaaS',
   description: 'ISO 27001, ISO 42001, and ISO 9001 for UK tech firms, MSPs, and SaaS companies. Security + AI governance + quality. Free consultation.',
 };
 
@@ -31,7 +31,7 @@ export default function TechnologyPage() {
         name: 'Can we do ISO 27001 and ISO 42001 together?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. ISO 42001 complements ISO 27001 — both govern data and risk. Many tech firms do both in parallel (saves 20-30% on combined costs vs. sequential). If you\'re using AI and handling customer data, doing both together makes sense.',
+          text: 'Yes. ISO 42001 complements ISO 27001 — both govern data and risk. Many tech firms do both in parallel because much of the work overlaps. If you\'re using AI and handling customer data, doing both together makes sense.',
         },
       },
       {
@@ -39,7 +39,7 @@ export default function TechnologyPage() {
         name: 'How long does ISO 27001 take for a SaaS company?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Typically 14–20 weeks for first-time certification. Gap analysis (2-3 weeks), build security policies and technical controls (6-10 weeks), internal audit (2 weeks), then certification body audit (4-6 weeks). We\'ve worked with MSPs and SaaS firms — most timelines compress because you already have some security controls.',
+          text: 'Typically 2 to 9 months, depending on your size, your starting point and how much time your team can give it. Many technology firms are at the shorter end because they already have some security controls in place.',
         },
       },
       {
@@ -47,7 +47,7 @@ export default function TechnologyPage() {
         name: 'Will ISO 27001 and ISO 42001 help us win contracts?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Absolutely. Enterprise buyers, regulated sectors (finance, healthcare), and public sector clients increasingly demand ISO 27001. ISO 42001 is newer but already expected by forward-thinking procurement teams. Certification removes a barrier and signals trust. We\'ve seen tech firms unlock 15-30% new revenue after certification.',
+          text: 'Absolutely. Enterprise buyers, regulated sectors (finance, healthcare), and public sector clients increasingly demand ISO 27001. ISO 42001 is newer but already expected by forward-thinking procurement teams. Certification removes a barrier and signals trust.',
         },
       },
     ],
@@ -143,25 +143,25 @@ export default function TechnologyPage() {
           
           <div className="bg-ice-50 border-l-4 border-accent p-6 mb-10 space-y-4 text-sm">
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 1–2: Security Assessment</h3>
+              <h3 className="font-bold text-navy mb-1">Step 1: Security Assessment</h3>
               <p className="text-gray-700">
                 We review your current security practices, infrastructure, data flows, and AI systems. We talk to your engineering, product, and ops teams. You get a clear picture of gaps and realistic costs.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 3–10: Build Your System</h3>
+              <h3 className="font-bold text-navy mb-1">Step 2: Build Your System</h3>
               <p className="text-gray-700">
                 We write policies, procedures, risk registers, and AI governance documents. We review with your team. We help design practical controls that integrate into your dev cycle and incident response, not bolt-on compliance.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 11–14: Internal Audit & Review</h3>
+              <h3 className="font-bold text-navy mb-1">Step 3: Internal Audit & Review</h3>
               <p className="text-gray-700">
-                We audit your system independently to find gaps before your certification body does. We conduct a management review so leadership can speak to the auditor about governance and risk.
+                We conduct a full internal audit to find gaps before your certification body does. We conduct a management review so leadership can speak to the auditor about governance and risk.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 15–20: Certification Audit</h3>
+              <h3 className="font-bold text-navy mb-1">Step 4: Certification Audit</h3>
               <p className="text-gray-700">
                 Your chosen UKAS accredited certification body conducts a two-stage audit. We prepare you for both. Post-certification, annual surveillance audits maintain your certificate.
               </p>
@@ -170,19 +170,8 @@ export default function TechnologyPage() {
 
           <h2 className="text-2xl font-bold text-navy mb-4">Cost & Timeline</h2>
           
-          <p className="text-sm text-gray-700 mb-4">
-            First-year certification typically costs <strong>£6,000 to £16,000</strong> depending on scope and complexity:
-          </p>
-          
-          <ul className="list-disc pl-5 space-y-2 text-sm text-gray-700 mb-10">
-            <li><strong>ISO 27001 alone:</strong> £6,000–10,000</li>
-            <li><strong>ISO 42001 alone:</strong> £5,000–8,000</li>
-            <li><strong>ISO 27001 + ISO 42001:</strong> £9,000–15,000</li>
-            <li><strong>All three (9001 + 27001 + 42001):</strong> £11,000–16,000</li>
-          </ul>
-
           <p className="text-sm text-gray-700 mb-10">
-            We always quote a fixed fee upfront. No surprises.
+            The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.
           </p>
 
           <h2 className="text-2xl font-bold text-navy mb-4">Common Questions</h2>
@@ -197,7 +186,7 @@ export default function TechnologyPage() {
             <div>
               <h3 className="font-bold text-navy mb-1">Does certification cost us money to maintain?</h3>
               <p className="text-gray-700">
-                Yes. After year one, you pay annual surveillance audits (typically £800–1,500 per standard per year). Every three years, you pay for a reassessment. The real cost is internal: time spent on audits, risk reviews, incident logs. We minimize that by building efficient systems.
+                Yes. After year one, you pay annual surveillance audits to your certification body. Every three years, you pay for a reassessment. The real cost is internal: time spent on audits, risk reviews, incident logs. We minimise that by building efficient systems.
               </p>
             </div>
             <div>

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO 17025 & ISO 17065 for Labs & Testing | Anacruses Associates',
+  title: 'ISO 17025 & ISO 17065 for Labs & Testing',
   description: 'ISO 17025 testing accreditation and ISO 17065 product certification. UKAS support for UK laboratories. Free consultation.',
 };
 
@@ -47,7 +47,7 @@ export default function LaboratoryPage() {
         name: 'How much does UKAS accreditation cost?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'First-year accreditation typically costs £8,000 to £18,000 depending on scope: £8,000–£12,000 for narrow ISO 17025 scope, up to £18,000 for broad scope, and £14,000–£22,000 for both ISO 17025 and ISO 17065.',
+          text: 'The cost depends on your scope, the number of sites and your starting point. Our free estimator gives you a day count and cost for ISO 17025 in four quick questions, and we then agree a fixed fee with you. UKAS fees are separate. For ISO 17065, get in touch and we will talk it through.',
         },
       },
       {
@@ -112,23 +112,16 @@ export default function LaboratoryPage() {
           <div className="bg-ice-50 p-6 rounded">
             <h3 className="text-lg font-bold text-navy mb-3">Defend Your Results</h3>
             <p className="text-sm text-gray-700">
-              Accredited results stand up to customer challenge and legal scrutiny. Courts recognize UKAS-accredited data. Non-accredited results may be questioned.
+              Accredited results stand up to customer challenge and legal scrutiny. Courts recognise UKAS-accredited data. Non-accredited results may be questioned.
             </p>
           </div>
         </div>
 
         <h2 className="text-2xl font-bold text-navy mb-4 mt-10">Cost & Investment</h2>
         
-        <p className="text-sm text-gray-700 mb-4">
-          First-year accreditation typically costs <strong>£8,000 to £18,000</strong>:
+        <p className="text-sm text-gray-700 mb-10">
+          The cost depends on your scope, the number of sites and your starting point. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost for ISO 17025 in four quick questions, and we then agree a fixed fee with you. UKAS fees are separate. For ISO 17065, get in touch and we will talk it through.
         </p>
-        
-        <ul className="list-disc pl-5 space-y-1 text-sm text-gray-700 mb-10">
-          <li>ISO 17025 (narrow scope): £8,000–12,000</li>
-          <li>ISO 17025 (broad scope): £12,000–18,000</li>
-          <li>ISO 17065 (standalone): £8,000–14,000</li>
-          <li>Both 17025 + 17065: £14,000–22,000</li>
-        </ul>
 
         <h2 className="text-2xl font-bold text-navy mb-4">Common Questions</h2>
 

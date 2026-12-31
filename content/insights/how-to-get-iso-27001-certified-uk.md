@@ -5,9 +5,9 @@ tag: "ISO 27001"
 excerpt: "A step-by-step guide to ISO 27001 certification for UK businesses — realistic timelines, costs, what the 2022 standard actually requires, and how a Lead Auditor approaches each stage."
 faq:
   - question: "How long does ISO 27001 certification take?"
-    answer: "For a UK SME implementing from scratch, realistic timelines are 12 to 20 weeks from kick-off to certification audit. Organisations with mature IT security practices move faster, and a focused scope takes less time than a broad one."
+    answer: "For a UK SME implementing from scratch, realistic timelines are 2 to 9 months from kick-off to certification audit. Organisations with mature IT security practices move faster, and a focused scope takes less time than a broad one."
   - question: "How much does ISO 27001 certification cost?"
-    answer: "Consultancy fees typically run £5,000 to £20,000 depending on organisation size and scope. Certification body fees for the initial audit are typically £2,500 to £6,000, plus annual surveillance audits. Total first-year cost for a UK SME is typically £8,000 to £25,000."
+    answer: "Consultancy cost depends on your size, scope and starting point. The free estimator on our website gives you a day count and cost in four quick questions, and we then agree a fixed fee. Certification body fees for the initial audit are separate, typically £2,500 to £6,000, plus annual surveillance audits."
   - question: "Do I need a consultant to get ISO 27001?"
     answer: "Not in principle. In practice, ISO 27001 is the most technically demanding of the common ISO management standards, and the risk assessment and Statement of Applicability in particular require specialist knowledge to produce correctly."
   - question: "Can a small business get ISO 27001 certified?"
@@ -16,7 +16,7 @@ faq:
     answer: "Use a UKAS-accredited certification body. Well-regarded options include BSI, Bureau Veritas, LRQA, NQA, and ISOQAR. The right choice depends on your sector, your clients' preferences, and commercial terms."
 ---
 
-ISO 27001 certification in the UK involves five stages: gap analysis, risk assessment and Statement of Applicability, implementation of Annex A controls, internal audit, and certification audit with a UKAS-accredited body. For a UK SME, the process takes 12 to 20 weeks and costs between £8,000 and £25,000 in total, including consultancy and certification body fees.
+ISO 27001 certification in the UK involves five stages: gap analysis, risk assessment and Statement of Applicability, implementation of Annex A controls, internal audit, and certification audit with a UKAS-accredited body. For a UK SME, the process takes 2 to 9 months.
 
 ISO 27001:2022 is the international standard for Information Security Management Systems (ISMS). It provides a structured framework for identifying, assessing, and treating information security risks — protecting the confidentiality, integrity, and availability of your organisation's information assets and those belonging to your clients.
 
@@ -58,11 +58,11 @@ UKAS-accredited certification is the only form of ISO 27001 certification recogn
 
 **How long does ISO 27001 certification take?**
 
-For a UK SME implementing from scratch, realistic timelines are 12 to 20 weeks from kick-off to certification audit. Organisations with mature IT security practices and existing documentation move faster. A focused scope takes less time than a broad one. The amount of time your team can commit to implementation work alongside their day jobs has a direct effect on the timeline.
+For a UK SME implementing from scratch, realistic timelines are 2 to 9 months from kick-off to certification audit. Organisations with mature IT security practices and existing documentation move faster. A focused scope takes less time than a broad one. The amount of time your team can commit to implementation work alongside their day jobs has a direct effect on the timeline.
 
 **How much does ISO 27001 certification cost?**
 
-ISO 27001 has two main cost components. Consultancy fees typically run £5,000 to £20,000 depending on organisation size, scope, and starting point — Anacruses provides fixed-fee quotes so you know the ceiling upfront. Certification body fees for the initial certification audit are typically £2,500 to £6,000, plus annual surveillance audits. The total first-year cost for a UK SME is typically £8,000 to £25,000. Ongoing annual costs are primarily certification body surveillance fees of £1,500 to £3,500.
+ISO 27001 has two main cost components. Consultancy cost depends on your size, scope and starting point. [Our free estimator](/iso-readiness-assessment/) gives you a day count and cost in four quick questions, and we then agree a fixed fee. Certification body fees for the initial certification audit are separate, typically £2,500 to £6,000, plus annual surveillance audits. Ongoing annual costs are primarily certification body surveillance fees of £1,500 to £3,500.
 
 **ISO 27001 and UK GDPR**
 

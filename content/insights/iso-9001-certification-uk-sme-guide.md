@@ -5,9 +5,9 @@ tag: "ISO 9001"
 excerpt: "Everything a UK SME needs to know about ISO 9001 certification — realistic costs, timelines, what auditors look for, and how to avoid the most common mistakes."
 faq:
   - question: "How long does ISO 9001 certification take?"
-    answer: "For a UK SME implementing from scratch, the realistic timeline is 8 to 16 weeks from gap analysis to certification, depending on your starting point, scope, and internal capacity."
+    answer: "For a UK SME implementing from scratch, the realistic timeline is 2 to 9 months from gap analysis to certification, depending on your starting point, scope, and internal capacity."
   - question: "How much does ISO 9001 certification cost?"
-    answer: "Total first-year cost for a UK SME is typically £5,000 to £15,000, covering consultancy fees of £3,000 to £12,000 and certification body audit fees of £1,500 to £4,000."
+    answer: "Consultancy cost depends on your size, scope and starting point. The free estimator on our website gives you a day count and cost in four quick questions, and we then agree a fixed fee. Certification body fees are separate, typically £1,500 to £4,000 per year for a UK SME."
   - question: "What do ISO 9001 auditors actually look for?"
     answer: "Evidence that top management is genuinely involved, documented objectives that are measurable, process records completed in real time rather than backdated, corrective actions that address root causes, and staff who can explain the QMS without being coached."
   - question: "Can I get ISO 9001 alongside other ISO standards?"
@@ -16,9 +16,9 @@ faq:
     answer: "No. ISO 9001 is a voluntary standard, but it is required by many contracts and procurement frameworks — particularly in defence, automotive, aerospace, and public sector supply chains."
 ---
 
-ISO 9001 certification for a UK SME typically takes 8 to 16 weeks and costs £5,000 to £15,000 in total, covering consultancy fees and certification body audit fees. The process involves five stages: gap analysis, documentation, training, internal audit, and the two-stage external certification audit.
+ISO 9001 certification for a UK SME typically takes 2 to 9 months. The cost is made up of consultancy fees, certification body audit fees and your own team's time. The process involves five stages: gap analysis, documentation, training, internal audit, and the two-stage external certification audit.
 
-ISO 9001:2015 is the international standard for Quality Management Systems. It sets out what an organisation needs to do to consistently deliver products and services that meet customer requirements and comply with applicable regulations. More than one million organisations worldwide hold ISO 9001 certification, making it the most widely adopted management systems standard in existence.
+ISO 9001 is the international standard for Quality Management Systems. It sets out what an organisation needs to do to consistently deliver products and services that meet customer requirements and comply with applicable regulations. More than one million organisations worldwide hold ISO 9001 certification, making it the most widely adopted management systems standard in existence.
 
 For UK businesses, ISO 9001 is often the first ISO standard they pursue — because it is the most commonly required in tender documents, supplier questionnaires, and supply chain compliance requirements across every sector.
 
@@ -54,11 +54,11 @@ The external certification audit has two stages. The Stage 1 audit is typically 
 
 **How long does ISO 9001 certification take?**
 
-For a UK SME implementing ISO 9001 from scratch, the realistic timeline is 8 to 16 weeks from gap analysis to certification. The main variables are your starting point (how much documentation and process control already exists), scope (whether you are certifying the whole business or a defined part of it), internal capacity (how much time your team can contribute), and certification body availability (booking slots for Stage 2 audits can add 2 to 4 weeks).
+For a UK SME implementing ISO 9001 from scratch, the realistic timeline is 2 to 9 months from gap analysis to certification. The main variables are your starting point (how much documentation and process control already exists), scope (whether you are certifying the whole business or a defined part of it), internal capacity (how much time your team can contribute), and certification body availability (booking slots for Stage 2 audits can add 2 to 4 weeks).
 
 **How much does ISO 9001 certification cost?**
 
-There are three cost components. Consultancy fees are typically £3,000 to £12,000 for a UK SME, depending on size and starting point — Anacruses charges fixed fees so the total is agreed upfront. Certification body fees for the initial Stage 1 and Stage 2 audits are typically £1,500 to £4,000, plus annual surveillance audits. Internal time — the staff hours spent on implementation — is real but difficult to quantify in advance. Total first-year cost for a UK SME is typically £5,000 to £15,000, with ongoing annual surveillance audit fees of £1,000 to £2,500.
+There are three cost components. Consultancy cost depends on your size, scope and starting point. [Our free estimator](/iso-readiness-assessment/) gives you a day count and cost in four quick questions, and we then agree a fixed fee. Certification body fees are separate, typically £1,500 to £4,000 per year for a UK SME. Internal time — the staff hours spent on implementation — is real but difficult to quantify in advance.
 
 **What do ISO 9001 auditors actually look for?**
 
@@ -72,7 +72,7 @@ Yes — and it is often more efficient to do so. ISO 9001, ISO 14001, and ISO 45
 
 No. ISO 9001 is a voluntary standard. However, it is required by many contracts and procurement frameworks — particularly in defence, automotive, aerospace, and public sector supply chains. For businesses in those sectors, it is a commercial necessity even if not a legal obligation.
 
-**What is the difference between ISO 9001:2015 and the proposed 2026 revision?**
+**What is the difference between ISO 9001:2015 and ISO 9001:2026?**
 
 ISO 9001:2026 was published on 16 September 2026. The changes are targeted: more emphasis on quality culture and ethics, a clearer split between risk and opportunity, and the 2024 climate change amendment built in. If you are certified to ISO 9001:2015, you have until 30 September 2029 to move across. [See what has changed](/services/iso-9001-2026/).
 

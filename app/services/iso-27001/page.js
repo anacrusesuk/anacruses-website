@@ -21,7 +21,7 @@ export default function ISO27001() {
                 name: 'How long does ISO 27001 certification take for a UK business?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'For a UK SME implementing ISO 27001 from scratch, realistic timelines are 12 to 20 weeks from gap analysis to certification audit. Organisations with mature IT security practices and existing documentation move faster.',
+                  text: 'For a UK SME implementing ISO 27001 from scratch, realistic timelines are 2 to 9 months from gap analysis to certification audit. Organisations with mature IT security practices and existing documentation move faster.',
                 },
               },
               {
@@ -29,7 +29,7 @@ export default function ISO27001() {
                 name: 'How much does ISO 27001 certification cost in the UK?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Total first-year cost for a UK SME is typically £8,000 to £25,000, covering consultancy fees of £5,000 to £20,000 and certification body audit fees of £2,500 to £6,000. Ongoing annual surveillance audit fees are typically £1,500 to £3,500.',
+                  text: 'The cost depends on your size, your starting point and how many standards you need. Our free estimator gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.',
                 },
               },
               {
@@ -87,7 +87,7 @@ export default function ISO27001() {
           <div className="md:col-span-2 space-y-5 text-gray-700 leading-relaxed">
 
             <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">
-              ISO 27001:2022 is the international standard for Information Security Management Systems. It provides a framework for managing information security risks and protecting the confidentiality, integrity, and availability of data. It is the benchmark credential for IT, financial services, healthcare, and public sector supply chains, and is increasingly required by cyber insurers. UK certification takes 12 to 20 weeks for an SME.
+              ISO 27001:2022 is the international standard for Information Security Management Systems. It provides a framework for managing information security risks and protecting the confidentiality, integrity, and availability of data. It is the benchmark credential for IT, financial services, healthcare, and public sector supply chains, and is increasingly required by cyber insurers. UK certification takes 2 to 9 months for an SME.
             </p>
 
             <h2 className="text-2xl font-bold text-navy">What is ISO 27001?</h2>
@@ -136,7 +136,7 @@ export default function ISO27001() {
             </div>
 
             <p className="text-sm font-semibold text-navy">
-              Typical implementation timeline: 12–20 weeks, depending on your organisation's size, existing security controls, and the complexity of your information assets.
+              Typical implementation timeline: 2 to 9 months, depending on your organisation's size, existing security controls, and the complexity of your information assets.
             </p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">ISO 27001 and UK GDPR</h2>
@@ -149,11 +149,11 @@ export default function ISO27001() {
               {[
                 {
                   q: 'How long does ISO 27001 certification take?',
-                  a: '12 to 20 weeks for a UK SME from scratch. Organisations with mature IT security practices move faster.',
+                  a: '2 to 9 months for a UK SME from scratch. Organisations with mature IT security practices move faster.',
                 },
                 {
                   q: 'How much does ISO 27001 cost in the UK?',
-                  a: 'Total first-year cost is typically £8,000 to £25,000 — consultancy fees of £5,000 to £20,000 and certification body fees of £2,500 to £6,000. Anacruses quotes fixed fees.',
+                  a: <>The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.</>,
                 },
                 {
                   q: 'What is the Statement of Applicability?',

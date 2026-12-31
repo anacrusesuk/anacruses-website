@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Your Checklist Is On Its Way | Anacruses',
+  title: 'Your Checklist Is On Its Way',
   description: 'Thank you for downloading the ISO 27001 Certification Checklist.',
   robots: { index: false, follow: false },
 };

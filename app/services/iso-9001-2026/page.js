@@ -159,7 +159,7 @@ export default function Page() {
               <ul className="text-xs text-gray-600 space-y-1.5">
                 <li className="flex gap-2"><span className="text-accent">◆</span>CQI/IRCA Certified Lead Auditor — ISO 9001</li>
                 <li className="flex gap-2"><span className="text-accent">◆</span>Over 20 years implementing ISO standards across multiple sectors</li>
-                <li className="flex gap-2"><span className="text-accent">◆</span>Approved by multiple UKAS-accredited certification bodies</li>
+                <li className="flex gap-2"><span className="text-accent">◆</span>Approved by multiple UKAS-accredited certification bodies, including ISOQAR</li>
               </ul>
             </div>
             <div className="card">
@@ -167,7 +167,7 @@ export default function Page() {
               <ul className="text-xs text-gray-600 space-y-1.5">
                 {[
                   ['ISO 9001:2015 — previous edition', '/services/iso-9001'],
-                  ['ISO 14001 — Environmental:2026', '/services/iso-14001-2026'],
+                  ['ISO 14001:2026 — Environmental', '/services/iso-14001-2026'],
                   ['ISO 45001 — Health & Safety', '/services/iso-45001'],
                   ['Get Certified — Our Process', '/get-certified'],
                 ].map(([label, href]) => (

@@ -33,7 +33,7 @@ Non-conformity evidence is weak. You had a finding last year. Your corrective ac
 
 **The practical preparation checklist**
 
-Three months before your audit, pull your management review minutes for the past year. Is there substance there, or are they templates? Fix this before the auditor sees it — rewrite them to show real discussion and decisions.
+Three months before your audit, pull your management review minutes for the past year. Is there substance there, or are they templates? If they're thin, leave them as they are — they're a record of what happened, and changing them after the event is falsifying evidence. Hold a proper review now instead, with real data, decisions and actions, and minute that.
 
 Check your internal audit schedule and records. Make sure audits have happened, are spaced across the year, and cover all the parts of your system. If you've missed months, do one now. It's better to find gaps yourself than have the auditor find them.
 

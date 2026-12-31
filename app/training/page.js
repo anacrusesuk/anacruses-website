@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO Training Courses — Anacruses Training',
+  title: 'ISO Training Courses',
   description: 'ISO training courses from foundation level to Lead Auditor. Anacruses has partnered with ISOQAR Academy to provide high-quality ISO training for UK businesses.',
 };
 

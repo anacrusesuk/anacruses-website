@@ -45,7 +45,7 @@ export default function ISO45001() {
                 name: 'How long does ISO 45001 certification take?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'For a UK business implementing from scratch, ISO 45001 certification typically takes 10 to 16 weeks. Transition from OHSAS 18001 to ISO 45001 is typically faster — 6 to 10 weeks — as much of the underlying system is already in place.',
+                  text: 'For a UK business implementing from scratch, ISO 45001 certification typically takes 2 to 9 months. It is usually quicker if you still have a working system built around the old OHSAS 18001 standard.',
                 },
               },
               {
@@ -53,7 +53,7 @@ export default function ISO45001() {
                 name: 'How much does ISO 45001 certification cost in the UK?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Total first-year cost for a UK SME is typically £5,000 to £14,000, covering consultancy fees and certification body audit fees. Transition from OHSAS 18001 is typically less expensive as less new documentation is required.',
+                  text: 'The cost depends on your size, your starting point and how many standards you need. Our free estimator gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.',
                 },
               },
             ],
@@ -79,7 +79,7 @@ export default function ISO45001() {
           <div className="md:col-span-2 space-y-5 text-gray-700 leading-relaxed">
 
             <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">
-              ISO 45001:2018 is the international standard for Occupational Health and Safety Management Systems, replacing the withdrawn OHSAS 18001. It provides a framework for eliminating hazards, reducing OH&S risks, and demonstrating health and safety governance to clients and supply chains in construction, engineering, facilities management, and manufacturing. UK certification typically takes 10 to 18 weeks.
+              ISO 45001:2018 is the international standard for Occupational Health and Safety Management Systems, replacing the withdrawn OHSAS 18001. It provides a framework for eliminating hazards, reducing OH&S risks, and demonstrating health and safety governance to clients and supply chains in construction, engineering, facilities management, and manufacturing. UK certification typically takes 2 to 9 months.
             </p>
 
             <h2 className="text-2xl font-bold text-navy">What is ISO 45001?</h2>
@@ -126,7 +126,7 @@ export default function ISO45001() {
             </div>
 
             <p className="text-sm font-semibold text-navy">
-              Typical implementation timeline: 10–16 weeks. Transition from OHSAS 18001 to ISO 45001 is typically faster — 6–10 weeks.
+              Typical implementation timeline: 2 to 9 months, depending on your size, your risks and what you already have in place.
             </p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">Integrating ISO 45001 with your other standards</h2>
@@ -151,11 +151,11 @@ export default function ISO45001() {
                 },
                 {
                   q: 'How long does ISO 45001 certification take?',
-                  a: '10 to 16 weeks from scratch. Transition from OHSAS 18001 is typically 6 to 10 weeks as much of the underlying system already exists.',
+                  a: 'Typically 2 to 9 months. It is usually quicker if you still have a working system built around the old OHSAS 18001 standard.',
                 },
                 {
                   q: 'How much does ISO 45001 cost?',
-                  a: 'Total first-year cost is typically £5,000 to £14,000. Transition from OHSAS 18001 is typically less expensive as less new documentation is required.',
+                  a: <>The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.</>,
                 },
               ].map(({ q, a }) => (
                 <div key={q} className="border-l-4 border-mist pl-4">

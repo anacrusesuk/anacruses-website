@@ -470,6 +470,10 @@ export default function IsoReadinessAssessment() {
                   })}
                 </div>
 
+                <p className="text-gray-500 text-xs mt-4">
+                  These figures are for our work only. {result.isLab ? 'UKAS and certification body' : 'Certification body'} fees are separate and are set by the body you choose.
+                </p>
+
                 {result.isLab && (
                   <div className="mt-3 px-4 py-3 rounded border border-gray-200 bg-mist">
                     <p className="font-bold text-navy text-sm">Witnessed assessments</p>

@@ -19,7 +19,7 @@ The Statement of Applicability doesn't stand on its own. It follows directly fro
 
 **Justifying What You Leave Out**
 
-The hardest part for most businesses is the exclusions, not the inclusions. It's easy to justify a control you've implemented. It's harder to write a credible reason for leaving one out, especially when the honest answer is "we haven't gotten to it yet." A weak exclusion reads as exactly that. A strong one explains, in plain terms, why the risk the control addresses doesn't apply to your systems, your use cases, or your current scope — and it says so honestly, not defensively. If you can't justify an exclusion without hand-waving, that's usually a sign the control should be in, not out.
+The hardest part for most businesses is the exclusions, not the inclusions. It's easy to justify a control you've implemented. It's harder to write a credible reason for leaving one out, especially when the honest answer is "we haven't got to it yet." A weak exclusion reads as exactly that. A strong one explains, in plain terms, why the risk the control addresses doesn't apply to your systems, your use cases, or your current scope — and it says so honestly, not defensively. If you can't justify an exclusion without hand-waving, that's usually a sign the control should be in, not out.
 
 **The Mistake I See Most Often**
 

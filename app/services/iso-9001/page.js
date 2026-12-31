@@ -21,7 +21,7 @@ export default function ISO9001() {
                 name: 'How long does ISO 9001 certification take for a UK SME?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'For a UK SME with no existing quality management system, ISO 9001 certification typically takes 8 to 16 weeks from gap analysis to certificate. The main variables are your starting point, the scope of certification, and how much internal resource you can commit.',
+                  text: 'For a UK SME with no existing quality management system, ISO 9001 certification typically takes 2 to 9 months from gap analysis to certificate. The main variables are your starting point, the scope of certification, and how much internal resource you can commit.',
                 },
               },
               {
@@ -29,7 +29,7 @@ export default function ISO9001() {
                 name: 'How much does ISO 9001 certification cost in the UK?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Total first-year cost for a UK SME is typically £5,000 to £15,000, covering consultancy fees of £3,000 to £12,000 and certification body audit fees of £1,500 to £4,000. Ongoing annual surveillance audit fees are typically £1,000 to £2,500.',
+                  text: 'The cost depends on your size, your starting point and how many standards you need. Our free estimator gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.',
                 },
               },
               {
@@ -66,7 +66,7 @@ export default function ISO9001() {
           <img src="https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 9001:2015</span>
+          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 9001</span>
           <h1 className="text-4xl font-bold mb-4">Quality Management Systems</h1>
           <p className="text-xl text-ice-100 max-w-2xl">
             The world's most widely adopted management standard. Required by most large buyers, public sector contracts, and supply chains across every sector.
@@ -86,12 +86,12 @@ export default function ISO9001() {
             </div>
 
             <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">
-              ISO 9001:2015 is the international standard for Quality Management Systems, adopted by over one million organisations worldwide. UK businesses pursue ISO 9001 certification to meet supply chain requirements, win public sector contracts, and demonstrate quality assurance to clients. Certification typically takes 8 to 16 weeks for a UK SME and costs £5,000 to £15,000 in total.
+              ISO 9001 is the international standard for Quality Management Systems, adopted by over one million organisations worldwide. UK businesses pursue ISO 9001 certification to meet supply chain requirements, win public sector contracts, and demonstrate quality assurance to clients. Certification typically takes 2 to 9 months for a UK SME.
             </p>
 
             <h2 className="text-2xl font-bold text-navy">What is ISO 9001?</h2>
             <p>
-              ISO 9001:2015 is the international standard for Quality Management Systems. It sets out a framework for consistently delivering products and services that meet customer requirements and regulatory obligations — and for continuously improving how your organisation works.
+              ISO 9001 is the international standard for Quality Management Systems. It sets out a framework for consistently delivering products and services that meet customer requirements and regulatory obligations — and for continuously improving how your organisation works.
             </p>
             <p>
               More than one million organisations worldwide hold ISO 9001 certification. It is recognised across every industry sector and every country. For many UK businesses, it is a condition of being placed on a supplier list, invited to tender, or awarded a contract.
@@ -126,7 +126,7 @@ export default function ISO9001() {
               ))}
             </div>
             <p className="text-sm font-semibold text-navy">
-              Typical implementation timeline: 8–16 weeks, depending on your organisation's size and current level of documentation.
+              Typical implementation timeline: 2 to 9 months, depending on your organisation's size and current level of documentation.
             </p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">Frequently asked questions</h2>
@@ -135,11 +135,11 @@ export default function ISO9001() {
               {[
                 {
                   q: 'How long does ISO 9001 certification take?',
-                  a: 'For a UK SME starting from scratch, 8 to 16 weeks from gap analysis to certificate. Organisations with existing documented processes move faster.',
+                  a: 'For a UK SME starting from scratch, 2 to 9 months from gap analysis to certificate. Organisations with existing documented processes move faster.',
                 },
                 {
                   q: 'How much does ISO 9001 cost in the UK?',
-                  a: 'Total first-year cost is typically £5,000 to £15,000 — covering consultancy fees of £3,000 to £12,000 and certification body audit fees of £1,500 to £4,000. Anacruses quotes fixed fees so you know the total upfront.',
+                  a: <>The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.</>,
                 },
                 {
                   q: 'Is ISO 9001 a legal requirement?',
@@ -151,7 +151,7 @@ export default function ISO9001() {
                 },
                 {
                   q: 'What is the difference between ISO 9001:2015 and ISO 9001:2026?',
-                  a: 'ISO 9001:2026 was published in September 2026. The changes are targeted: climate change in context, quality culture and ethics in leadership, a restructured risk and opportunity clause, and broader awareness requirements. Certificates to 2015 stay valid during a transition period of around three years. See our ISO 9001:2026 page for detail.',
+                  a: 'ISO 9001:2026 was published in September 2026. The changes are targeted: climate change in context, quality culture and ethics in leadership, a restructured risk and opportunity clause, and broader awareness requirements. Certificates to 2015 stay valid until 30 September 2029. See our ISO 9001:2026 page for detail.',
                 },
               ].map(({ q, a }) => (
                 <div key={q} className="border-l-4 border-mist pl-4">
@@ -173,7 +173,7 @@ export default function ISO9001() {
                 <li className="flex gap-2"><span className="text-accent">◆</span>CQI/IRCA Certified Lead Auditor — ISO 9001</li>
                 <li className="flex gap-2"><span className="text-accent">◆</span>Over 20 years implementing ISO 9001 across multiple sectors</li>
                 <li className="flex gap-2"><span className="text-accent">◆</span>Internal Audit Manager experience</li>
-                <li className="flex gap-2"><span className="text-accent">◆</span>Approved by multiple UKAS-accredited certification bodies</li>
+                <li className="flex gap-2"><span className="text-accent">◆</span>Approved by multiple UKAS-accredited certification bodies, including ISOQAR</li>
               </ul>
             </div>
             <div className="card border-t-4 border-t-accent">

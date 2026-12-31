@@ -21,7 +21,7 @@ export default function ISO14001() {
                 name: 'How long does ISO 14001 certification take?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'For a UK SME, ISO 14001 certification typically takes 10 to 16 weeks from gap analysis to certificate. Organisations already holding ISO 9001 or ISO 45001 can often integrate ISO 14001 more quickly due to shared framework elements.',
+                  text: 'For a UK SME, ISO 14001 certification typically takes 2 to 9 months from gap analysis to certificate. Organisations already holding ISO 9001 or ISO 45001 can often integrate ISO 14001 more quickly due to shared framework elements.',
                 },
               },
               {
@@ -29,7 +29,7 @@ export default function ISO14001() {
                 name: 'How much does ISO 14001 certification cost in the UK?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Total first-year cost for a UK SME is typically £5,000 to £14,000, covering consultancy fees and certification body audit fees. Ongoing annual surveillance audit fees are typically £1,000 to £2,500.',
+                  text: 'The cost depends on your size, your starting point and how many standards you need. Our free estimator gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.',
                 },
               },
               {
@@ -53,7 +53,7 @@ export default function ISO14001() {
                 name: 'What is the difference between ISO 14001:2015 and ISO 14001:2026?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'ISO 14001:2026 was published in April 2026. It adds a new Clause 6.3 on change management, broadens environmental context to include biodiversity, pollution and resource availability, and builds in the 2024 climate change amendment. Certificates to ISO 14001:2015 remain valid during a transition period of around three years.',
+                  text: 'ISO 14001:2026 was published in April 2026. It adds a new Clause 6.3 on change management, broadens environmental context to include biodiversity, pollution and resource availability, and builds in the 2024 climate change amendment. Certificates to ISO 14001:2015 remain valid until 30 April 2029.',
                 },
               },
             ],
@@ -66,7 +66,7 @@ export default function ISO14001() {
           <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80" alt="" className="w-full h-full object-cover opacity-10" />
         </div>
         <div className="max-w-6xl mx-auto px-4">
-          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 14001:2015</span>
+          <span className="bg-accent text-on-accent text-xs font-bold px-2 py-1 rounded mb-4 inline-block">ISO 14001</span>
           <h1 className="text-4xl font-bold mb-4">Environmental Management Systems</h1>
           <p className="text-xl text-ice-100 max-w-2xl">
             Demonstrate your environmental commitment, reduce your operational impact, and win contracts where sustainability is assessed.
@@ -86,12 +86,12 @@ export default function ISO14001() {
             </div>
 
             <p className="text-gray-600 leading-relaxed border-l-4 border-accent pl-4 py-1">
-              ISO 14001:2015 is the international standard for Environmental Management Systems. It provides a framework for identifying and controlling the environmental impacts of your operations and for demonstrating environmental responsibility to clients, supply chains, and public sector buyers. UK certification typically takes 10 to 16 weeks for an SME.
+              ISO 14001 is the international standard for Environmental Management Systems. It provides a framework for identifying and controlling the environmental impacts of your operations and for demonstrating environmental responsibility to clients, supply chains, and public sector buyers. UK certification typically takes 2 to 9 months for an SME.
             </p>
 
             <h2 className="text-2xl font-bold text-navy">What is ISO 14001?</h2>
             <p>
-              ISO 14001:2015 is the international standard for Environmental Management Systems. It provides a framework for organisations to manage their environmental responsibilities in a systematic way — reducing waste, cutting energy use, ensuring legal compliance, and demonstrating genuine environmental commitment to customers and stakeholders.
+              ISO 14001 is the international standard for Environmental Management Systems. It provides a framework for organisations to manage their environmental responsibilities in a systematic way — reducing waste, cutting energy use, ensuring legal compliance, and demonstrating genuine environmental commitment to customers and stakeholders.
             </p>
             <p>
               Over 300,000 organisations worldwide hold ISO 14001 certification. It is increasingly required as a condition of tendering for public sector contracts and large corporate supply chains, particularly in construction, engineering, manufacturing, and facilities management.
@@ -132,7 +132,7 @@ export default function ISO14001() {
             </div>
 
             <p className="text-sm font-semibold text-navy">
-              Typical implementation timeline: 10–16 weeks, depending on your organisation's size, number of sites, and the complexity of your environmental aspects.
+              Typical implementation timeline: 2 to 9 months, depending on your organisation's size, number of sites, and the complexity of your environmental aspects.
             </p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">ISO 14001 and integrated management systems</h2>
@@ -145,11 +145,11 @@ export default function ISO14001() {
               {[
                 {
                   q: 'How long does ISO 14001 certification take?',
-                  a: 'For a UK SME, typically 10 to 16 weeks from gap analysis to certificate. Organisations already holding ISO 9001 can often integrate ISO 14001 more quickly.',
+                  a: 'For a UK SME, typically 2 to 9 months from gap analysis to certificate. Organisations already holding ISO 9001 can often integrate ISO 14001 more quickly.',
                 },
                 {
                   q: 'How much does ISO 14001 cost?',
-                  a: 'Total first-year cost is typically £5,000 to £14,000, covering consultancy and certification body fees. Anacruses quotes fixed fees.',
+                  a: <>The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.</>,
                 },
                 {
                   q: 'Does ISO 14001 help win public sector contracts?',
@@ -161,7 +161,7 @@ export default function ISO14001() {
                 },
                 {
                   q: 'What changed in ISO 14001:2026?',
-                  a: 'ISO 14001:2026 was published in April 2026. It adds a new change management clause (6.3), broadens environmental context to include biodiversity, pollution and resource availability, and builds in the 2024 climate change amendment. 2015 certificates stay valid during the transition period.',
+                  a: 'ISO 14001:2026 was published in April 2026. It adds a new change management clause (6.3), broadens environmental context to include biodiversity, pollution and resource availability, and builds in the 2024 climate change amendment. 2015 certificates stay valid until 30 April 2029.',
                 },
               ].map(({ q, a }) => (
                 <div key={q} className="border-l-4 border-mist pl-4">
@@ -185,7 +185,7 @@ export default function ISO14001() {
                   '20+ years implementing environmental management systems',
                   'Experience across construction, manufacturing and services',
                   'ISO ESG Committee contributor — current standards development',
-                  'Approved by multiple UKAS-accredited certification bodies',
+                  'Approved by multiple UKAS-accredited certification bodies, including ISOQAR',
                 ].map(c => (
                   <li key={c} className="flex gap-2"><span className="text-accent">◆</span>{c}</li>
                 ))}

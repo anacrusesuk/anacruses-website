@@ -13,7 +13,7 @@ faq:
   - question: "What's actually new in the 2026 edition?"
     answer: "The headline addition is a new Clause 6.3 requiring a structured approach to change management. Beyond that, the definition of environmental context has broadened to explicitly include biodiversity, pollution levels, and resource availability, and the 2024 climate change amendment has been formally folded into Clauses 4.1 and 4.2."
   - question: "When can I actually get certified to ISO 14001:2026?"
-    answer: "Certification bodies need nine to twelve months after publication to gain accreditation to audit the new edition. In practice, that means transition audits are unlikely to be widely available before 2027, even though the standard itself has already been published."
+    answer: "That depends on your certification body. UKAS gave certification bodies until 30 April 2027 to complete their own transition, with the first decisions due on 30 October 2026. Ask yours for its date."
 ---
 
 ## Published, but not yet enforced
@@ -34,7 +34,7 @@ The 2026 revision is targeted rather than transformative. If you have a well-fun
 
 The three-year transition period gets quoted everywhere, and it tends to make people relax. It shouldn't.
 
-Certification bodies need nine to twelve months after publication just to become accredited to audit the new edition. With publication in April 2026, that pushes the realistic start of widespread transition audits into 2027 at the earliest — which means the usable window inside that "three years" is closer to eighteen months once you account for the accreditation lag.
+UKAS gave certification bodies until 30 April 2027 to complete their own transition, with the first decisions due on 30 October 2026. So the usable window is shorter than three years: you can't book a transition audit until your own certification body is ready.
 
 There's a second squeeze coming too: as the 2029 deadline approaches, every ISO 14001-certified business in the country will be trying to book the same limited pool of accredited auditors at the same time. Businesses that leave their transition audit until the final year are likely to find availability tighter and lead times longer than they'd expect.
 

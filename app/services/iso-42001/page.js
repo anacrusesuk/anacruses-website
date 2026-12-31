@@ -45,7 +45,7 @@ export default function ISO42001() {
                 name: 'How long does ISO 42001 certification take?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Typical implementation timeline is 10 to 16 weeks. For organisations already holding ISO 27001, integration with the existing ISMS is significantly more efficient — the two standards share structural elements and many documentation requirements overlap.',
+                  text: 'Typical implementation timeline is 2 to 9 months. For organisations already holding ISO 27001, integration with the existing ISMS is significantly more efficient — the two standards share structural elements and many documentation requirements overlap.',
                 },
               },
               {
@@ -53,7 +53,7 @@ export default function ISO42001() {
                 name: 'How much does ISO 42001 certification cost in the UK?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'As a new standard, certification body fees are still settling. Total first-year cost for a UK SME is typically £6,000 to £16,000 covering consultancy and certification audit fees. Organisations integrating with an existing ISO 27001 system will be at the lower end of that range.',
+                  text: 'The cost depends on your size, your starting point and how many standards you need. Our free estimator gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.',
                 },
               },
             ],
@@ -132,7 +132,7 @@ export default function ISO42001() {
             </div>
 
             <p className="text-sm font-semibold text-navy">
-              Typical implementation timeline: 10–16 weeks. For organisations already holding ISO 27001, integration with the existing ISMS is significantly more efficient.
+              Typical implementation timeline: 2 to 9 months. For organisations already holding ISO 27001, integration with the existing ISMS is significantly more efficient.
             </p>
 
             <h2 className="text-2xl font-bold text-navy mt-6">Frequently asked questions</h2>
@@ -152,11 +152,11 @@ export default function ISO42001() {
                 },
                 {
                   q: 'How long does ISO 42001 certification take?',
-                  a: '10 to 16 weeks typically. Organisations already holding ISO 27001 can integrate ISO 42001 more efficiently due to shared structural and documentation elements.',
+                  a: 'Typically 2 to 9 months. Organisations already holding ISO 27001 can integrate ISO 42001 more efficiently due to shared structural and documentation elements.',
                 },
                 {
                   q: 'How much does ISO 42001 cost?',
-                  a: 'Total first-year cost is typically £6,000 to £16,000. Organisations integrating with an existing ISO 27001 system will be at the lower end of that range.',
+                  a: <>The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.</>,
                 },
               ].map(({ q, a }) => (
                 <div key={q} className="border-l-4 border-mist pl-4">

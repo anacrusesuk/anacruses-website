@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'Thank You — Anacruses Associates Ltd',
+  title: 'Thank You',
   description: 'Thank you for your enquiry. We will be in touch within one business day.',
   robots: { index: false, follow: false },
 };

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO Certification for Construction | Anacruses Associates',
+  title: 'ISO Certification for Construction',
   description: 'ISO 9001, ISO 45001, and ISO 14001 for UK construction. Safety, quality, environmental compliance. Free consultation.',
 };
 
@@ -23,7 +23,7 @@ export default function ConstructionPage() {
         name: 'How long does ISO certification take?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'First-time certification typically takes 16–24 weeks: 2 weeks gap analysis, 8–12 weeks implementation, 4–6 weeks internal audit, then 4–8 weeks certification body audit.',
+          text: 'Typically 2 to 9 months, depending on your size, your starting point and how many standards you need. It covers gap analysis, implementation, internal audit and the certification body audit.',
         },
       },
       {
@@ -31,7 +31,7 @@ export default function ConstructionPage() {
         name: 'Does ISO 45001 replace OHSAS 18001?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. OHSAS 18001 is withdrawn. You need to transition to ISO 45001:2018 before your certificate expires. Transition costs less than first-time certification.',
+          text: 'Yes. OHSAS 18001 was withdrawn in 2021 and its certificates are no longer valid. If you still have a working system built around it, you have a good head start on ISO 45001:2018.',
         },
       },
       {
@@ -132,9 +132,9 @@ export default function ConstructionPage() {
               </p>
             </div>
             <div>
-              <h3 className="text-lg font-bold text-navy mb-2">OHSAS 18001 Transition</h3>
+              <h3 className="text-lg font-bold text-navy mb-2">Moving on from OHSAS 18001</h3>
               <p className="text-sm text-gray-700">
-                If you hold OHSAS 18001, transition to ISO 45001 is straightforward. Most of your system already complies. We focus on the specific gaps ISO 45001 introduces.
+                OHSAS 18001 was withdrawn in 2021. If your safety system still follows it, much of the groundwork is already there. We focus on the specific gaps ISO 45001 introduces.
               </p>
             </div>
             <div>
@@ -149,25 +149,25 @@ export default function ConstructionPage() {
           
           <div className="bg-ice-50 border-l-4 border-accent p-6 mb-10 space-y-4 text-sm">
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 1–2: Gap Analysis</h3>
+              <h3 className="font-bold text-navy mb-1">Step 1: Gap Analysis</h3>
               <p className="text-gray-700">
                 We review your current systems, site procedures, safety records, and quality controls. We talk to your teams and look at how you manage subcontractors and inductions. You get a clear picture of where you stand and what needs building.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 3–10: Implementation</h3>
+              <h3 className="font-bold text-navy mb-1">Step 2: Implementation</h3>
               <p className="text-gray-700">
                 We write your quality, safety, or environmental management system. We handle policies, procedures, risk registers, and competence assessments. You review and approve.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 11–14: Internal Audit & Review</h3>
+              <h3 className="font-bold text-navy mb-1">Step 3: Internal Audit & Review</h3>
               <p className="text-gray-700">
-                We conduct an independent internal audit to find gaps before your certification body does. We hold a management review where leadership reviews system performance and confirms commitment.
+                We conduct a full internal audit to find gaps before your certification body does. We hold a management review where leadership reviews system performance and confirms commitment.
               </p>
             </div>
             <div>
-              <h3 className="font-bold text-navy mb-1">Weeks 15–20: Certification Audit</h3>
+              <h3 className="font-bold text-navy mb-1">Step 4: Certification Audit</h3>
               <p className="text-gray-700">
                 Your chosen UKAS-accredited certification body conducts a two-stage audit. We prepare you for both. After certification, annual surveillance audits maintain your three-year certificate.
               </p>
@@ -176,20 +176,8 @@ export default function ConstructionPage() {
 
           <h2 className="text-2xl font-bold text-navy mb-4">Cost & Investment</h2>
           
-          <p className="text-sm text-gray-700 mb-4">
-            First-year certification typically costs <strong>£5,000 to £14,000</strong>:
-          </p>
-          
-          <ul className="list-disc pl-5 space-y-1 text-sm text-gray-700 mb-10">
-            <li>ISO 9001 alone: £5,000–8,000</li>
-            <li>ISO 45001 alone: £5,500–9,000</li>
-            <li>ISO 9001 + ISO 45001: £8,500–13,000</li>
-            <li>All three (9001 + 45001 + 14001): £10,000–14,000</li>
-            <li>OHSAS 18001 transition to ISO 45001: £3,500–6,000</li>
-          </ul>
-
           <p className="text-sm text-gray-700 mb-10">
-            We always quote a fixed fee upfront. No surprises.
+            The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.
           </p>
 
           <h2 className="text-2xl font-bold text-navy mb-4">Common Questions</h2>
@@ -204,13 +192,13 @@ export default function ConstructionPage() {
             <div>
               <h3 className="font-bold text-navy mb-1">Does ISO certification cost us money to maintain?</h3>
               <p className="text-gray-700">
-                Yes. After year one, you pay annual surveillance audits (typically £800–1,500 per standard per year). The real cost is internal: time on audits, management reviews, and record-keeping. We minimize that by building efficient systems.
+                Yes. After year one, you pay annual surveillance audits to your certification body. The real cost is internal: time on audits, management reviews, and record-keeping. We minimise that by building efficient systems.
               </p>
             </div>
             <div>
               <h3 className="font-bold text-navy mb-1">What if we fail the audit?</h3>
               <p className="text-gray-700">
-                It's rare. We find gaps in the internal audit stage before your certification body does. If nonconformities are found at certification audit, you have 30 days to fix them. We support that corrective action at no extra cost.
+                It's rare. We find gaps in the internal audit stage before your certification body does. If nonconformities are found at certification audit, you agree the fix and the deadline with your certification body. We support that corrective action at no extra cost.
               </p>
             </div>
           </div>
@@ -228,7 +216,7 @@ export default function ConstructionPage() {
 
           <div className="mt-10 pt-6 border-t border-gray-200">
             <p className="text-xs text-gray-600">
-              Rob Pragnell is a Certified Lead Auditor for ISO 9001, 14001 and 45001 (CQI/IRCA) and ISO 27001 and 42001 (TRECCERT). Dave Baker brings 15 years of construction, civils, and H&S experience.
+              Rob Pragnell is a Certified Lead Auditor for ISO 9001, 14001 and 45001 (CQI/IRCA) and ISO 27001 and 42001 (TRECCERT).
             </p>
           </div>
         </section>

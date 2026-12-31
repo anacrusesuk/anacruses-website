@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { getInsightsArticles } from '../../lib/insights';
 
 export const metadata = {
-  title: 'ISO Insights — Practical Guidance from Anacruses Associates',
+  title: 'ISO Insights — Practical Guidance',
   description: 'Practical ISO guidance from a working CQI Lead Auditor. Real answers to the questions businesses ask before they pick up the phone.',
 };
 

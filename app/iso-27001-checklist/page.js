@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Free ISO 27001 Certification Checklist for UK SMEs | Anacruses',
+  title: 'Free ISO 27001 Certification Checklist for UK SMEs',
   description:
     'Download the free ISO 27001 Certification Checklist — everything a UK business needs to verify before its Stage 2 audit. Written by a TRECCERT certified Lead Auditor.',
 };

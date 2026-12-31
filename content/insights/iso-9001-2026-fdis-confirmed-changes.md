@@ -46,4 +46,4 @@ There's no need to act overnight. But three years is also not a reason to wait u
 - If your risk and opportunity documentation is combined, consider how you'd separate it.
 - Once the standard and Annex A are published, use Annex A as a training reference for your internal audit team.
 
-If you'd like a straight assessment of where your QMS already covers this and where the real gaps are, get in touch for a free 20-minute call.
+If you'd like a straight assessment of where your QMS already covers this and where the real gaps are, get in touch for a free 30-minute call.

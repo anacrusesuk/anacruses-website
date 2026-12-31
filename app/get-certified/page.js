@@ -85,7 +85,7 @@ export default function GetCertified() {
         <div className="max-w-6xl mx-auto px-4 max-w-3xl">
           <h2 className="text-2xl font-bold text-navy mb-4">How long does it take and what does it cost?</h2>
           <p className="text-gray-700 leading-relaxed">
-            For a UK SME with no existing management system, realistic timelines run 4 to 9 months depending on your starting point and internal capacity. Certification body fees typically run £1,500 to £4,000 per year for SMEs. We provide fixed-fee consultancy quotes so you know the ceiling upfront — no open-ended day rates.
+            For a UK SME with no existing management system, realistic timelines run 2 to 9 months depending on your starting point and internal capacity. For cost, <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">try our free estimator</Link>: four quick questions give you a day count and cost, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.
           </p>
         </div>
       </section>

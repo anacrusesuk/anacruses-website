@@ -11,27 +11,40 @@ export async function generateMetadata({ params }) {
   const article = getInsightBySlug(params.slug);
   if (!article) return {};
   return {
-    title: `${article.title} — Anacruses ISO Insights`,
+    title: article.title,
     description: article.excerpt,
   };
 }
 
+function inline(text) {
+  return text
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2" class="underline font-semibold text-navy">$1</a>')
+    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.*?)\*/g, '<em>$1</em>');
+}
+
 function renderContent(content) {
   return content
-    .split('\n\n')
-    .map((block, i) => {
-      if (block.startsWith('**') && block.endsWith('**') && !block.slice(2).includes('**')) {
+    .replace(/^(#{2,4} .*)\n(?!\n)/gm, '$1\n\n')
+    .split(/\n{2,}/)
+    .map((raw, i) => {
+      const block = raw.trim();
+      if (!block) return null;
+      const heading = block.match(/^#{2,4} (.*)$/);
+      if (heading) {
+        return <h3 key={i} className="font-bold text-navy text-lg mt-6 mb-2">{heading[1]}</h3>;
+      }
+      if (block.startsWith('**') && block.endsWith('**') && !block.slice(2, -2).includes('**')) {
         return <h3 key={i} className="font-bold text-navy text-lg mt-6 mb-2">{block.slice(2, -2)}</h3>;
       }
-      if (block.startsWith('- ')) {
-        const items = block.split('\n').filter(l => l.startsWith('- '));
-        return <ul key={i} className="list-disc pl-5 space-y-1 text-gray-700 text-sm leading-relaxed mb-4">{items.map((item, j) => <li key={j}>{item.slice(2)}</li>)}</ul>;
+      const lines = block.split('\n');
+      if (lines.every(l => l.startsWith('- '))) {
+        return <ul key={i} className="list-disc pl-5 space-y-1 text-gray-700 text-sm leading-relaxed mb-4">{lines.map((l, j) => <li key={j} dangerouslySetInnerHTML={{ __html: inline(l.slice(2)) }} />)}</ul>;
       }
-      const formatted = block
-        .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2" class="underline font-semibold text-navy">$1</a>')
-        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*(.*?)\*/g, '<em>$1</em>');
-      return <p key={i} className="text-gray-700 leading-relaxed mb-4 text-sm" dangerouslySetInnerHTML={{ __html: formatted }} />;
+      if (lines.every(l => /^\d+\. /.test(l))) {
+        return <ol key={i} className="list-decimal pl-5 space-y-1 text-gray-700 text-sm leading-relaxed mb-4">{lines.map((l, j) => <li key={j} dangerouslySetInnerHTML={{ __html: inline(l.replace(/^\d+\. /, '')) }} />)}</ol>;
+      }
+      return <p key={i} className="text-gray-700 leading-relaxed mb-4 text-sm" dangerouslySetInnerHTML={{ __html: inline(block) }} />;
     });
 }
 

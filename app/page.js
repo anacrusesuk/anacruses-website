@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     q: 'How long does certification take and what does it cost?',
-    a: 'For a UK SME with no existing management system, realistic timelines run 4 to 9 months depending on your starting point and internal capacity. Certification body fees typically run £1,500 to £4,000 per year for SMEs. We provide fixed-fee consultancy quotes so you know the ceiling upfront — no open-ended day rates.',
+    a: <>For a UK SME with no existing management system, realistic timelines run 2 to 9 months depending on your starting point and internal capacity. For cost, <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">try our free estimator</Link>: four quick questions give you a day count and cost, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.</>,
   },
 ];
 
@@ -132,11 +132,11 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-3xl font-bold text-navy mb-2 text-center">Why choose Anacruses?</h2>
           <p className="text-center text-gray-500 mb-4 max-w-xl mx-auto">
-            We have been helping UK businesses achieve ISO certification for over two decades. Here is what sets us apart.
+            Rob Pragnell brings over 20 years of ISO experience to every project. Here is what sets us apart.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { title: 'Deep Experience', body: 'Over 20 years implementing and auditing ISO standards across manufacturing, technology, healthcare, construction and professional services. We have seen every type of business and every type of audit.' },
+              { title: 'Deep Experience', body: 'Over 20 years implementing and auditing ISO standards across manufacturing, technology, healthcare, construction and professional services.' },
               { title: 'Independent & Honest', body: 'We work with you to choose the right certification body for your sector, budget and timescales — and we will always tell you if the timing is not right.' },
               { title: 'Results That Stick', body: 'Certification is only the beginning. We build management systems that continue to work after the auditors leave — systems your team actually uses and that genuinely improve how your business operates.' },
             ].map(item => (

@@ -234,7 +234,7 @@ exports.handler = async function (event) {
               ${tierRowsHtml}
             </table>
             ${witnessedAssessmentsHtml}
-            <p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">This is a starting point, not a quote — the right tier for you depends on details a quick call sorts out far better than a form ever could.</p>
+            <p style="margin:0 0 16px;color:#2D3748;font-size:15px;line-height:1.6;">These figures are for our work only. ${isLab ? 'UKAS and certification body' : 'Certification body'} fees are separate. This is a starting point, not a quote — the right tier for you depends on details a quick call sorts out far better than a form ever could.</p>
             <table cellpadding="0" cellspacing="0" style="margin:8px 0 24px;">
               <tr>
                 <td style="background:#17696F;border-radius:4px;">

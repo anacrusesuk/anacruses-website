@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'Welcome to the ISO Insights Newsletter | Anacruses',
+  title: 'Welcome to the ISO Insights Newsletter',
   description: 'You\'re subscribed! Look for the first email in your inbox.',
 };
 

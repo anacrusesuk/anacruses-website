@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const metadata = {
-  title: 'ISO 27001 & ISO 42001 for Financial Services | Anacruses Associates',
+  title: 'ISO 27001 & ISO 42001 for Financial Services',
   description: 'ISO 27001 cybersecurity and ISO 42001 AI governance for fintech, wealth management, and financial firms. Free consultation.',
 };
 
@@ -31,7 +31,7 @@ export default function FinancialPage() {
         name: 'How long does ISO 27001 certification take for a financial services firm?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Most UK financial services firms complete ISO 27001 certification in 12 to 20 weeks, covering gap analysis, risk assessment, controls implementation, internal audit, and the two-stage certification audit.',
+          text: 'Most UK financial services firms complete ISO 27001 certification in 2 to 9 months, covering gap analysis, risk assessment, controls implementation, internal audit, and the two-stage certification audit.',
         },
       },
       {
@@ -47,7 +47,7 @@ export default function FinancialPage() {
         name: 'How much does certification cost for a financial services firm?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'First-year cost typically runs £7,000 to £18,000: ISO 27001 alone is £7,000–£11,000, ISO 42001 alone is £5,000–£8,000, and both together are £10,000–£16,000.',
+          text: 'The cost depends on your size, your starting point and how many standards you need. Our free estimator gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.',
         },
       },
     ],
@@ -92,7 +92,7 @@ export default function FinancialPage() {
           <div className="bg-ice-50 p-6 rounded">
             <h3 className="text-lg font-bold text-navy mb-3">Satisfy Regulators</h3>
             <p className="text-sm text-gray-700">
-              FCA and PRA expect information security controls. ISO 27001 is internationally recognized evidence that you have them.
+              FCA and PRA expect information security controls. ISO 27001 is internationally recognised evidence that you have them.
             </p>
           </div>
           <div className="bg-ice-50 p-6 rounded">
@@ -111,16 +111,9 @@ export default function FinancialPage() {
 
         <h2 className="text-2xl font-bold text-navy mb-4">Cost & Investment</h2>
         
-        <p className="text-sm text-gray-700 mb-4">
-          First-year certification typically costs <strong>£7,000 to £18,000</strong>:
+        <p className="text-sm text-gray-700 mb-10">
+          The cost depends on your size, your starting point and how many standards you need. <Link href="/iso-readiness-assessment" className="text-accent font-semibold hover:underline">Our free estimator</Link> gives you a day count and cost in four quick questions, and we then agree a fixed fee with you. Certification body fees are separate and are set by the body you choose.
         </p>
-        
-        <ul className="list-disc pl-5 space-y-1 text-sm text-gray-700 mb-10">
-          <li>ISO 27001 alone: £7,000–11,000</li>
-          <li>ISO 42001 alone: £5,000–8,000</li>
-          <li>ISO 27001 + ISO 42001: £10,000–16,000</li>
-          <li>Add ISO 22301: +£4,000–6,000</li>
-        </ul>
 
         <h2 className="text-2xl font-bold text-navy mb-4">Common Questions</h2>
 

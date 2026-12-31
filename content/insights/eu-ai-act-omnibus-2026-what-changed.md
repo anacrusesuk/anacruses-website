@@ -14,6 +14,8 @@ faq:
     answer: "ISO 42001 is not legally required by the EU AI Act, but its framework — risk assessment, human oversight, data governance, documented accountability — maps closely to what the Act asks for regardless of the exact date. Building an AI management system now means the December 2027 and August 2028 deadlines become a formality rather than a scramble, and the same system also satisfies UK sector regulator expectations, which are not affected by EU timeline changes."
 ---
 
+**Update, December 2026:** the Digital Omnibus on AI was published on 24 July 2026 and came into force on 27 July 2026. The dates below are now law. This article was written while it was being finalised.
+
 If you've been tracking the EU AI Act's August 2026 deadline, the ground shifted under it this month. Here's what the Digital Omnibus on AI actually changed, what it didn't, and what that means if your business touches EU customers, EU data, or EU-facing AI systems.
 
 ## What just happened
