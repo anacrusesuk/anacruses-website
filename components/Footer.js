@@ -80,6 +80,17 @@ export default function Footer() {
                   rob.pragnell@anacruses.co.uk
                 </a>
               </div>
+              <div>
+                <p className="font-semibold text-white mb-1">LinkedIn</p>
+                <a
+                  href="https://www.linkedin.com/company/anacruses-associates-ltd/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition"
+                >
+                  Follow Anacruses
+                </a>
+              </div>
             </div>
           </div>
         </div>
