@@ -63,6 +63,10 @@ export default function ISO45001Checklist() {
                     <label htmlFor="email" className="block text-sm font-medium text-navy mb-1">Work email address <span className="text-red-500">*</span></label>
                     <input type="email" id="email" name="email" placeholder="you@yourcompany.co.uk" required className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent" />
                   </div>
+                  <div>
+                    <label htmlFor="company" className="block text-sm font-medium text-navy mb-1">Company <span className="text-gray-400 font-normal">(optional)</span></label>
+                    <input type="text" id="company" name="company" placeholder="e.g. Smith Engineering Ltd" className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent" />
+                  </div>
                   <label className="flex items-start gap-2 text-xs text-gray-600 cursor-pointer">
                     <input type="checkbox" id="newsletter" name="newsletter" className="mt-0.5" />
                     <span>Also send me the fortnightly ISO Insights newsletter (optional).</span>
@@ -72,7 +76,7 @@ export default function ISO45001Checklist() {
                   <p id="form-success" className="text-green-600 text-sm font-medium hidden">✓ Check your inbox — the checklist is on its way.</p>
                 </div>
               </form>
-              <p className="text-xs text-gray-400 mt-4 leading-relaxed">We will email you the checklist and may follow up once about it. The newsletter is only sent if you tick the box. Your data is held securely and never shared with third parties. You can unsubscribe at any time.</p>
+              <p className="text-xs text-gray-400 mt-4 leading-relaxed">We will email you the checklist. We may send you a couple of short follow-up emails about it. Just reply to say no thanks and we&apos;ll stop. The newsletter is only sent if you tick the box. Your data is held securely, and we never sell it or pass it on for marketing. You can unsubscribe at any time.</p>
             </div>
 
             <div className="card border-t-4 border-t-navy mt-5">
@@ -95,6 +99,7 @@ export default function ISO45001Checklist() {
           e.preventDefault();
           var email = document.getElementById('email').value.trim();
           var name  = document.getElementById('name').value.trim();
+          var company = document.getElementById('company').value.trim();
           var errEl = document.getElementById('form-error');
           var btn   = document.getElementById('submit-btn');
           errEl.classList.add('hidden');
@@ -103,7 +108,7 @@ export default function ISO45001Checklist() {
           try {
             var res = await fetch('/.netlify/functions/iso45001-download', {
               method: 'POST', headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ email: email, name: name, newsletter: document.getElementById('newsletter').checked }),
+              body: JSON.stringify({ email: email, name: name, company: company, newsletter: document.getElementById('newsletter').checked }),
             });
             var data = await res.json();
             if (data.success) { window.location.href = '/iso-45001-thank-you'; }

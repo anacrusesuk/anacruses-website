@@ -26,7 +26,7 @@ export default function Resources() {
             <h2 className="text-2xl font-bold text-navy mb-4">What you'll receive</h2>
             <div className="space-y-4">
               {[
-                { title: 'ISO standards updates', body: 'When standards change — as ISO 9001 and ISO 14001 did in 2026 — you will hear about it from someone who sits on the committees, not a press release.' },
+                { title: 'ISO standards updates', body: 'When standards change — as ISO 9001 and ISO 14001 did in 2026 — you will hear what it means in practice from a working Lead Auditor, not a press release.' },
                 { title: 'Practical certification guidance', body: 'The questions clients ask most often, answered honestly. How long it takes, what it costs, what auditors actually look for.' },
                 { title: 'AI governance and ISO 42001', body: `The standard most businesses haven't heard of yet — but will need. Early briefings on where AI governance is heading.` },
                 { title: 'No spam, ever', body: `Useful content only, when there's something worth saying. Unsubscribe in one click at any time.` },
@@ -38,15 +38,15 @@ export default function Resources() {
               ))}
             </div>
             <div className="mt-6 p-4 bg-mist rounded-lg text-xs text-gray-500 leading-relaxed">
-              By signing up you agree to receive occasional emails from Anacruses Associates Ltd. Your data will be stored securely by Brevo and will never be shared with third parties. You can unsubscribe at any time. View our <Link href="/contact" className="text-accent hover:underline">privacy information</Link>.
+              By signing up you agree to receive the ISO Insights newsletter, usually once a fortnight, from Anacruses Associates Ltd. Your data will be stored securely by Brevo, and we never sell it or pass it on for marketing. You can unsubscribe at any time. View our <Link href="/privacy" className="text-accent hover:underline">privacy information</Link>.
             </div>
           </div>
 
           {/* Form */}
           <div>
-            <div className="card border-t-4 border-t-accent">
+            <div id="newsletter" className="card border-t-4 border-t-accent scroll-mt-24">
               <h2 className="text-xl font-bold text-navy mb-2">Sign up for ISO Insights</h2>
-              <p className="text-gray-500 text-sm mb-4">Join other UK business leaders staying ahead on ISO certification and compliance.</p>
+              <p className="text-gray-500 text-sm mb-4">For UK business owners and managers who want to stay ahead on ISO certification and compliance.</p>
               <iframe
                 width="100%"
                 height="480"

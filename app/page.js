@@ -173,6 +173,28 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ESTIMATOR AND NEWSLETTER */}
+      <section className="bg-mist py-10">
+        <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-5 gap-6">
+          <div className="card border-t-4 border-t-accent md:col-span-3 flex flex-col items-start md:p-8">
+            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Free tool</p>
+            <h2 className="text-2xl md:text-3xl font-bold text-navy mb-3">Not sure where you&apos;d land on cost or timeline?</h2>
+            <p className="text-gray-600 mb-6 flex-grow">
+              Answer four quick questions and get an instant day-count and cost estimate for your certification — the same reference we use to scope every real engagement.
+            </p>
+            <Link href="/iso-readiness-assessment" className="btn-primary">Get your free estimate →</Link>
+          </div>
+          <div className="card border-t-4 border-t-navy md:col-span-2 flex flex-col items-start md:p-8">
+            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Newsletter</p>
+            <h2 className="text-2xl font-bold text-navy mb-3">Get ISO Insights by email</h2>
+            <p className="text-gray-600 mb-6 flex-grow">
+              Standards updates and practical advice in plain English, once a fortnight, from a working Lead Auditor. Free, and easy to stop.
+            </p>
+            <Link href="/resources#newsletter" className="inline-block border-2 border-navy text-navy font-semibold px-6 py-3 rounded hover:bg-navy hover:text-white transition-colors duration-200 text-sm tracking-wide">Sign up free →</Link>
+          </div>
+        </div>
+      </section>
+
       {/* ABOUT STRIP */}
       <section className="bg-navy text-white py-10">
         <div className="max-w-6xl mx-auto px-4 flex flex-col md:flex-row gap-10 items-center">
@@ -211,22 +233,6 @@ export default function Home() {
                 <div className="text-gray-500 text-xs leading-relaxed">{desc}</div>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* READINESS ASSESSMENT CTA */}
-      <section className="py-10">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="card border-t-4 border-t-accent text-center py-10">
-            <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Free tool</p>
-            <h2 className="text-3xl font-bold text-navy mb-3">Not sure where you'd land on cost or timeline?</h2>
-            <p className="text-gray-600 mb-6 max-w-xl mx-auto">
-              Answer four quick questions and get an instant day-count and cost estimate for your certification — the same reference we use to scope every real engagement.
-            </p>
-            <Link href="/iso-readiness-assessment" className="btn-primary inline-block">
-              Get your free estimate →
-            </Link>
           </div>
         </div>
       </section>

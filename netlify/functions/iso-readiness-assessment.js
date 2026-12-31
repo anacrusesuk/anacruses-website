@@ -261,8 +261,8 @@ exports.handler = async function (event) {
           <td style="background:#0C3C60;padding:16px 32px;">
             <p style="margin:0;color:#C9D6DC;font-size:12px;line-height:1.5;">
               You received this email because you completed the ISO Readiness Assessment on anacruses.co.uk.
-              Your data is held securely and will never be shared with third parties.
-              <a href="https://www.anacruses.co.uk/contact" style="color:#9EE0E0;">Unsubscribe</a>
+              Your data is held securely, and we never sell it or pass it on for marketing.
+              If you would rather not hear from us again, just reply and say so.
             </p>
           </td>
         </tr>

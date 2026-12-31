@@ -13,11 +13,12 @@ exports.handler = async function (event) {
     return { statusCode: 405, body: 'Method not allowed' };
   }
 
-  let email, name, newsletter = false;
+  let email, name, company, newsletter = false;
   try {
     const body = JSON.parse(event.body);
     email = body.email ? body.email.trim().toLowerCase().slice(0, 254) : null;
     name  = body.name  ? body.name.trim().slice(0, 100)                : '';
+    company = body.company ? String(body.company).trim().slice(0, 150) : '';
     newsletter = body.newsletter === true;
   } catch {
     return { statusCode: 400, body: JSON.stringify({ error: 'Invalid request' }) };
@@ -31,6 +32,7 @@ exports.handler = async function (event) {
   // Safe versions for dropping into HTML emails (raw email/name still used for the Brevo API calls below).
   const safeName  = escapeHtml(name);
   const safeEmail = escapeHtml(email);
+  const safeCompany = escapeHtml(company);
 
   const API_KEY = process.env.BREVO_API_KEY;
   const headers = {
@@ -46,7 +48,7 @@ exports.handler = async function (event) {
       headers,
       body: JSON.stringify({
         email,
-        attributes: { FIRSTNAME: name },
+        attributes: company ? { FIRSTNAME: name, COMPANY: company } : { FIRSTNAME: name },
         listIds: newsletter ? [7, 3] : [7],
         updateEnabled: true,
       }),
@@ -105,8 +107,8 @@ Anacruses Associates Ltd<br>
 <strong style="color:#0C3C60;">Management systems, done properly.</strong></p>
 </td></tr>
 <tr><td style="background:#0C3C60;padding:16px 32px;">
-<p style="margin:0;color:#C9D6DC;font-size:12px;line-height:1.5;">You received this email because you requested the ISO 9001 Certification Checklist from anacruses.co.uk. Your data is held securely and will never be shared with third parties.
-<a href="https://www.anacruses.co.uk/contact" style="color:#9EE0E0;">Unsubscribe</a></p>
+<p style="margin:0;color:#C9D6DC;font-size:12px;line-height:1.5;">You received this email because you requested the ISO 9001 Certification Checklist from anacruses.co.uk. Your data is held securely, and we never sell it or pass it on for marketing.
+If you would rather not hear from us again, just reply and say so.</p>
 </td></tr></table></td></tr></table></body></html>`,
       }),
     });
@@ -135,6 +137,8 @@ Anacruses Associates Ltd<br>
 <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeName || '(not provided)'}</td></tr>
 <tr><td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;">Email</td>
 <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;"><a href="mailto:${safeEmail}" style="color:#17696F;">${safeEmail}</a></td></tr>
+<tr><td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;">Company</td>
+<td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">${safeCompany || '(not provided)'}</td></tr>
 <tr><td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;">Source</td>
 <td style="padding:8px 12px;border-bottom:1px solid #e2e8f0;">ISO 9001 Checklist download — anacruses.co.uk</td></tr>
 <tr><td style="padding:8px 12px;background:#EEF6F7;font-weight:bold;color:#0C3C60;">Time</td>

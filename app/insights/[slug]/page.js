@@ -129,6 +129,12 @@ export default function InsightArticle({ params }) {
               <Link href="/about" className="text-accent text-xs hover:underline mt-2 inline-block">Full biography →</Link>
             </div>
 
+            <div className="card border-t-4 border-t-accent">
+              <h3 className="font-bold text-navy mb-2 text-sm">Get ISO Insights by email</h3>
+              <p className="text-gray-600 text-xs leading-relaxed mb-3">Standards updates and practical advice in plain English, once a fortnight.</p>
+              <Link href="/resources#newsletter" className="btn-primary">Sign up free →</Link>
+            </div>
+
             {allArticles.length > 0 && (
               <div className="card border-t-4 border-t-navy">
                 <h3 className="font-bold text-navy mb-3 text-sm">More ISO Insights</h3>

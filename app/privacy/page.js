@@ -12,7 +12,7 @@ export default function Privacy() {
         <div className="max-w-6xl mx-auto px-4">
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Legal</p>
           <h1 className="text-4xl font-bold mb-4">Privacy Policy</h1>
-          <p className="text-ice-100 text-sm">Last updated: 26 June 2026</p>
+          <p className="text-ice-100 text-sm">Last updated: 31 December 2026</p>
         </div>
       </section>
 
@@ -32,8 +32,11 @@ export default function Privacy() {
             <h3 className="font-bold text-navy mt-4 mb-2">Contact form</h3>
             <p>When you submit our contact form, we collect your name, email address, and the content of your message. We use this to respond to your enquiry. The legal basis is our legitimate interest in responding to business enquiries. Data is processed by Netlify (our hosting provider) and stored in accordance with their data processing terms.</p>
 
+            <h3 className="font-bold text-navy mt-4 mb-2">Free checklists and the ISO estimator</h3>
+            <p>When you ask for a free checklist, we collect your email address and, if you give them, your first name and company. When you use our ISO estimator, we also collect your answers, such as your sector, the standards you are interested in and where you are now. We use this to send you what you asked for and to send a couple of short follow-up emails about it. You can reply to any of them to say no thanks and we will stop. We may also check public information, such as your company website, so that we can reply usefully. The legal basis is our legitimate interest in responding to people who ask us for help. We only add you to the newsletter if you tick the box. Your details are held in Brevo, in Microsoft 365 and in Trello, which we use to keep track of enquiries.</p>
+
             <h3 className="font-bold text-navy mt-4 mb-2">Newsletter subscription</h3>
-            <p>When you sign up for our newsletter, we collect your email address. We use this to send you periodic ISO Insights emails. The legal basis is your consent. Your data is stored by Brevo (formerly Sendinblue), our email marketing platform, which is based in the EU and processes data in accordance with GDPR. You can unsubscribe at any time using the link in any email we send.</p>
+            <p>When you sign up for our newsletter, we collect your email address. We use this to send you periodic ISO Insights emails. The legal basis is your consent. Your data is stored by Brevo (formerly Sendinblue), our newsletter and email platform, which is based in the EU and processes data in accordance with GDPR. You can unsubscribe at any time using the link in any email we send.</p>
 
             <h3 className="font-bold text-navy mt-4 mb-2">Website analytics</h3>
             <p>We use Google Analytics 4 to understand how visitors use our website. This collects anonymised data about pages visited, time on site, and traffic sources. Google Analytics uses cookies. The legal basis is your consent, which you can manage via our cookie settings. Google may transfer data to the United States — this is covered by Google&apos;s Standard Contractual Clauses.</p>
@@ -45,6 +48,7 @@ export default function Privacy() {
           <div>
             <h2 className="text-xl font-bold text-navy mb-3">How long we keep your data</h2>
             <p>Contact form enquiries: up to 2 years from last contact, or until you ask us to delete it.</p>
+            <p className="mt-2">Checklist and estimator requests: up to 2 years from last contact, or until you ask us to delete them.</p>
             <p className="mt-2">Newsletter: until you unsubscribe, at which point your email is removed from our active list within 10 days.</p>
             <p className="mt-2">Analytics data: 14 months (Google Analytics default retention period).</p>
           </div>
@@ -54,9 +58,11 @@ export default function Privacy() {
             <p>We do not sell your personal data. We share data only with the following processors, each bound by data processing agreements:</p>
             <ul className="list-disc pl-5 mt-2 space-y-1">
               <li>Netlify, Inc. — website hosting and form processing (US, covered by SCCs)</li>
-              <li>Brevo SAS — email marketing platform (EU)</li>
+              <li>Brevo SAS — newsletter and website emails (EU)</li>
+              <li>Microsoft — email and document storage</li>
+              <li>Atlassian (Trello) — keeping track of enquiries</li>
               <li>Google LLC — analytics (US, covered by SCCs)</li>
-              <li>Anthropic, PBC — AI-assisted content generation (US, covered by SCCs)</li>
+              <li>Anthropic, PBC — AI-assisted content and administration, including preparing replies to enquiries (US, covered by SCCs)</li>
             </ul>
           </div>
 

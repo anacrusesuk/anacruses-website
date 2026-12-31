@@ -29,14 +29,14 @@ export default function NewsletterThankYouPage() {
               <div className="text-accent text-2xl font-bold mr-4">1</div>
               <div>
                 <h3 className="font-bold text-navy mb-1">Check Your Inbox</h3>
-                <p className="text-gray-700">Look for the first newsletter email. It should arrive within the next few minutes.</p>
+                <p className="text-gray-700">Look for a welcome email. It should arrive within the next few minutes. The newsletter itself usually goes out once a fortnight.</p>
               </div>
             </div>
             <div className="flex items-start">
               <div className="text-accent text-2xl font-bold mr-4">2</div>
               <div>
                 <h3 className="font-bold text-navy mb-1">Read &amp; Click Through</h3>
-                <p className="text-gray-700">Each newsletter has 3–4 articles on ISO, certification, and compliance. Click the ones that interest you.</p>
+                <p className="text-gray-700">Each newsletter covers ISO, certification and compliance in plain English. Click anything that interests you.</p>
               </div>
             </div>
             <div className="flex items-start">
@@ -84,7 +84,7 @@ export default function NewsletterThankYouPage() {
           <p>
             You're receiving this because you subscribed to the ISO Insights Newsletter. 
             <br />
-            <Link href="/privacy/#unsubscribe" className="text-navy hover:underline">Unsubscribe anytime</Link>
+            You can unsubscribe at any time using the link in any newsletter. <Link href="/privacy" className="text-navy hover:underline">Privacy policy</Link>
           </p>
         </div>
 

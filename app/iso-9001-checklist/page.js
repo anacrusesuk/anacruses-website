@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
   title: 'Free ISO 9001 Certification Checklist for UK SMEs',
-  description: 'Download the free ISO 9001 Certification Checklist — everything a UK business needs to verify before its Stage 2 quality management audit. Written by a CQI/IRCA certified Lead Auditor.',
+  description: 'Download the free ISO 9001 Certification Checklist — updated for ISO 9001:2026, with everything a UK business needs to verify before its Stage 2 audit. Written by a CQI/IRCA certified Lead Auditor.',
 };
 
 export default function ISO9001Checklist() {
@@ -16,7 +16,7 @@ export default function ISO9001Checklist() {
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Free Resource</p>
           <h1 className="text-4xl font-bold mb-4 max-w-2xl">ISO 9001 Certification Checklist for UK SMEs</h1>
           <p className="text-xl text-ice-100 max-w-2xl">
-            Everything your business needs to verify before the Stage 2 certification audit —
+            Updated for ISO 9001:2026. Everything your business needs to verify before the Stage 2 certification audit —
             written by a CQI/IRCA certified Lead Auditor with 20+ years of ISO 9001 experience.
           </p>
         </div>
@@ -28,9 +28,9 @@ export default function ISO9001Checklist() {
             <h2 className="text-2xl font-bold text-navy mb-4">What the checklist covers</h2>
             <div className="space-y-4">
               {[
-                { title: 'Context, scope and leadership', body: 'Confirm your QMS scope is documented correctly, your quality policy is approved and communicated, and top management can demonstrate genuine involvement — not just a signed policy on the wall.' },
-                { title: 'Planning and risk management', body: 'Every item your auditor will check around quality objectives, risk and opportunity identification, and change management.' },
-                { title: 'Documentation and records', body: 'The specific documents ISO 9001:2015 requires — including what is mandatory and what is discretionary based on your organisation\'s size and complexity.' },
+                { title: 'Context, scope and leadership', body: 'Confirm your QMS scope is documented correctly, your quality policy is approved and communicated, and top management can demonstrate genuine involvement — not just a signed policy on the wall. Includes the 2026 points on quality culture, ethical behaviour and climate change.' },
+                { title: 'Planning and risk management', body: 'Every item your auditor will check around quality objectives, risks, opportunities (now handled separately) and change management.' },
+                { title: 'Documentation and records', body: 'The specific documents ISO 9001 requires — including what is mandatory and what is discretionary based on your organisation\'s size and complexity.' },
                 { title: 'Internal audit requirements', body: 'What a rigorous internal audit looks like and how to ensure it tests effectiveness, not just the existence of documents.' },
                 { title: 'The five most common Stage 2 failure reasons', body: 'From 20+ years of conducting and supporting ISO 9001 audits — the specific gaps that cause businesses to fail or receive major nonconformities.' },
               ].map(item => (
@@ -63,6 +63,10 @@ export default function ISO9001Checklist() {
                     <label htmlFor="email" className="block text-sm font-medium text-navy mb-1">Work email address <span className="text-red-500">*</span></label>
                     <input type="email" id="email" name="email" placeholder="you@yourcompany.co.uk" required className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent" />
                   </div>
+                  <div>
+                    <label htmlFor="company" className="block text-sm font-medium text-navy mb-1">Company <span className="text-gray-400 font-normal">(optional)</span></label>
+                    <input type="text" id="company" name="company" placeholder="e.g. Smith Engineering Ltd" className="w-full border border-gray-200 rounded px-3 py-2 text-sm focus:outline-none focus:border-accent" />
+                  </div>
                   <label className="flex items-start gap-2 text-xs text-gray-600 cursor-pointer">
                     <input type="checkbox" id="newsletter" name="newsletter" className="mt-0.5" />
                     <span>Also send me the fortnightly ISO Insights newsletter (optional).</span>
@@ -72,7 +76,7 @@ export default function ISO9001Checklist() {
                   <p id="form-success" className="text-green-600 text-sm font-medium hidden">✓ Check your inbox — the checklist is on its way.</p>
                 </div>
               </form>
-              <p className="text-xs text-gray-400 mt-4 leading-relaxed">We will email you the checklist and may follow up once about it. The newsletter is only sent if you tick the box. Your data is held securely and never shared with third parties. You can unsubscribe at any time.</p>
+              <p className="text-xs text-gray-400 mt-4 leading-relaxed">We will email you the checklist. We may send you a couple of short follow-up emails about it. Just reply to say no thanks and we&apos;ll stop. The newsletter is only sent if you tick the box. Your data is held securely, and we never sell it or pass it on for marketing. You can unsubscribe at any time.</p>
             </div>
 
             <div className="card border-t-4 border-t-navy mt-5">
@@ -95,6 +99,7 @@ export default function ISO9001Checklist() {
           e.preventDefault();
           var email = document.getElementById('email').value.trim();
           var name  = document.getElementById('name').value.trim();
+          var company = document.getElementById('company').value.trim();
           var errEl = document.getElementById('form-error');
           var btn   = document.getElementById('submit-btn');
           errEl.classList.add('hidden');
@@ -103,7 +108,7 @@ export default function ISO9001Checklist() {
           try {
             var res = await fetch('/.netlify/functions/iso9001-download', {
               method: 'POST', headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ email: email, name: name, newsletter: document.getElementById('newsletter').checked }),
+              body: JSON.stringify({ email: email, name: name, company: company, newsletter: document.getElementById('newsletter').checked }),
             });
             var data = await res.json();
             if (data.success) { window.location.href = '/iso-9001-thank-you'; }

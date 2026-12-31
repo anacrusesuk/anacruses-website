@@ -16,7 +16,7 @@ export default function Footer() {
   return (
     <footer className="bg-navy-dark text-white py-12">
       <div className="max-w-6xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div>
             <img src="/images/anacruses-logo-reversed.svg" alt="Anacruses Associates Ltd" width="196" height="56" className="h-14 w-auto mb-4" />
@@ -50,6 +50,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-gray-300">
               <li><Link href="/iso-readiness-assessment" className="hover:text-white transition">Readiness &amp; Cost Estimator</Link></li>
               <li><Link href="/insights" className="hover:text-white transition">Insights</Link></li>
+              <li><Link href="/resources#newsletter" className="hover:text-white transition">Newsletter</Link></li>
               <li><Link href="/sectors" className="hover:text-white transition">Sectors</Link></li>
               <li><Link href="/contact" className="hover:text-white transition">Contact</Link></li>
               <li><Link href="/privacy" className="hover:text-white transition">Privacy</Link></li>

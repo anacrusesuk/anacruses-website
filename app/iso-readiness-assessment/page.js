@@ -416,8 +416,8 @@ export default function IsoReadinessAssessment() {
               </div>
 
               <p className="text-xs text-gray-400 mt-4 leading-relaxed">
-                We will email you your estimate and may follow up once about it. The newsletter is only sent if you tick the box.
-                Your data is held securely and never shared with third parties.
+                We will email you your estimate. We may send you a couple of short follow-up emails about it. Just reply to say no thanks and we&apos;ll stop. The newsletter is only sent if you tick the box.
+                Your data is held securely, and we never sell it or pass it on for marketing.
                 You can unsubscribe at any time.
               </p>
 

@@ -39,7 +39,7 @@ export default function Nav() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-navy">
+        <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-navy">
           <Link href="/" className="hover:text-accent transition-colors">Home</Link>
 
           {/* Services dropdown — click to open, click outside to close */}
@@ -76,6 +76,7 @@ export default function Nav() {
           <Link href="/about"    className="hover:text-accent transition-colors">About</Link>
           <Link href="/sectors"  className="hover:text-accent transition-colors">Sectors</Link>
           <Link href="/insights" className="hover:text-accent transition-colors">Insights</Link>
+          <Link href="/resources#newsletter" className="hover:text-accent transition-colors">Newsletter</Link>
           <Link href="/resources" className="hover:text-accent transition-colors">Resources</Link>
           <Link href="/training" className="hover:text-accent transition-colors">Training</Link>
           <Link href="/contact"  className="bg-accent hover:bg-accent-dark text-on-accent px-4 py-2 rounded transition-colors">
@@ -85,7 +86,7 @@ export default function Nav() {
 
         {/* Mobile burger */}
         <button
-          className="md:hidden text-navy p-2"
+          className="lg:hidden text-navy p-2"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
         >
@@ -99,7 +100,7 @@ export default function Nav() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="md:hidden bg-white border-t border-ice-200 px-4 py-4 space-y-3 text-sm font-medium text-navy">
+        <div className="lg:hidden bg-white border-t border-ice-200 px-4 py-4 space-y-3 text-sm font-medium text-navy">
           <Link href="/"         className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Home</Link>
           <div className="font-semibold text-accent text-xs pt-2">Services</div>
           {services.map(s => (
@@ -110,6 +111,7 @@ export default function Nav() {
           <Link href="/about"    className="block hover:text-accent" onClick={() => setMobileOpen(false)}>About</Link>
           <Link href="/sectors"  className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Sectors</Link>
           <Link href="/insights" className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Insights</Link>
+          <Link href="/resources#newsletter" className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Newsletter</Link>
           <Link href="/resources" className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Resources</Link>
           <Link href="/training" className="block hover:text-accent" onClick={() => setMobileOpen(false)}>Training</Link>
           <Link href="/contact"  className="block bg-accent text-on-accent px-4 py-2 rounded text-center" onClick={() => setMobileOpen(false)}>Contact</Link>
